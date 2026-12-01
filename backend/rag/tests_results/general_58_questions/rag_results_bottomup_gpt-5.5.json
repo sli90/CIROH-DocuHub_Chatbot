@@ -1,0 +1,756 @@
+[
+    {
+        "topic": "Getting Started & Navigation",
+        "question": "What is CIROH Hub and how can I use it?",
+        "answer": "CIROH Hub is CIROH’s central web platform for discovering and using research-to-operations hydrology resources. It brings together resources that were previously spread across CIROH Portal and DocuHub into one site: **https://hub.ciroh.org/**.\n\nYou can use CIROH Hub to:\n\n- **Find CIROH research resources** such as datasets, applications, courses, Jupyter notebooks, publications, software, tools, and documentation.\n- **Access product documentation** for CIROH-supported tools and workflows, including resources such as NextGen, Snow model, Tethys, mobile apps, and community modeling tools.\n- **Learn about computing services** for hydrologic research, including CIROH AWS, Google Cloud/GCP, CIROH-2i2c JupyterHub, Pantarhei HPC, and NSF ACCESS.\n- **Explore community collections** surfaced through HydroShare, including datasets, apps, courses, presentations, and notebooks.\n- **Find CIROH publications** through the community Zotero collection.\n- **Discover working groups** through the public CIROH Working Groups directory.\n- **Stay updated** through the Community Updates page, which tracks new releases, infrastructure updates, events, and changes across tools like NextGen In A Box, NRDS, TEEHR, hydrofabric resources, and flood inundation mapping workflows.\n- **Contribute your own work** by sharing resources through HydroShare with the appropriate CIROH Hub tags, contributing publications through Zotero, or submitting documentation updates through GitHub-based workflows.\n\nIn short, CIROH Hub is intended to be the main navigation gateway for CIROH’s hydrology research, software, data, documentation, computing infrastructure, and community collaboration resources.",
+        "sources": [
+            "CIROH Hub",
+            "Community Updates",
+            "CIROH Hub: Your New Central Home for CIROH Research, Tools, and Community Resources",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "CIROH DocuHub and Portal: A Unified Knowledge Management Platform for collaborative Water Research",
+            "Community Resource Documentation > Mobile Apps > CIROH RIVR App"
+        ]
+    },
+    {
+        "topic": "Getting Started & Navigation",
+        "question": "How do I get started with CIROH services?",
+        "answer": "To get started with CIROH services:\n\n1. **Start at CIROH Hub**  \n   Use the CIROH Hub as the main entry point for CIROH resources, including research data, software, tools, documentation, publications, and cyberinfrastructure services:  \n   https://hub.ciroh.org/\n\n2. **Review Infrastructure Access guidance**  \n   CIROH provides access to **public cloud services, HPC, and on-premises infrastructure** to support research projects of CIROH members and partners.  \n   Start here:  \n   https://hub.ciroh.org/docs/services/access/\n\n   The access page also points to the formal **Standard Operating Procedures for CIROH Cyberinfrastructure**, which govern how these resources are administered.\n\n3. **If you need public cloud resources**  \n   For Google Cloud, CIROH provides enterprise-level Google Cloud access for researchers, including services such as Compute Engine, Cloud Storage, BigQuery, and Google Earth Engine.  \n   To request CIROH Google Cloud accounts, the documentation says to begin with the **“Accessing Public Cloud Services”** section of the Infrastructure Access page:  \n   https://hub.ciroh.org/docs/services/access#public-cloud\n\n4. **Be aware of cloud cost guidance**  \n   Individual projects are allotted **$500 per month** for AWS and Google Cloud services. Projects that expect to exceed that budget may request additional funds using the provided exceeding-budget request form.\n\n5. **Get help or ask questions**  \n   For NGIAB / NextGen In A Box support and general help, CIROH recommends:\n   - **Monthly office hours** to engage with experts and ask questions  \n   - Emailing **ciroh-it-admin@ua.edu** to receive the Teams meeting link and calendar invitation  \n   - For more immediate help:  \n     - Email: **ciroh-it-admin@ua.edu**  \n     - Slack: **#ciroh-ua-it-support** channel, if you have access to the CIROH Slack workspace\n\nIf you are specifically working with **NextGen In A Box / NGIAB-CloudInfra**, bugs and feature requests should be submitted through the GitHub issue tracker:  \nhttps://github.com/CIROH-UA/NGIAB-CloudInfra/issues",
+        "sources": [
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Contact Us",
+            "NGIAB-CloudInfra",
+            "CIROH Hub",
+            "CIROH CyberInfrastructure - R2O Hybrid Cloud (R2OHC) Platform",
+            "CIROH CyberInfrastructure > Infrastructure Access",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH Google Account"
+        ]
+    },
+    {
+        "topic": "Getting Started & Navigation",
+        "question": "Where can I find the getting started guide?",
+        "answer": "If you mean the **Snow Sensing** getting started guide, it is linked from the Snow Sensing documentation page:\n\n- Snow Sensing docs: https://hub.ciroh.org/docs/products/snow-tools/snow-sensing/\n- The guide link shown there is: `docs/getting_started.md`\n\nThat guide covers purchasing station components, setting up and wiring the hardware, and programming the station for data collection and communication.\n\nIf you meant **DataStreamCLI**, its getting started guide is here:  \nhttps://github.com/CIROH-UA/datastreamcli/blob/main/docs/GETTING_STARTED.md",
+        "sources": [
+            "Community Resource Documentation > Snow Sensing and Modeling Tools > Snow Sensing",
+            "Community Resource Documentation > Snow Sensing and Modeling Tools",
+            "RIVR",
+            "ngen-cal",
+            "data_access_example",
+            "datastreamcli"
+        ]
+    },
+    {
+        "topic": "Getting Started & Navigation",
+        "question": "How do I become a CIROH consortium member?",
+        "answer": "The provided CIROH Hub context does **not** explain how to become a CIROH consortium member.\n\nWhat it does say is that some CIROH services—such as Pantarhei and CIROH Cloud accounts—are available to existing **CIROH members and partners**, but it does not describe a membership application or onboarding process.\n\nFor guidance, the relevant next step supported by the context is to contact the CIROH Hub team through the site’s **Contact Us** / feedback channels, or ask through CIROH Hub support channels if you already have access. The context also mentions CIROH Hub questions and feedback can be directed via GitHub issues or the CIROH Hub Slack channel, with Slack access requested by emailing **ciroh-it-support@ua.edu**.",
+        "sources": [
+            "Contribute to CIROH",
+            "CIROH Hub: Your New Central Home for CIROH Research, Tools, and Community Resources",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Obtaining an Account",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH AWS Account",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH Google Account",
+            "Community Resource Documentation > Mobile Apps > CIROH RIVR App"
+        ]
+    },
+    {
+        "topic": "Account & Access Requests",
+        "question": "How do I request access to CIROH infrastructure?",
+        "answer": "To request access to CIROH infrastructure, start with the **Infrastructure Access** page on CIROH Hub:\n\nhttps://hub.ciroh.org/docs/services/access/\n\nCIROH infrastructure access can include **public cloud services**, **HPC**, and **on-premises infrastructure** for CIROH members and partners.\n\nIf you already know which request form you need, you can also submit a ticket through the R2OHC platform repository’s **GitHub Issues** page:\n\nhttps://github.com/CIROH-UA/r2ohc_platform/issues\n\nSpecific access paths mentioned in the documentation include:\n\n- **AWS or Google Cloud access**: go to the **“Accessing Public Cloud Services”** section of the Infrastructure Access page. CIROH Cloud Hosting can create AWS or Google Cloud subaccounts and set up Project PI identity/access through IAM.\n- **Pantarhei on-premises cluster access**:\n  1. The project PI should submit an **On-Premises Infrastructure Request Form**.\n  2. Individual users then submit the **On-Premise Access Request Form**.\n  3. Non-UA users should first request VPN access, then submit the on-premises access request.\n  4. If you cannot access the forms, contact: **ciroh-it-support@ua.edu**.\n- **CIROH-2i2c JupyterHub access**: request **Individual CIROH-2i2c JupyterHub CPU Access** via the access documentation; this requires a GitHub account.",
+        "sources": [
+            "r2ohc_platform",
+            "CIROH CyberInfrastructure > Infrastructure Access",
+            "Enabling Community Research with the Next Generation National Water Modeling Framework on HydroShare-Linked Computing Platforms",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH Google Account",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Obtaining an Account",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH AWS Account"
+        ]
+    },
+    {
+        "topic": "Account & Access Requests",
+        "question": "What are the requirements for using CIROH resources?",
+        "answer": "Based on the provided CIROH documentation, the requirements for using CIROH resources include:\n\n- **Eligibility / affiliation:** CIROH infrastructure resources are provided to support research projects of **CIROH members and partners**.\n\n- **Follow CIROH cyberinfrastructure policy:** Access guidance is governed by the **Standard Operating Procedures for CIROH Cyberinfrastructure**, which is the formal policy referenced by the Infrastructure Access page.\n\n- **For public cloud resources such as AWS and Google Cloud:**\n  - CIROH can create AWS subaccounts for consortium members and partners.\n  - CIROH can create Project PI identities and access through AWS IAM.\n  - Projects are responsible for managing assigned subaccounts.\n  - Projects must configure their own project-specific software and environments.\n  - Projects are responsible for account creation and access for their project contacts.\n  - Individual projects are allotted **$500 per month** for AWS and Google Cloud use combined.\n  - Projects expecting to exceed that monthly budget must request additional funds through the provided budget request process.\n\n- **For CIROH-2i2c JupyterHub access:**\n  - Users need to request **Individual CIROH-2i2c JupyterHub CPU Access** through the Infrastructure Access page.\n  - A **GitHub account is required**.\n\n- **For research data, code, and publications produced with CIROH/NOAA support:**\n  - Environmental data must be made publicly visible and accessible in a timely manner.\n  - Data should be machine-readable, preferably in open formats, and include sufficient metadata.\n  - Data should undergo quality control, with the QC process described in metadata.\n  - Data must generally be shared no later than publication of a related peer-reviewed article, or within two years of data collection/verification or the grant end date, whichever comes first, unless NOAA authorizes a delay.\n  - Publicly released data must include the required NOAA disclaimer.\n  - Publications must acknowledge federal funding and award numbers.\n  - Final pre-publication manuscripts from NOAA-funded work must be submitted to the NOAA Institutional Repository.\n  - Publications and derived products must cite supporting data using clear identifiers such as DOIs when applicable.\n\nIn short, CIROH resources are primarily for CIROH members and partners, require following the relevant access procedures and cyberinfrastructure policies, may require specific accounts such as GitHub or cloud IAM access, and carry open-science/data-sharing obligations for NOAA-supported research outputs.",
+        "sources": [
+            "CIROH CyberInfrastructure > Infrastructure Access",
+            "Policies and Best Practices > Data and Code Sharing > Policy and Guidance",
+            "CIROH Hub",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH AWS Account",
+            "Community Resource Documentation > Mobile Apps > CIROH RIVR App",
+            "Enabling Community Research with the Next Generation National Water Modeling Framework on HydroShare-Linked Computing Platforms"
+        ]
+    },
+    {
+        "topic": "Account & Access Requests",
+        "question": "How do I request a new CIROH account?",
+        "answer": "The provided context does not describe a single, general “CIROH account” signup process. It does describe how to request access to specific CIROH infrastructure services.\n\nTo request a new CIROH infrastructure/cloud account:\n\n1. Start at the **Infrastructure Access** page:  \n   https://hub.ciroh.org/docs/services/access\n\n2. For **public cloud access**, go to the **“Accessing Public Cloud Services”** section:  \n   https://hub.ciroh.org/docs/services/access#public-cloud\n\n3. CIROH Cloud Hosting can create:\n   - **AWS subaccounts** for CIROH consortium members and partners\n   - **Google Cloud subaccounts** for CIROH consortium members and partners\n   - Project PI identity and access using **AWS IAM** or **Google IAM**\n\n4. If you already know which request form you need, the R2OHC platform documentation says you can submit a ticket through the repository’s Issues page:  \n   https://github.com/CIROH-UA/r2ohc_platform/issues\n\nFor **CIROH-2i2c JupyterHub access**, the context says to request **Individual CIROH-2i2c JupyterHub CPU Access** here:  \nhttps://docs.ciroh.org/docs/services/access#accessing-ciroh-jupyterhub  \nThis requires a GitHub account.\n\nIf you need help, CIROH support can be reached at:\n\n- Email: ciroh-it-admin@ua.edu  \n- Slack: `#ciroh-ua-it-support` in the CIROH Slack workspace.",
+        "sources": [
+            "CIROH CyberInfrastructure > Public Cloud > CIROH AWS Account",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH Google Account",
+            "r2ohc_platform",
+            "Enabling Community Research with the Next Generation National Water Modeling Framework on HydroShare-Linked Computing Platforms",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Contact Us",
+            "NGIAB-CloudInfra"
+        ]
+    },
+    {
+        "topic": "Account & Access Requests",
+        "question": "How do I submit a request for new software installation?",
+        "answer": "For **CIROH-2i2c JupyterHub** software installation requests:\n\n1. First check the current software list in the CIROH custom image Dockerfile:  \n   https://github.com/CIROH-UA/awi-ciroh-image/blob/main/Dockerfile\n\n2. If the software is not already included, open a ticket in the CIROH image repository:  \n   https://github.com/CIROH-UA/awi-ciroh-image/issues\n\n3. In the ticket, describe the software addition or change you need. If useful, attach an `environment.yml` file exported from your conda environment.\n\nDirect ticket link:  \nhttps://github.com/CIROH-UA/awi-ciroh-image/issues",
+        "sources": [
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "Contributing to CIROH Hub",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Obtaining an Account",
+            "Community Updates",
+            "r2ohc_platform",
+            "CIROH Research CyberInfrastructure Update"
+        ]
+    },
+    {
+        "topic": "Account & Access Requests",
+        "question": "How do I request access to JupyterHub?",
+        "answer": "It depends which JupyterHub you mean:\n\n### CIROH-2i2c JupyterHub\nTo request access, go to the CIROH Infrastructure Access page and request JupyterHub access:\n\n- **Infrastructure Access:** `/docs/services/access#jupyterhub`\n- For CIROH-2i2c CPU access, the tutorial notes that you need to request **Individual CIROH-2i2c JupyterHub CPU Access** and that this requires a **GitHub account**.\n\nIf you are using CIROH-2i2c through HydroShare, you should first request CPU access, then launch from a HydroShare resource using **Open with**. On first use, you may be prompted to sign in with GitHub and authorize access.\n\nIf you are participating in a workshop or event that uses a temporary workshop hub, ask your **workshop coordinator** for login instructions.\n\n### CUAHSI JupyterHub\nTo access CUAHSI JupyterHub, you must join the **CUAHSI JupyterHub Group** through HydroShare. When you first access the application, you will be directed to the group landing page where you can request membership. After approval, you can access the computational environment.\n\nTo speed approval, make sure your **HydroShare profile is complete and up to date**. For questions, contact **help@cuahsi.org**.",
+        "sources": [
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "CIROH CyberInfrastructure > Public Cloud > CUAHSI JupyterHub",
+            "Enabling Community Research with the Next Generation National Water Modeling Framework on HydroShare-Linked Computing Platforms",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub > HydroShare Integration",
+            "Analysis of precipitation data across the Logan River Watershed for the Year 2010",
+            "Enabling collaboration through data and model sharing with CUAHSI HydroShare: Workshop presented as part of CIROH Developers Conference May 29, 2024"
+        ]
+    },
+    {
+        "topic": "Account & Access Requests",
+        "question": "How do I request GPU access for research?",
+        "answer": "For **GPU access for research on CIROH’s 2i2c JupyterHub**, submit the GPU allocation request form:\n\n**GPU allocation request form:**  \nhttps://forms.office.com/pages/responsepage.aspx?id=jnIAKtDwtECk6M5DPz-8p4IIpHdEnmhNgjOa9FjrwGtUNlpMNTIwT0ZHUjg5VzdTNzNOSVk5OEFNMC4u\n\nIf you do not already have CIROH-2i2c JupyterHub access, first request JupyterHub access through the CIROH Infrastructure Access process:\n\n**CIROH JupyterHub access:**  \nhttps://docs.ciroh.org/docs/services/access#accessing-ciroh-jupyterhub\n\nThe CIROH-2i2c JupyterHub supports both **CPU and GPU capabilities** and is intended for scalable research computing environments.\n\nIf you need help or cannot access the forms, contact CIROH IT support at:\n\n**ciroh-it-support@ua.edu**\n\nIf you are instead trying to use **on-premises GPU resources**, such as the Pantarhei GPU partition, you would first need an on-premises account/access request before launching GPU jobs there.",
+        "sources": [
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Obtaining an Account",
+            "CIROH Research CyberInfrastructure Update",
+            "Enabling Community Research with the Next Generation National Water Modeling Framework on HydroShare-Linked Computing Platforms",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Examples > Jupyter Notebook (GPU Partition)",
+            "CIROH CyberInfrastructure > On-Premises > Wukong > Obtaining an Account"
+        ]
+    },
+    {
+        "topic": "Account & Access Requests",
+        "question": "How do I request AWS or Google Cloud access through CIROH?",
+        "answer": "To request AWS or Google Cloud access through CIROH:\n\n1. Go to the **Infrastructure Access** page and use the **“Accessing Public Cloud Services”** section:  \n   https://hub.ciroh.org/docs/services/access/#public-cloud\n\n2. Through CIROH Cloud Hosting, CIROH can provide:\n   - **AWS subaccounts** or **Google Cloud subaccounts** for CIROH consortium members and partners.\n   - **Project PI identity creation and access** using:\n     - **AWS IAM** for AWS accounts\n     - **Google IAM** for Google Cloud accounts\n\n3. For AWS, the documentation notes that consortium members or partners are responsible for:\n   - Managing assigned CIROH subaccounts\n   - Configuring project-specific software and environments\n   - Handling account creation and/or access for project contacts\n\n4. You can review examples of previously submitted request forms here:\n   - AWS references: https://github.com/CIROH-UA/NGIAB-CloudInfra/issues?q=is%3Aissue+is%3Aclosed+label%3Aaws\n   - Google Cloud references: https://github.com/CIROH-UA/NGIAB-CloudInfra/issues?q=is:issue+is:closed+label:google\n\nCIROH projects are allotted **$500 per month total for AWS and Google Cloud services**. If you expect to exceed that budget, you can submit the **Exceeding Budget Request Form** linked from the AWS or Google Cloud documentation.",
+        "sources": [
+            "CIROH CyberInfrastructure > Public Cloud > CIROH Google Account",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH AWS Account",
+            "CIROH Hub",
+            "CIROH CyberInfrastructure > Infrastructure Access",
+            "Enabling Community Research with the Next Generation National Water Modeling Framework on HydroShare-Linked Computing Platforms",
+            "CIROH CyberInfrastructure"
+        ]
+    },
+    {
+        "topic": "Account & Access Requests",
+        "question": "How do I request access to the Pantarhei or Wukong HPC clusters?",
+        "answer": "To request access to either CIROH on-prem HPC cluster, start with the project-level request, then complete the individual account request.\n\n## 1. Project-level request: PI submits infrastructure request\n\nFor both **Pantarhei** and **Wukong**, the project PI should submit an **On-Premises Infrastructure Request** GitHub issue describing the project and resource needs:\n\n- **Infrastructure Request Form:**  \n  https://github.com/CIROH-UA/NGIAB-CloudInfra/issues/new?assignees=&labels=on-prem&projects=&template=onprem-request.md&title=\n\nFor **Wukong**, the PI should include:\n\n- PI full name\n- PI affiliated institute\n- PI affiliated email address\n- List of students/users needing access, including each person’s:\n  - Full name\n  - GitHub username\n  - Affiliated email address\n\n## 2. Individual account request: each user submits access form\n\nAfter the project request, each person who needs an account must submit an individual access request.\n\n### Pantarhei\n\nSubmit the **On-Premise Access Request Form**:\n\n- https://forms.office.com/Pages/ResponsePage.aspx?id=jnIAKtDwtECk6M5DPz-8p4IIpHdEnmhNgjOa9FjrwGtUMzdTOUpKVU5UWFNCU0ZQUlowS0cxV0xFRy4u\n\nNotes for Pantarhei:\n\n- UA users should submit the On-Premises Access Request Form directly.\n- Outside-UA users should first submit a **VPN Access Request Form**, then submit the On-Premises Access Request Form.\n- If you cannot access the forms, contact: **ciroh-it-support@ua.edu**\n\n### Wukong\n\nSubmit the **CIROH On-Premise Access Form**:\n\n- https://forms.office.com/r/hED4zGVACM\n\nNotes for Wukong:\n\n- Users without UA credentials such as **MyBama ID**, **VPN User Name**, and **CWID** must complete the **VPN Access Request** first, then the **On-premise Access Request**.\n- Each user must submit their own account creation form. For example, if one PI submits a project request and three students need access, all three students must submit separate account forms.\n\n## Pantarhei 2.0 note\n\nFor migration of data or access to the new **Pantarhei 2.0** system, submit an IT ticket using the linked issue template:\n\n- https://github.com/CIROH-UA/NGIAB-CloudInfra/issues/new?template=new-onprem-request.yml",
+        "sources": [
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Obtaining an Account",
+            "CIROH Hub",
+            "Community Updates",
+            "CIROH CyberInfrastructure > On-Premises > Wukong > Obtaining an Account",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Accessing the Compute Nodes"
+        ]
+    },
+    {
+        "topic": "Account & Access Requests",
+        "question": "How do I request access to the NWM BigQuery API?",
+        "answer": "To request access to the **CIROH NWM BigQuery API**:\n\n1. Go to the NWM BigQuery API documentation page:  \n   https://hub.ciroh.org/docs/products/data-management/bigquery-api/\n\n2. Submit the **NWM BigQuery API Access Request Form** linked on that page.\n\n3. After approval, you will receive access/API key information for using the API at:  \n   `https://nwm-api.ciroh.org`\n\n4. If you need help, contact CIROH IT support:  \n   ciroh-it-support@ua.edu\n\nBefore running queries, CIROH asks users to **estimate query costs**. The service is available for free to CIROH members and partners with active CIROH projects, and the cost-estimate step helps CIROH sustain the service long term.",
+        "sources": [
+            "Community Resource Documentation > Data Management and Access Tools > NWM BigQuery API",
+            "Accessing National Water Model (NWM) Data via Google Cloud BigQuery API",
+            "Community Resource Documentation > Data Management and Access Tools > Data Access",
+            "Design and implementation of a BigQuery dataset and application programmer interface (API) for the U.S. National Water Model",
+            "Community Updates",
+            "CIROH Research CyberInfrastructure Update"
+        ]
+    },
+    {
+        "topic": "Documentation & Training",
+        "question": "Where can I find NextGen framework documentation?",
+        "answer": "You can find NextGen framework documentation in CIROH Hub here:\n\n- **NextGen Framework — Policies and Best Practices**  \n  https://hub.ciroh.org/docs/policies/NextGen/  \n  This provides technical guidance for including models and modules in the Next Generation Water Resources Modeling Framework, including model integration, best practices, and framework requirements.\n\nFor introductory context on how NextGen relates to the National Water Model and NGIAB, see:\n\n- **NWM, NextGen, and NGIAB**  \n  https://hub.ciroh.org/docs/products/ngiab-ecosystem/ngiab/intro/what-is/\n\nFor the core implementation repository, see:\n\n- **NOAA-OWP/ngen**  \n  https://github.com/NOAA-OWP/ngen/tree/master",
+        "sources": [
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Getting Started",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Intro to NGIAB > NWM, NextGen, and NGIAB",
+            "NGIAB-CloudInfra",
+            "Policies and Best Practices > NextGen Framework",
+            "Community Updates",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box"
+        ]
+    },
+    {
+        "topic": "Documentation & Training",
+        "question": "Where can I find documentation for a specific CIROH tool?",
+        "answer": "You can find documentation for CIROH tools on the **CIROH Hub**:\n\n- **General CIROH product/tool documentation:**  \n  https://hub.ciroh.org/docs/products/intro  \n  This includes documentation for tools and products such as **NextGen**, **Snow model**, **Tethys**, and others.\n\n- **CIROH cyberinfrastructure and computing services:**  \n  https://hub.ciroh.org/docs/services/intro  \n  Use this for cloud services, on-premise computing, HPC/external access, and related research computing resources.\n\n- **NextGen In A Box / NGIAB ecosystem documentation:**  \n  https://hub.ciroh.org/docs/products/ngiab-ecosystem/ngiab\n\nIf you are unsure where a specific tool is documented, start from the **CIROH Hub landing page**:  \nhttps://hub.ciroh.org/  \n\nFor additional help, CIROH also offers **Cyberinfrastructure and Community NextGen Office Hours**, where users can ask questions about CIROH research computing and Community NextGen tools.",
+        "sources": [
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Cyberinfrastructure and Community NextGen Office Hours",
+            "CIROH Hub",
+            "Community Resource Documentation > Mobile Apps > CIROH RIVR App",
+            "CIROH CyberInfrastructure - R2O Hybrid Cloud (R2OHC) Platform",
+            "r2ohc_platform",
+            "SDML FIM Ecosystem Website"
+        ]
+    },
+    {
+        "topic": "Documentation & Training",
+        "question": "Where can I access tutorials and training materials?",
+        "answer": "The provided context points to several places for tutorials and training materials, depending on what you want to learn:\n\n- **Tethys Platform**\n  - Official documentation: https://docs.tethysplatform.org  \n  - Tutorials: https://docs.tethysplatform.org/en/stable/tutorials.html  \n  - Live demo portal/gallery: https://tethys.byu.edu/apps/  \n  These cover installation, “Hello World” apps, spatial data, GeoServer/THREDDS connections, cloud computations, and example apps.\n\n- **NGIAB / NextGen In A Box**\n  - NGIAB 101 Learning Module: https://docs.ciroh.org/training-NGIAB-101/  \n  - NGIAB ecosystem page: https://hub.ciroh.org/docs/products/ngiab-ecosystem/ngiab/  \n  This is described as the best place to start learning NGIAB and includes links to related concepts, tools, directory structure, and glossary materials.\n\n- **HydroShare + CIROH JupyterHub + AORC/HydroFabric/NextGen tutorial**\n  - HydroShare resource: https://www.hydroshare.org/resource/fc8539358fe64ca6a47468728a0687a1/  \n  The tutorial uses a Word document, `CIROH_HydroShare_Tutorial.docx`, and should be launched into **CIROH JupyterHub** using “Open With” to work with the Python and Jupyter Notebook files.\n\n- **Data Workflows 101**\n  - GitHub repository: https://github.com/CIROH-UA/training-data-workflows-101  \n  This workshop teaches reproducible, modular hydrologic data workflows in Python. The context says to use CIROH JupyterHub, select the “DevCon24 workshop: Data Workflows 101” image, and clone the training repository.\n\n- **NeuralHydrology**\n  - Documentation: https://github.com/CIROH-UA/neuralhydrology  \n  - The docs include a quickstart guide, tutorials, model zoo, API docs, and examples for training/evaluating models, adding models or datasets, multi-timescale prediction, inspecting LSTM internals, and finetuning.\n\n- **NextGen Research DataStream / ngen-datastream**\n  - Repository: https://github.com/CIROH-UA/ngen-datastream  \n  The context includes workshop materials for CIROH DevCon 2024 and 2025 covering Research DataStream, DataStreamCLI workflows, ForcingProcessor, validation, BMI config files, and contribution workflows.",
+        "sources": [
+            "Tethys Summit 2025: Advancing Geoscience with Open-Source Web Apps",
+            "training-data-workflows-101",
+            "neuralhydrology",
+            "Working with HydroShare, AORC data, HydroFabric and NextGen on CIROH JupyterHub Tutorial",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box",
+            "ngen-datastream"
+        ]
+    },
+    {
+        "topic": "Documentation & Training",
+        "question": "What educational resources are available for CIROH users?",
+        "answer": "CIROH users have access to several educational and learning-oriented resources through CIROH Hub and related platforms:\n\n- **CIROH Hub / DocuHub**: A central knowledge center with technical documentation, product guides, updates, and resources for CIROH tools, services, software, data, and cyberinfrastructure.\n\n- **HydroShare Courses**: Open hydrology courses enriched with CIROH and NOAA research, intended for learners at multiple levels who want to deepen their understanding of water science.\n\n- **Learning modules and notebooks**: Community-contributed educational materials can be published through HydroShare and made discoverable on CIROH Hub.\n\n- **Presentations**: CIROH and partner conference, workshop, and webinar presentations covering hydrologic modeling, forecasting, and water-resources research are available through the Community Products area.\n\n- **Publications**: CIROH Hub links users to CIROH publications, including a shared publication library supported through Zotero submissions.\n\n- **Product and tool documentation**: Users can learn how to use CIROH-supported tools and platforms such as NextGen/NGIAB, Tethys Platform, Google BigQuery NWM API, RIVR App, NSF ACCESS resources, cloud services, JupyterHub, and HPC systems.\n\n- **Community-contributed HydroShare resources**: Datasets, apps, tools, model outputs, observations, forcing data, courses, presentations, and notebooks are discoverable through CIROH Community Products.\n\n- **Working groups and support pathways**: The Contribute to CIROH page invites users to join the Community Resources Working Group, ask questions, provide feedback, and get help contributing or learning how to share resources.",
+        "sources": [
+            "CIROH Hub",
+            "Community Resource Documentation > Mobile Apps > CIROH RIVR App",
+            "CIROH Community Products",
+            "CIROH CyberInfrastructure > External Resources > NSF Access",
+            "Contribute to CIROH",
+            "DevCon 2025: Hydroinformatics and Research CyberInfrastructure Keynote"
+        ]
+    },
+    {
+        "topic": "Contributing Content",
+        "question": "How do I contribute to CIROH Hub?",
+        "answer": "You can contribute to CIROH Hub in several ways, depending on what you want to share or improve:\n\n## 1. Share research resources through HydroShare\n\nUse HydroShare to publish resources such as:\n\n- Apps or products\n- Datasets\n- Jupyter notebooks\n- Courses or modules\n- Presentations\n\nTo make them discoverable on CIROH Hub:\n\n1. Sign in to HydroShare.\n2. Create a new resource.\n3. Add the appropriate CIROH tag for the resource type.\n4. Publish the resource.\n\nYou can also add optional metadata to improve how the resource appears on CIROH Hub, such as:\n\n- Resource website URL\n- Documentation URL\n- Thumbnail image URL\n- File path to a PDF within the resource\n\nDeprecated tags may still display content on CIROH Hub, but using them for new resources is discouraged.\n\n## 2. Contribute publications through Zotero\n\nCIROH Hub uses a shared CIROH Zotero library for publications.\n\nYou can submit publications to be added to the library. Submissions are reviewed and approved by the CIROH Hub team before appearing on the Hub.\n\n## 3. Add or improve resource documentation\n\nYou can document your software or research product in the Hub’s Resources section by creating a landing page that includes:\n\n- A clear overview of the product\n- Key features\n- Getting-started instructions\n- Links to GitHub repositories, external documentation, or other resources\n- Optionally, an embedded GitHub `README.md`\n\nResources are organized into categories such as:\n\n- Evaluation Tools\n- Data Management and Access Tools\n- Machine Learning\n- AI\n- Visualization Tools\n\nIf your product does not fit an existing category, you can reach out to the CIROH Hub team or discuss new categorization through the Community Resources Working Group.\n\n## 4. Make documentation edits through GitHub\n\nFor simple page edits:\n\n1. Go to the relevant page on `hub.ciroh.org`.\n2. Click **“Edit page”** at the bottom.\n3. Make your changes.\n4. Submit a pull request.\n5. An admin will review and merge it.\n\nFor larger changes:\n\n1. Fork the CIROH Hub repository: `https://github.com/CIROH-UA/ciroh_hub`\n2. Make and commit your changes.\n3. Open a pull request.\n4. An admin will review and merge it.\n5. GitHub Actions will automatically compile and publish approved updates.\n\n## 5. Test changes locally, if needed\n\nFor local development:\n\n```bash\nnpm install\nnpm run build\nnpm run start\n```\n\nThe site is built with Docusaurus, and `npm run start` launches a local development server for previewing changes.\n\n## 6. Get help or provide feedback\n\nYou can contact the CIROH Hub team through:\n\n- GitHub issues on the `ciroh_hub` repository\n- Slack: `#ciroh-hub` channel\n- Email for Slack access or support: `ciroh-it-support@ua.edu`\n\nYou can also join the Community Resources Working Group to discuss documentation improvements, resource categorization, and contribution ideas.",
+        "sources": [
+            "CIROH Hub: Your New Central Home for CIROH Research, Tools, and Community Resources",
+            "Contribute to CIROH",
+            "Contributing to CIROH Hub > Working with the CIROH Hub repository",
+            "Contributing to CIROH Hub",
+            "CIROH Hub",
+            "Community Updates"
+        ]
+    },
+    {
+        "topic": "Contributing Content",
+        "question": "How do I add my project documentation?",
+        "answer": "To add your project documentation to CIROH Hub:\n\n1. Make sure your project has useful documentation in its GitHub repository, especially in the `README.md`.\n2. CIROH Hub can automatically mirror documentation from your project’s GitHub `README.md`, which helps keep maintenance simple and supports CIROH open-science practices.\n3. Submit a request or pull request through the CIROH Hub repository using the documentation contribution workflow:  \n   `/contribute#resources-documentation`\n\nYour README should be kept up to date and should ideally include project-specific information such as:\n\n- What the project does and why it matters\n- Technology stack\n- Project status\n- Installation and configuration guidance\n- Usage instructions\n- Testing instructions\n- Known issues or support information\n- Contribution workflow\n- Credits/references for bundled dependencies, if applicable\n\nThis will allow your documentation to appear in the Documentation section of CIROH Hub.",
+        "sources": [
+            "CIROH Hub: Your New Central Home for CIROH Research, Tools, and Community Resources",
+            "nrds-onprem",
+            "ciroh_hub_ai_bot",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen Research Datastream > NextGen Research Datastream for On-Premises",
+            "forecast_data_overlay",
+            "neuralhydrology"
+        ]
+    },
+    {
+        "topic": "Contributing Content",
+        "question": "Where do I submit tutorials or training materials?",
+        "answer": "For tutorials or training materials, the context points to a few appropriate places depending on the format:\n\n- **HydroLearn** — recommended for broadly reusable educational materials or learning modules related to hydrology and NWM.  \n  - Use this when the material is intended for broad community reuse.\n  - Avoid it for highly localized course-specific materials or materials that require inaccessible data/software.\n\n- **CIROH Hub via HydroShare** — if your tutorial is a dataset, educational course, presentation, web app, or Jupyter Notebook, you can surface it on CIROH Hub by depositing it in **HydroShare** with the appropriate CIROH Hub keyword tags and optional metadata.\n\n- **HydroShare Jupyter Notebooks** — recommended for notebook-based tutorials/workflows, especially because they can be launched in CIROH-2i2c JupyterHub or CUAHSI JupyterHub.\n\n- **CIROH Hub documentation section** — if the material is tool/software documentation, it can be mirrored from a project’s GitHub `README.md`; you can submit a request or PR through the CIROH Hub repository.\n\n- **GitHub gists or GitHub repositories** — useful for sharing workflow examples or tutorial code snippets.\n\nSo, for general training modules, submit through **HydroLearn**; for CIROH-discoverable tutorials, notebooks, courses, or presentations, use **HydroShare with CIROH Hub tags** so they appear on **CIROH Hub**.",
+        "sources": [
+            "ngen-datastream",
+            "Policies and Best Practices > Data and Code Sharing > Recommendations",
+            "CIROH Hub: Your New Central Home for CIROH Research, Tools, and Community Resources",
+            "datastreamcli",
+            "CIROH Hub",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen Research Datastream > NextGen Research Datastream (NRDS) Visualizer"
+        ]
+    },
+    {
+        "topic": "Contributing Content",
+        "question": "How do I publish my research findings on CIROH Hub?",
+        "answer": "To publish your research findings on CIROH Hub, use the contribution pathway that matches what you want to share:\n\n1. **Share research products through HydroShare**\n   - Upload your resource to **HydroShare**.\n   - CIROH Hub can showcase:\n     - datasets\n     - web applications/products\n     - courses/modules\n     - presentations\n     - Jupyter notebooks\n   - Add the appropriate **CIROH Hub keyword tag** so the resource is discoverable on CIROH Hub.\n   - Optional metadata can improve how your resource appears, such as:\n     - resource website URL\n     - documentation URL\n     - thumbnail image URL\n     - file path to a PDF within the resource\n\n2. **Add publications through Zotero**\n   - Submit your publication to the **CIROH Zotero library** so it appears in CIROH Hub’s consolidated publication listings.\n   - Submissions are subject to approval by the CIROH Hub team.\n   - You can request access to the CIROH group library or use the publication submission workflow on the Contribute page.\n\n3. **Document software or research products**\n   - If your findings are tied to a tool, software package, or research product, create documentation for the **Resources** section.\n   - Include:\n     - a clear overview\n     - key features\n     - getting-started instructions\n     - links to GitHub, external documentation, or other resources\n   - You can also embed or mirror your project’s GitHub `README.md`.\n   - To request a product page, your project should be publicly visible on GitHub with an informative `README.md`, then submit the CIROH Hub product request form or pull request.\n\n4. **Submit a blog post if relevant**\n   - Blog posts should discuss projects that make use of CIROH cyberinfrastructure.\n   - Use the CIROH Hub blog post issue template; the CIROH tech team will review it.\n\nStart from the **Contribute page** on CIROH Hub:  \nhttps://hub.ciroh.org/contribute/",
+        "sources": [
+            "CIROH Hub: Your New Central Home for CIROH Research, Tools, and Community Resources",
+            "Contribute to CIROH",
+            "CIROH Hub",
+            "Contributing to CIROH Hub",
+            "Community Updates",
+            "CIROH CyberInfrastructure > Public Cloud > HydroShare"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: JupyterHub",
+        "question": "How do I access CIROH JupyterHub?",
+        "answer": "To access **CIROH-2i2c JupyterHub**:\n\n1. **Request access first**  \n   Request **CIROH-2i2c JupyterHub CPU access** through the CIROH Infrastructure Access page:  \n   https://docs.ciroh.org/docs/services/access#accessing-ciroh-jupyterhub  \n   You will need a **GitHub account**.\n\n2. **Go to the CIROH JupyterHub login page**  \n   Production hub: https://ciroh.awi.2i2c.cloud/hub/login  \n   Staging hub: https://staging.ciroh.awi.2i2c.cloud/hub/login\n\n3. **Log in**  \n   Click **“Login to continue”** and authenticate with your CIROH credentials.  \n   If this is your first time, you may be prompted to sign in with GitHub and authorize access.\n\n4. **Choose your server options**  \n   On the Server Options page, select:\n   - A compute profile: **Small, Medium, Large, or Huge**\n   - A software image, such as **New Pangeo Notebook**, **NextGen National Water Model**, or **CIROH Community NextGen Hub**, depending on your workflow\n\n5. **Click “Start”**  \n   This launches your JupyterHub session.\n\nYou can also access CIROH JupyterHub from a **HydroShare resource** by clicking **“Open With”** on the resource page and selecting **CIROH-2i2c JupyterHub**. The resource files will be copied into your JupyterHub environment so you can open and run notebooks there.",
+        "sources": [
+            "Enabling Community Research with the Next Generation National Water Modeling Framework on HydroShare-Linked Computing Platforms",
+            "Expanding Access to NextGen Research through the CIROH Community NextGen Hub (CCNH) in Cloud",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub > HydroShare Integration",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "CIROH Hub",
+            "Enabling collaboration through data and model sharing with CUAHSI HydroShare: Workshop presented as part of CIROH Developers Conference May 29, 2024"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: JupyterHub",
+        "question": "What’s the difference between Production, Staging, and Workshop JupyterHub?",
+        "answer": "In the CIROH-2i2c JupyterHub context:\n\n| Environment | Purpose / Difference |\n|---|---|\n| **Production JupyterHub** | The main CIROH-2i2c JupyterHub environment for regular use by hydrology researchers. It is a managed JupyterHub on Google Cloud. Link in the docs: `https://ciroh.awi.2i2c.cloud/hub/login` |\n| **Staging JupyterHub** | A separate staging/dev environment. The context identifies it as “CIROH Staging JupyterHub” and elsewhere as “Staging/Dev,” but does not provide detailed policy on how it differs operationally from Production. It is presumably for testing or development workflows rather than routine production work. Link in the docs: `https://staging.ciroh.awi.2i2c.cloud/hub/login` |\n| **Workshop JupyterHub** | A temporary, event-specific JupyterHub. The docs state that the workshop environment is only active for the duration of the conferences and programs it supports. DevCon examples describe it as an ephemeral hub that is provisioned for an event, may include pre-packaged/custom software images, supports many concurrent attendees, and then spins back down after the event. |\n\nSo, in short: **Production is for normal ongoing use, Staging is for testing/development, and Workshop is temporary infrastructure for specific events or trainings.**",
+        "sources": [
+            "ciroh_pyngiab",
+            "Community Resource Documentation > Community NextGen Ecosystem > CIROH Community NextGen Hub > PyNGIAB",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "DevCon 2025: A DevOps and Cyberinfrastructure Success Story",
+            "CIROH CyberInfrastructure > Public Cloud > CUAHSI JupyterHub",
+            "Powering CIROH DevCon 2026: How CIROH and 2i2c Ran Cloud Computing at Scale"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: JupyterHub",
+        "question": "What software is pre-installed on JupyterHub?",
+        "answer": "The pre-installed software depends on which JupyterHub service and which profile/image you launch.\n\nFor **CIROH-2i2c JupyterHub**, the provided documentation does **not** include a full package-by-package list in the context. It says to check:\n\n- The CIROH custom image **Dockerfile** for the currently deployed software:  \n  https://github.com/CIROH-UA/awi-ciroh-image/blob/main/Dockerfile\n- The CIROH-2i2c **available images** page for summaries of deployable software environments:  \n  `/services/cloudservices/2i2c/available-images`\n\nSome specific preconfigured software environments mentioned in the context include:\n\n- **Community NextGen / NGIAB environment** for NextGen hydrologic modeling, including content from:\n  - NextGen in a Box\n  - NGIAB data preprocess\n- **JupyterHub-compatible NGIAB / PyNGIAB environment**, described as including Jupyter, `ngen`, and 2i2c-related packages, based on a `pangeo/pangeo-notebook` image.\n- A workshop environment for CNN-based hydro-meteorology workflows, with scientific Python/geospatial tools such as `xarray`, `netCDF4`, `numpy`, `pandas`, `matplotlib`, `cartopy`, and `tensorflow`.\n\nFor **CUAHSI JupyterHub**, the context states that it supports running scientific code in **Python and/or R**, especially through **Jupyter Notebooks**, and is integrated with HydroShare and HIS data repositories.\n\nIf software you need is not already installed on **CIROH-2i2c JupyterHub**, the documented process is to open a ticket in the CIROH image repository and describe the requested addition or change. You can optionally attach a conda `environment.yml` file.",
+        "sources": [
+            "CIROH CyberInfrastructure > Public Cloud > CUAHSI JupyterHub",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "Enabling Community Research with the Next Generation National Water Modeling Framework on HydroShare-Linked Computing Platforms",
+            "CUAHSI JupyterHub",
+            "OPG-CNN-Northern-Utah-CIROH-Workshop",
+            "ciroh_pyngiab"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: JupyterHub",
+        "question": "How do I stop my JupyterHub server when I’m not using it?",
+        "answer": "The CIROH-2i2c documentation says to **stop your JupyterHub server when you’re not actively using it** to avoid wasting shared computational resources, but the provided context does **not** include the exact JupyterHub UI steps for stopping a CIROH-2i2c server.\n\nIf you were using the **Jupyter Keepalive extension**, make sure to turn that off when finished:\n\n1. Open the JupyterLab Command Palette:\n   - Mac: `Command + Shift + C`\n   - Linux/Windows: `Control + Shift + C`\n2. Select **“Stop keeping server alive”**.\n\nIf you are instead running Jupyter on **Pantarhei via a Slurm job**, the documented shutdown process is:\n\n1. Close the browser tab.\n2. Cancel the Slurm job, for example:\n\n```bash\nscancel <job_id>\n```\n\n3. Press `Ctrl-C` in the terminal running the SSH tunnel to close it.",
+        "sources": [
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub > Prevent Server Timeout",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Examples > Jupyter Notebook (GPU Partition)",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Examples > Jupyter Notebook (Normal Partition)",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Examples > VSCode Tunneling on Pantarhei",
+            "Analysis of precipitation data across the Logan River Watershed for the Year 2010"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: JupyterHub",
+        "question": "How do I install custom software on JupyterHub?",
+        "answer": "To request custom software on **CIROH-2i2c JupyterHub**, follow this process:\n\n1. **Check whether the software is already installed**  \n   Review the CIROH JupyterHub image Dockerfile for the list of deployed software:  \n   https://github.com/CIROH-UA/awi-ciroh-image/blob/main/Dockerfile\n\n2. **If it is not installed, open a request ticket**  \n   Submit an issue in the CIROH image repository describing the software addition or change you need:  \n   https://github.com/CIROH-UA/awi-ciroh-image/issues\n\n3. **Optionally attach a conda environment file**  \n   If helpful, export and attach an `environment.yml` file from your conda environment so the maintainers can reproduce the requested environment.\n\nYou can also review the available prebuilt software environments for CIROH-2i2c JupyterHub here:  \n`/services/cloudservices/2i2c/available-images`\n\nIf you are installing Python packages yourself and run into version conflicts, local packages in your home directory may override packages in the JupyterHub image. In that case, the documented troubleshooting approach is to remove the conflicting local Python package directory, verify the active image with:\n\n```bash\necho $JUPYTER_IMAGE\n```\n\nand then reinstall needed packages with:\n\n```bash\npip install <package-name>\n```",
+        "sources": [
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "OPG-CNN-Northern-Utah-CIROH-Workshop",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub > Python Package Version Conflicts",
+            "CIROH CyberInfrastructure > Public Cloud > CUAHSI JupyterHub",
+            "ciroh_pyngiab",
+            "Enabling Community Research with the Next Generation National Water Modeling Framework on HydroShare-Linked Computing Platforms"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: Cloud & HPC",
+        "question": "How do I request AWS cloud credits through CIROH?",
+        "answer": "To request AWS cloud access/credits through CIROH:\n\n1. **Start with the Infrastructure Access pathway**  \n   Go to the **“Accessing Public Cloud Services”** section of the Infrastructure Access page:  \n   https://hub.ciroh.org/docs/services/access#public-cloud\n\n2. **Request CIROH AWS Cloud Hosting access**  \n   CIROH Cloud Hosting can provide:\n   - Creation of an **AWS subaccount** for CIROH consortium members or partners\n   - **Project PI identity and access setup** through AWS IAM\n\n3. **Default monthly allocation**  \n   CIROH projects are allotted **$500 per month total for AWS and Google Cloud services**.\n\n4. **If you need more than the monthly allocation**  \n   If your project expects to exceed the $500/month cloud budget, submit the **Exceeding Budget Request Form**:  \n   https://github.com/CIROH-UA/NGIAB-CloudInfra/issues/new?assignees=&labels=infrastructure&projects=&template=exceeding_budget_request.md&title=\n\nAfter access is granted, your project/team is responsible for managing the assigned AWS subaccount, configuring project software/environments, and handling access for project contacts.",
+        "sources": [
+            "CIROH CyberInfrastructure > Public Cloud > CIROH AWS Account",
+            "CIROH Hub",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH Google Account",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH AWS Account > CIROH AWS Office Hours",
+            "Cloud Infrastructure for NextGen Water Resources Modeling: CIROH's R2OHC Cloud Platform",
+            "CIROH CyberInfrastructure > Infrastructure Access"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: Cloud & HPC",
+        "question": "What computing resources does CIROH offer?",
+        "answer": "CIROH offers members and partners access to a hybrid cyberinfrastructure / Research to Operations Hybrid Cloud (R2OHC) platform that includes:\n\n- **Public cloud resources**: cloud-based computing on **AWS** and **Google Cloud**; one CIROH artifact also notes **Azure** as part of the broader multi-cloud ecosystem.\n- **CIROH-2i2c JupyterHub**: a Google Cloud–hosted JupyterHub environment for hydrology researchers, with CPU and GPU-capable options.\n- **On-premises HPC**: the **Pantarhei HPC cluster** for computationally intensive hydrologic modeling, large-scale simulations, and data processing.\n- **HPC / NSF ACCESS resources**: CIROH materials describe integration with high-performance computing resources and NSF ACCESS allocations.\n- **Storage capabilities**: the R2OHC platform includes storage resources alongside cloud and HPC compute.\n- **Pre-configured research environments**: environments with pre-installed hydrological software to reduce setup and maintenance effort.\n- **Scalable development/deployment infrastructure**: support for secure application development, deployment, CI/CD-style workflows, containerized workflows, and Infrastructure as Code practices.\n\nOverall, CIROH provides a flexible hybrid cloud combining public cloud, managed JupyterHub, HPC, on-premises infrastructure, and storage to support hydrologic research and research-to-operations workflows.",
+        "sources": [
+            "r2ohc_platform",
+            "CIROH CyberInfrastructure > Infrastructure Access",
+            "CIROH CyberInfrastructure",
+            "CIROH CyberInfrastructure - R2O Hybrid Cloud (R2OHC) Platform",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "CIROH Hub"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: Cloud & HPC",
+        "question": "How do I use the Pantarhei HPC cluster?",
+        "answer": "To use the Pantarhei HPC cluster, follow this basic workflow:\n\n## 1. Get access\n\nPantarhei is available to CIROH members and partners.\n\nTo request access:\n\n1. Have the project PI submit an **On-Premises Infrastructure Request**:  \n   https://github.com/CIROH-UA/NGIAB-CloudInfra/issues/new?assignees=&labels=on-prem&projects=&template=onprem-request.md&title=\n\n2. Submit the **On-Premise Access Request Form** for your individual Pantarhei account:  \n   https://forms.office.com/Pages/ResponsePage.aspx?id=jnIAKtDwtECk6M5DPz-8p4IIpHdEnmhNgjOa9FjrwGtUMzdTOUpKVU5UWFNCU0ZQUlowS0cxV0xFRy4u\n\nFor UA users, submit the On-Premises Access Request Form. For users outside UA, start with the VPN Access Request Form, then submit the On-Premises Access Request Form.\n\nIf you cannot access the forms, contact:\n\n`ciroh-it-support@ua.edu`\n\n## 2. Log in to Pantarhei\n\nOnce you have an account, connect to the login node with SSH:\n\n```bash\nssh username@pantarhei.ua.edu\n```\n\nReplace `username` with your Pantarhei account username.\n\n## 3. Do not run heavy work on the login node\n\nWhen you SSH into Pantarhei, you land on a shared login node. Pantarhei policy says computationally intensive work should **not** be run directly on the login node.\n\nUse the login node for lightweight tasks such as preparing scripts, submitting jobs, and checking job status. Simulations, data analysis, AI/ML training, and other compute-heavy work should be submitted through **Slurm**.\n\n## 4. Submit jobs with Slurm\n\nPantarhei uses the **Slurm Workload Manager** for job scheduling and management. With Slurm, you request resources and submit your work to a queue/partition. Slurm then allocates compute nodes and runs the job when resources are available.\n\nTypical job workflow:\n\n```bash\nsbatch your_job_script.sh\n```\n\nMonitor your jobs with:\n\n```bash\nsqueue -u $USER\n```\n\nYou can also manage jobs using Slurm tools such as `scontrol`, `sacct`, and `scancel`.\n\n## 5. Choose appropriate resources and queues\n\nPantarhei supports different types of computational work, including:\n\n- CPU jobs\n- GPU jobs\n- FPGA-related jobs\n- Multi-node / MPI jobs\n- Long-running jobs\n\nQueues have different walltime and job-size limits. Pantarhei supports long-running jobs up to **seven days** for tasks using up to **6 full nodes**. The maximum job size is **240 CPU cores**. For larger workloads, users should open a consulting ticket with Pantarhei support.\n\n## 6. Use example job scripts\n\nThe Pantarhei examples include ready-to-run Slurm scripts and source code for:\n\n- Python serial, parallel, and `mpi4py` jobs\n- C serial and MPI jobs\n- MPI and MPI/OpenMP examples\n- GPU examples using CUDA, CuPy, and PyTorch\n- Hydrology toy workloads\n- Jupyter notebook jobs\n- VSCode tunneling jobs\n\nA typical example workflow is:\n\n```bash\ncp pantarhei-examples/python/* ~/my_jobs/\ncd ~/my_jobs/\nsbatch python_serial_job.sh\nsqueue -u $USER\ncat slurm-.out\n```\n\n## 7. Follow Pantarhei policies\n\nPantarhei is managed by the CIROH IT Computing group at the University of Alabama. Use of the cluster is governed by University of Alabama policies, including:\n\n- Acceptable Use Policy for Computer and Network Resources\n- Information Classification Policy\n- Information Protection Procedure\n\nIn short: get an account, SSH to `pantarhei.ua.edu`, prepare your workload on the login node, submit compute work through Slurm, monitor it with Slurm commands, and use the provided examples as templates for your own jobs.",
+        "sources": [
+            "CIROH Hub",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Examples",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Accessing the Compute Nodes",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Running Jobs on Compute Nodes",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Obtaining an Account"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: Cloud & HPC",
+        "question": "How do I access JetStream2?",
+        "answer": "CIROH provides researchers access to JetStream2 through a CIROH allocation on NSF ACCESS.\n\nTo get started:\n\n1. Go to the CIROH **Infrastructure Access** page:  \n   https://hub.ciroh.org/docs/services/access#nsf-access\n\n2. Follow the NSF ACCESS / JetStream2 access request process there.\n\nJetStream2 is available to **CIROH members and partners** and provides on-demand cloud research infrastructure such as virtual machines, custom software environments, and always-on research services.\n\nFor more JetStream2 details, you can also refer to the official documentation:  \nhttps://docs.jetstream-cloud.org/",
+        "sources": [
+            "CIROH CyberInfrastructure > External Resources > NSF Access > JetStream2",
+            "Provo River near Woodland (gage-10154200) NGIAB Case Study (calibrated)",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub > HydroShare Integration",
+            "Expanding Access to NextGen Research through the CIROH Community NextGen Hub (CCNH) in Cloud",
+            "DevCon 2025: A DevOps and Cyberinfrastructure Success Story",
+            "Community Resource Documentation > Community NextGen Ecosystem > CIROH Community NextGen Hub"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: Cloud & HPC",
+        "question": "How do I request compute resources for a workshop or training?",
+        "answer": "To request compute resources for a CIROH workshop or training:\n\n1. **Submit a workshop IT/resource request** using the CIROH workshop IT request form:  \n   [Workshop IT Request Form](https://github.com/CIROH-UA/NGIAB-CloudInfra/issues/new?assignees=&projects=&template=workshop_IT_request.md)\n\n2. **Describe what your workshop needs**, such as:\n   - JupyterHub access for participants\n   - CPU or GPU resources\n   - Custom software environments or container images\n   - Pre-staged datasets or shared storage needs\n   - Any cloud services such as AWS, Google BigQuery, NRDS, TEEHR, HydroServer, or NSF ACCESS resources if relevant\n\n3. **If you need custom software on CIROH-2i2c JupyterHub**, first check the existing Dockerfile:  \n   [CIROH JupyterHub image Dockerfile](https://github.com/CIROH-UA/awi-ciroh-image/blob/main/Dockerfile)  \n   If your software is not included, open a ticket in the CIROH image repository and describe the requested addition. You may attach an `environment.yml` file if helpful:  \n   [Open a Custom Image Ticket](https://github.com/CIROH-UA/awi-ciroh-image/issues)\n\n4. **For participant access to CIROH-2i2c JupyterHub**, use the Infrastructure Access process:  \n   [Infrastructure Access – JupyterHub](/docs/services/access#jupyterhub)  \n   If the training uses a temporary workshop hub, participants should get login instructions from the workshop coordinator.\n\n5. **If you need on-prem Pantarhei resources**, the project PI should start with the On-Premises Infrastructure Request, followed by individual account requests:  \n   [Pantarhei Infrastructure Request](https://github.com/CIROH-UA/NGIAB-CloudInfra/issues/new?assignees=&labels=on-prem&projects=&template=onprem-request.md&title=)\n\nIf you cannot access the forms or are unsure which resource to request, contact CIROH IT support at **ciroh-it-support@ua.edu**.",
+        "sources": [
+            "Community Updates",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "Powering CIROH DevCon 2026: How CIROH and 2i2c Ran Cloud Computing at Scale",
+            "DevCon 2025: A DevOps and Cyberinfrastructure Success Story",
+            "CIROH Research CyberInfrastructure Update",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Obtaining an Account"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: Data Access",
+        "question": "How do I access the AORC dataset?",
+        "answer": "You can access the AORC dataset in several CIROH-supported ways, depending on what you need.\n\n## 1. Use the CIROH/HydroShare Jupyter notebooks for AORC retrieval\n\nA recommended entry point is the HydroShare resource:\n\n**Jupyter Notebooks for the Retrieval of AORC Data for Hydrologic Analysis**  \nhttps://www.hydroshare.org/resource/72ea9726187e43d7b50a624f2acf591f/\n\nThis resource provides four notebooks that retrieve AORC data from NOAA-hosted AWS datasets:\n\n- **AORC_LL_PointRetrieval.ipynb** — retrieve data from the latitude–longitude gridded AORC dataset for a point.\n- **AORC_LL_ZoneRetrieval.ipynb** — retrieve data from the latitude–longitude gridded AORC dataset for a polygon/shapefile area.\n- **AORC_NWMProj_PointRetrieval.ipynb** — retrieve data from the NWM-projected dataset for a point.\n- **AORC_NWMProj_ZoneRetrieval.ipynb** — retrieve data from the NWM-projected dataset for a polygon/shapefile area.\n\nThe notebooks can subset the data spatially and aggregate it to user-defined time scales beyond the original hourly resolution. For shapefile-based workflows, they compute averages over the polygon features.\n\n## 2. Open the notebooks through HydroShare and CIROH 2i2c JupyterHub\n\nTo run the notebooks in HydroShare:\n\n1. Go to the HydroShare resource:  \n   https://www.hydroshare.org/resource/72ea9726187e43d7b50a624f2acf591f/\n2. Click **“Open With”**.\n3. Choose **CIROH 2i2c JupyterHub**.\n4. Open the notebook matching the data format and retrieval type you need.\n\nYou will need:\n\n- A **CUAHSI HydroShare account** to use “Open With”.\n- Access to **CIROH 2i2c JupyterHub**, requested using a GitHub account.\n\n## 3. Access the NOAA AORC data directly on AWS\n\nThe notebooks are coded to retrieve **AORC version 1.1 in Zarr format** from AWS. The two primary AORC formats referenced are:\n\n- **Latitude–longitude gridded AORC dataset**:  \n  https://registry.opendata.aws/noaa-nws-aorc/\n\n- **NWM-projected dataset in the NWM Retrospective archive**:  \n  https://registry.opendata.aws/nwm-archive/\n\nThe CIROH blog notes that the two formats are generally similar, but small differences can occur due to projection and representation choices.\n\n## 4. Use preprocessed AORC forcings for NextGen-CAMELS applications\n\nIf your goal is NextGen modeling over CAMELS Hydrofabric catchments, there is also a HydroShare resource with daily remapped AORC forcings:\n\n**Daily AORC meteorological forcings (1979–2023) for Nextgen-CAMELS-Hydrofabric Catchments v2.2**  \nhttps://www.hydroshare.org/resource/1e934d92acdb42fa8379cd5009371150/\n\nThis dataset provides daily AORC forcings remapped to **54,667 Hydrofabric catchments** for the **671 CAMELS basins**, in NetCDF format and designed to meet NextGen standards.\n\nIn short: for general AORC access and subsetting, use the HydroShare/Jupyter notebook resource; for raw cloud access, use the AWS AORC registries; for NextGen-CAMELS modeling, use the preprocessed daily HydroShare forcing dataset.",
+        "sources": [
+            "Jupyter Notebooks for the Retrieval of AORC Data for Hydrologic Analysis",
+            "lstm",
+            "Daily AORC meteorological forcings (1979-2023) for Nextgen-CAMELS-Hydrofabric Catchments (v2.2)",
+            "Analysis of precipitation data across the Logan River Watershed for the Year 2010",
+            "The Role of Forcing and Parameterization in Improving Snow Simulation in the Upper Colorado River Basin Using the National Water Model",
+            "AORC Data in Your Hands: User-Friendly Jupyter Notebooks for Data Retrieval and Analysis via CIROH-2i2c JupyterHub Notebooks"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: Data Access",
+        "question": "Where can I find forcing data for hydrological models?",
+        "answer": "The provided context does not point to one single CIROH repository for all hydrologic forcing data, but it does identify several forcing data sources used in hydrologic modeling studies:\n\n- **NLDAS-2**  \n  Used for hydrologic modeling forcings such as radiation, humidity, air temperature, potential evaporation, and precipitation. One study used NLDAS-2 at **12.5 km spatial resolution** and **hourly temporal resolution**, aggregated to daily values.\n\n- **National Water Model retrospective runs**  \n  One study used hydrograph forcing from the **NWM 25-year retrospective run, 1993–2017**, to provide upstream and tributary inflows for HEC-RAS simulations.\n\n- **GEFSRv2 / RHEPS / HL-RDHM streamflow ensembles**  \n  A flood inundation uncertainty study used an **11-member streamflow forecast ensemble** generated by RHEPS from **GEFSRv2 weather reforecasts**, routed through **HL-RDHM**, with lead times up to 48 hours.\n\n- **MSWEP and MSWX**  \n  A global hydrologic modeling study used **daily precipitation from MSWEP V2.8** and **daily maximum/minimum temperatures from MSWX V1**.\n\n- **Observed or synthetic hydrographs**  \n  Some flood inundation mapping work used **15-minute discharge hydrographs** at upstream boundary locations, along with synthetic hydrographs for training variability.\n\nIn the NGIAB/NextGen glossary, **forcing** is defined as the input values provided to a hydrologic model. The context does not specify a dedicated download location for NGIAB forcing data, but it does show that common forcing sources include NLDAS-2, NWM retrospective data, GEFS-based ensemble products, MSWEP/MSWX, and event-specific hydrographs.",
+        "sources": [
+            "Harnessing Generative Deep Learning for Enhanced Ensemble Data Assimilation",
+            "A Hydraulic Multimodel Ensemble Framework for Visualizing Flood Inundation Uncertainty",
+            "Impacts of DEM Type and Resolution on Deep Learning-Based Flood Inundation Mapping",
+            "The Role of Realistic Channel Geometry Representation in Hydrological Model Predictions",
+            "Distinct hydrologic response patterns and trends worldwide revealed by physics-embedded learning",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Intro to NGIAB > Glossary"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: Data Access",
+        "question": "How do I retrieve data for a specific region?",
+        "answer": "If you mean **in `forecast_data_overlay`**, you retrieve data for a specific region by using the **Region Selection** controls in the options panel:\n\n1. Open the **Options Panel**.\n2. Use the **Region Selection** section to define a rectangular subset:\n   - Set the column / x bounds using the region column sliders.\n   - Set the row / y bounds using the region row sliders.\n3. Click **“Set Region”** to save those selected bounds into the app’s `local_cache`.\n4. Then use the **Time Settings** section and click **“set-time”**.  \n   - The context states that the region controls themselves do **not** initiate data requests.\n   - The actual server data request is triggered from the time settings section.\n\nSo the workflow is:\n\n**Select region bounds → Set Region → Set time → request data from server**\n\nThe region selection is designed to reduce the amount of data requested and rendered by limiting the display to a rectangular area.\n\nIf you mean **programmatically or from another part of the `forecast_data_overlay` code**, the region values can be changed using:\n\n```js\nexternalSetRegionBounds(rowMin, rowMax, colMin, colMax, rowStep, colStep)\nexternalSetRegionValues(rowMin, rowMax, colMin, colMax)\n```\n\nThese functions allow initialization, restoring a previous session, or changing the rectangular region from elsewhere in the application.\n\nIf you mean **retrieving NSIDC data in the SWEML workflow**, the provided context says you can specify an **area of interest** by entering a **bounding box** for all datasets. For ICESat-2 data, you may also provide a vector geospatial file such as a **Shapefile** or **KML/KMZ** for search and subsetting.",
+        "sources": [
+            "forecast_data_overlay",
+            "On strictly enforced mass conservation constraints for modelling the Rainfall-Runoff process",
+            "Towards progressive geospatial information processing on web systems: a case study for watershed analysis in Iowa",
+            "SWEML",
+            "Quantifying regional variability of machine-learning-based snow water equivalent estimates across the Western United States",
+            "DEVCON_SNOW_ML"
+        ]
+    },
+    {
+        "topic": "Services & Infrastructure: Data Access",
+        "question": "What data formats are supported by CIROH?",
+        "answer": "The provided context does not list specific “CIROH-supported data formats” across all CIROH tools.\n\nHowever, for **HydroShare**, which is documented as a CIROH data management and access tool, the context states that it is **file agnostic** and “accepts upload of any file type.” HydroShare can store and share data, models, computational notebooks, and other research products as files within HydroShare resources.\n\nSo, based on the provided context:\n\n- **HydroShare supports any file type / format** because it is file-agnostic.\n- The context does **not** provide a specific format list for CIROH as a whole or for every CIROH product.",
+        "sources": [
+            "CIROH Hub",
+            "Community Resource Documentation > Mobile Apps > CIROH RIVR App",
+            "Community Resource Documentation > Data Management and Access Tools > HydroShare",
+            "CIROH CyberInfrastructure - R2O Hybrid Cloud (R2OHC) Platform",
+            "SDML FIM Ecosystem Website",
+            "r2ohc_platform"
+        ]
+    },
+    {
+        "topic": "NextGen Framework",
+        "question": "How do I get started with the NextGen framework?",
+        "answer": "To get started with the NextGen framework, the recommended entry point is **NextGen In A Box (NGIAB)**.\n\nNextGen itself is a modular, model-agnostic hydrologic modeling framework that supports coupling hydrologic models through the **Basic Model Interface (BMI)**. However, installing and configuring the core NGen/NextGen software directly can be difficult because it requires managing many dependencies, compilers, and environment settings.\n\nNGIAB solves this by providing a **containerized distribution** of NextGen, so you can run it in a consistent, reproducible environment without manually setting up the full software stack.\n\nA practical path is:\n\n1. **Start with the NGIAB 101 training module**  \n   This is the recommended onboarding resource for new users:  \n   https://docs.ciroh.org/training-NGIAB-101/\n\n2. **Use NextGen In A Box as your deployment path**  \n   NGIAB lets you run the NextGen workflow through containerization and, in some distributions, through a single scripted entry point.\n\n3. **Choose a deployment option**\n   - **NGIAB-CloudInfra**: Docker-based, suitable for local or cloud workflows.\n   - **NGIAB-HPCInfra**: Singularity-based, suitable for HPC environments.\n   - **NextGen on CIROH-2i2c JupyterHub**: a dedicated JupyterHub image for running NGIAB.\n\n4. **Use the broader NGIAB ecosystem tools**\n   NGIAB includes or connects to tools for:\n   - configuring model runs,\n   - evaluating outputs,\n   - visualizing results,\n   - and working with modular hydrologic models inside the NextGen framework.\n\nIf your goal is specifically to integrate your own model or module into NextGen, there is also technical guidance under the **NextGen Framework** documentation, which covers model integration, best practices, and framework requirements.",
+        "sources": [
+            "NGIAB-CloudInfra",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Getting Started",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Intro to NGIAB > NWM, NextGen, and NGIAB",
+            "awi-ciroh-image",
+            "Policies and Best Practices > NextGen Framework",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box"
+        ]
+    },
+    {
+        "topic": "NextGen Framework",
+        "question": "What is NextGen In A Box (NGIAB)?",
+        "answer": "NextGen In A Box (NGIAB) is a **community-accessible, containerized distribution of NOAA’s Next Generation Water Resources Modeling Framework (NextGen)**.\n\nIt is designed to make NextGen easier to install, configure, and run by packaging the framework, dependencies, operating environment, and run conditions into containers. This helps users run NextGen in consistent, reproducible environments without having to manually manage complex dependencies.\n\nIn practice, NGIAB:\n\n- Simplifies deployment of the NextGen/NGen modeling framework\n- Enables end-to-end hydrologic modeling workflows through containerized execution\n- Supports local, cloud, HPC, and JupyterHub-based use cases\n- Provides tools for configuring, evaluating, visualizing, and calibrating model runs\n- Helps researchers integrate NextGen into their workflows and connect their work with other models or operational contexts\n\nIn short, NGIAB lowers the barrier to using the powerful but complex NextGen hydrologic modeling framework by providing a portable, reproducible, user-friendly “in a box” environment.",
+        "sources": [
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box",
+            "NGIAB-CloudInfra",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Getting Started",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Intro to NGIAB > NWM, NextGen, and NGIAB",
+            "NGIAB Website",
+            "NGIAB Product Portfolio Website"
+        ]
+    },
+    {
+        "topic": "NextGen Framework",
+        "question": "How do I run NextGen locally?",
+        "answer": "The recommended way to run NextGen locally is to use **NextGen In A Box (NGIAB)**, which packages the NextGen/NGen framework in a container so you do not have to manually install NGen’s long dependency chain.\n\n## Recommended local path: NGIAB with Docker\n\nUse the **NGIAB-CloudInfra** repository:\n\n- Repository: https://github.com/CIROH-UA/NGIAB-CloudInfra\n- Container image: `awiciroh/ciroh-ngen-image`\n- Main workflow script: `guide.sh`\n\nNGIAB lets you:\n\n1. Run the NextGen framework in a reproducible containerized environment.\n2. Choose specific regions or basins for analysis.\n3. Control input data and model configurations.\n4. Run from a standardized NGIAB run directory containing configuration files, forcings, outputs, metadata, routing artifacts, and model realization files.\n5. Optionally evaluate outputs with TEEHR using `runTeehr.sh`.\n6. Optionally visualize results in a Tethys-based web app using `viewOnTethys.sh`.\n\nIn practice, the local workflow is:\n\n```text\nInstall Docker / WSL if needed\n↓\nGet the NGIAB-CloudInfra repository\n↓\nPrepare or obtain an NGIAB-compatible run directory\n↓\nRun the guide script: guide.sh\n↓\nInspect outputs\n↓\nOptionally evaluate with TEEHR or visualize with Tethys\n```\n\nThe provided context does not include the full Docker installation or exact `guide.sh` command sequence, but it clearly identifies NGIAB-CloudInfra as the Docker-based local workflow for running NextGen.\n\n## If you are on an HPC system\n\nThere is also an HPC/Singularity distribution: **NGIAB-HPCInfra**.\n\nThe documented HPC workflow is:\n\n```bash\nmkdir -p NextGen/ngen-data\ncd NextGen/ngen-data\n```\n\nDownload one of the sample datasets, for example:\n\n```bash\nwget --no-parent https://ciroh-ua-ngen-data.s3.us-east-2.amazonaws.com/AWI-009/AWI_16_10154200_009.tar.gz\ntar -xf AWI_16_10154200_009.tar.gz\n```\n\nThen clone and run the HPC guide script:\n\n```bash\ncd ../../NextGen\ngit clone https://github.com/CIROH-UA/NGIAB-HPCInfra.git\ncd NGIAB-HPCInfra\n./guide.sh\n```\n\nThat `guide.sh` can automatically detect the system architecture, download the latest Singularity NextGen image from Docker Hub, attach input data, and run in serial, parallel, or interactive shell mode.\n\n## Why use NGIAB instead of installing NGen directly?\n\nNGen is the core implementation of the NextGen framework, but the documentation notes that installing it directly requires managing many dependencies, compilers, and environmental conditions. NGIAB avoids that by using containerization, giving you a consistent runtime environment across systems.",
+        "sources": [
+            "NGIAB-CloudInfra",
+            "NextGen Water Modeling Workflow for Research-Scale Applications",
+            "CIROH Hub",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Intro to NGIAB > NWM, NextGen, and NGIAB",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-HPCInfra",
+            "cfe_v1.0"
+        ]
+    },
+    {
+        "topic": "NextGen Framework",
+        "question": "How do I configure NextGen for my basin?",
+        "answer": "To configure NextGen for your basin in the NGIAB ecosystem, you generally build a standard `ngen-run` package for that basin: define the basin domain, prepare forcings, choose the model formulation, generate model configuration files, then run it in the NGIAB container.\n\nThe recommended path is to use **DataStreamCLI** rather than doing all steps manually. The documentation notes that the manual steps are mainly for explaining what DataStreamCLI does internally, and that you should run:\n\n```bash\nscripts/datastream-guide\n```\n\nafter installation for an interactive tutorial.\n\nAt a high level, the configuration process is:\n\n1. **Define your spatial domain**\n   - Subset the NextGen Hydrofabric for your basin.\n   - The internal workflow example uses an upstream trace from a hydrolocation/gage ID.\n   - The subset produces a basin-specific GeoPackage, typically placed under:\n\n   ```text\n   ngen-run/config/\n   ```\n\n   For example:\n\n   ```text\n   ngen-run/config/palisade.gpkg\n   ```\n\n2. **Define the simulation time period and forcings**\n   - The simulation time domain is captured through the forcing data.\n   - DataStreamCLI can use `nwmurl` to identify National Water Model forcing files for a user-provided start and end time.\n   - `forcingprocessor` then converts those forcings into NextGen-ready catchment forcing CSVs.\n\n   These outputs are written to:\n\n   ```text\n   ngen-run/forcings/\n   ```\n\n3. **Create or select a `realization.json`**\n   - NextGen configuration is determined by the realization file.\n   - This file defines the model composition for the run, including which BMI-compatible models are used.\n   - It should be saved as:\n\n   ```text\n   ngen-run/config/realization.json\n   ```\n\n   The documentation notes that DataStreamCLI includes realization templates in:\n\n   ```text\n   ./configs/ngen\n   ```\n\n4. **Generate BMI model configuration files**\n   - Each model listed in `realization.json` requires configuration files, often for each catchment in the basin GeoPackage.\n   - DataStreamCLI provides `ngen_configs_gen.py` to generate the required BMI configuration files for models it supports.\n   - If you define a model in `realization.json` that is not integrated into DataStreamCLI, you must manually create the needed BMI configuration files.\n\n5. **Validate the run package**\n   - The workflow includes validation of the run package before execution, using the validation tooling described in the DataStreamCLI workflow.\n\n6. **Run NextGen in the NGIAB container**\n   - NGIAB runs NextGen in a reproducible containerized environment.\n   - The Docker-based NGIAB distribution uses the `awiciroh/ciroh-ngen-image` container image.\n   - The broader NGIAB workflow can also support evaluation with TEEHR and visualization through a Tethys-based application.\n\nIn short: for your basin, you need a basin-specific hydrofabric subset, forcings for your simulation period, a `realization.json` describing the models to run, generated BMI configuration files, and a valid `ngen-run` directory. The easiest supported route is to let **DataStreamCLI** assemble most of this for you and use **NGIAB** to run it in the containerized NextGen environment.",
+        "sources": [
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Getting Started",
+            "NGIAB-CloudInfra",
+            "CIROH Hub",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen Research Datastream > DatastreamCLI > Internal Breakdown",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box",
+            "NextGen In A Box (NGIAB): Open-Source containerization of the NextGen framework to enable community-driven hydrology modeling"
+        ]
+    },
+    {
+        "topic": "NextGen Framework",
+        "question": "How do I troubleshoot NextGen setup issues?",
+        "answer": "To troubleshoot NextGen setup issues, the CIROH guidance is to avoid a manual NGen install when possible and use **NextGen In A Box (NGIAB)**, because NGen setup can require a long chain of dependencies, compilers, and environment configuration.\n\nRecommended path:\n\n1. **Use NGIAB instead of manually installing NGen**\n   - NGIAB is a containerized distribution of the NextGen framework.\n   - It defines the operating system, dependencies, and runtime conditions so the workflow runs consistently across machines.\n   - The Docker-based option is **NGIAB-CloudInfra**, suitable for local or cloud workflows.\n\n2. **Start with the official onboarding material**\n   - Use the **NGIAB 101 learning module** for getting started.\n   - The NGIAB documentation also explains the relationship among the National Water Model, NextGen, NGen, and NGIAB.\n\n3. **Pick the right deployment option**\n   - **NGIAB-CloudInfra**: Docker-based, for local/cloud use.\n   - **NGIAB-HPCInfra**: Singularity-based, for HPC environments.\n   - **NextGen on CIROH-2i2c JupyterHub**: prebuilt JupyterHub image option.\n\n4. **If you are using NGIAB-CloudInfra and encounter a bug**\n   - Report bugs or feature requests in the repository’s GitHub issue tracker:  \n     https://github.com/CIROH-UA/NGIAB-CloudInfra/issues\n   - The documentation recommends checking the contribution guide for guidance on submitting issues.\n\n5. **For broader help or feedback**\n   - NGIAB is maintained primarily by CIROH.\n   - The contact documentation says users should reach out if they are having trouble or want to send feedback.\n   - The broader support options include CIROH community support channels such as office hours, email, and Slack support.\n\nIn short: if your issue is with setting up NextGen directly, the documented solution is to use NGIAB’s containerized workflow. If your issue is with NGIAB itself, open an issue in the **NGIAB-CloudInfra GitHub issue tracker** with details about the problem.",
+        "sources": [
+            "NGIAB-CloudInfra",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Contact Us",
+            "Community Resource Documentation > Community NextGen Ecosystem > Dependency Repositories > rust-lstm",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Intro to NGIAB > NWM, NextGen, and NGIAB",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box",
+            "awi-ciroh-image"
+        ]
+    },
+    {
+        "topic": "NextGen Framework",
+        "question": "My NextGen model isn’t running—what should I check?",
+        "answer": "If your NextGen model is not running, the context suggests checking these items first:\n\n1. **Confirm you are using a supported execution environment**\n   - If using the HydroShare workflow, launch the resource through HydroShare’s **Open With** connector using **CIROH-2i2c JupyterHub** and the **CIROH Community NextGen Hub** image.\n   - If using NGIAB, make sure you are running inside the **NextGen In A Box** container environment, which is intended to avoid difficult manual setup and provide a reproducible runtime.\n\n2. **Run the workflow steps in order**\n   For the HydroShare/JupyterHub workflow, the recommended sequence is:\n   1. `NextGen_Data_Preparation.ipynb`\n   2. `NextGen_Run.ipynb`\n   3. `NextGen_Outputs_Analysis.ipynb`\n   4. `NextGen_TEEHR_Evaluation.ipynb`\n   5. `NextGen_Calibration.ipynb`\n\n   If the model run fails, verify that the data preparation notebook completed successfully before running `NextGen_Run.ipynb`.\n\n3. **Check that required inputs were generated**\n   The data preparation step should:\n   - subset the **HydroFabric**,\n   - prepare meteorological forcing data,\n   - generate model configuration files,\n   - create model realizations for components such as **CFE** and **Noah-OWP**.\n\n   Missing or incomplete hydrofabric, forcing, configuration, or realization files can prevent a run.\n\n4. **Verify the model is supported in your toolchain**\n   If you are using `datastreamcli` with NGIAB, the model must be available in NGIAB and supported by `datastreamcli`. The documented supported models include:\n   - SLoTH\n   - CFE\n   - PET\n   - Noah-OWP-Modular\n   - t-route\n   - LSTM Rust\n\n   The documentation notes that even if a model exists, it may not yet be integrated in NGIAB or supported by `datastreamcli`.\n\n5. **Check the realization/configuration file**\n   NextGen uses BMI-compatible model formulations. If using a custom or non-default model, confirm that the realization correctly references the model module, forcing configuration, routing configuration, and output paths.\n\n   For example, the Rust LSTM adapter requires configuration entries such as:\n   - `model_type_name`\n   - `init_config`\n   - `registration_function`\n   - `library_file`\n   - forcing path and provider\n   - routing configuration file\n   - output root\n\n6. **If using Rust LSTM, confirm the shared library is available**\n   The Rust LSTM adapter expects the compiled shared library, for example:\n\n   ```text\n   /dmod/shared_libs/librust_lstm_1025.so\n   ```\n\n   If patching it into NGIAB, the provided workflow builds the library and copies it into the NGIAB image. A missing or incorrectly referenced shared library would prevent the model from loading.\n\n7. **Validate the run package if using `datastreamcli`**\n   `datastreamcli` assembles a standard `ngen-run` package and includes validation utilities. Check that the run directory has the expected structure and required files, including:\n   - hydrofabric/geopackage resources,\n   - forcings,\n   - BMI configuration files,\n   - realization file,\n   - routing artifacts,\n   - output directories.\n\n8. **Check routing configuration**\n   If routing is part of the run, confirm that the t-route configuration file is referenced correctly, for example:\n\n   ```json\n   \"routing\": {\n     \"t_route_config_file_with_path\": \"./config/troute.yaml\"\n   }\n   ```\n\n9. **Look for outputs in the expected location**\n   The run configuration should define an output root, such as:\n\n   ```json\n   \"output_root\": \"./outputs/ngen\"\n   ```\n\n   If the run completes but you cannot find results, check whether outputs were written to the configured output directory.\n\n10. **Use analysis/evaluation notebooks only after a successful run**\n   `NextGen_Outputs_Analysis.ipynb` is for post-processing, visualization, basin-mean calculations, CSV summaries, and water-balance analysis.  \n   `NextGen_TEEHR_Evaluation.ipynb` compares simulated streamflow against USGS observations and National Water Model retrospective outputs. These steps depend on successful model output generation.\n\nIn short: first verify the environment, then rerun data preparation, confirm that all forcings/configuration/realization files exist, make sure the selected model is supported, validate the run package, and check the realization paths for forcing, routing, model libraries, and output directories.",
+        "sources": [
+            "Enabling Community Research with the Next Generation National Water Modeling Framework on HydroShare-Linked Computing Platforms",
+            "NextGen Water Modeling Workflow for Research-Scale Applications",
+            "Community Resource Documentation > Community NextGen Ecosystem > Dependency Repositories > rust-lstm",
+            "datastreamcli",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Getting Started",
+            "NGIAB-CloudInfra"
+        ]
+    },
+    {
+        "topic": "NextGen Framework",
+        "question": "How do I resolve dependency conflicts in NextGen?",
+        "answer": "The provided context does not include step-by-step instructions for resolving specific package-level dependency conflicts in a manual NextGen/NGen install.\n\nWhat it does support is this recommended approach: **avoid manual dependency management by using NextGen In A Box (NGIAB)**.\n\nNextGen/NGen can be difficult to install because it requires users to manage a “lengthy chain” of dependencies, compilers, and environment conditions. NGIAB addresses this by providing a **containerized distribution** of the NextGen framework. Containerization defines the operating system, dependencies, and runtime conditions so the software runs in effectively identical conditions across host systems.\n\nRecommended options:\n\n- **Use NGIAB-CloudInfra** if you want a Docker-based NGIAB distribution for local or cloud workflows.\n- **Use NGIAB-HPCInfra** if you need a Singularity-based distribution for HPC environments.\n- **Use the NextGen image on CIROH-2i2c JupyterHub** if you are working in that hosted environment.\n- If creating a custom CIROH-2i2c image, start from the **`ngen-2i2c` branch**, which is intended to provide the dependencies needed to work with the NextGen framework.\n\nIn short: **the documented way to resolve or avoid NextGen dependency conflicts is to run NextGen through NGIAB or a NextGen-based container image rather than installing NGen manually.**",
+        "sources": [
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Intro to NGIAB > NWM, NextGen, and NGIAB",
+            "awi-ciroh-image",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub > Making Custom Images",
+            "NGIAB-CloudInfra",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Getting Started",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box"
+        ]
+    },
+    {
+        "topic": "Community & Collaboration",
+        "question": "How do I connect with other CIROH researchers?",
+        "answer": "You can connect with other CIROH researchers through several CIROH Hub/community channels:\n\n- **Browse CIROH Working Groups:** CIROH Hub includes a public **Working Groups** directory to help researchers find groups relevant to their work and collaborate with others.  \n  URL: https://hub.ciroh.org/working-groups\n\n- **Join the Community Resources Working Group:** If you want to discuss documentation improvements, share ideas, or collaborate with contributors, CIROH invites users to join the Community Resources Working Group through the intake form on the Contribute page.  \n  URL: https://hub.ciroh.org/contribute/\n\n- **Use CIROH Slack channels:**  \n  - For CIROH Hub questions or collaboration, join the **#ciroh-hub** channel. Email **ciroh-it-support@ua.edu** for access.  \n  - For IT/support discussions, the **#ciroh-ua-it-support** Slack channel is also listed, though it requires access to the CIROH Slack workspace.\n\n- **Attend Monthly Office Hours:** CIROH monthly office hours are described as a way to engage with experts, ask questions, and stay updated on CIROH Research Cyberinfrastructure and Community NextGen developments. For NextGen In A Box office hours access, email **ciroh-it-admin@ua.edu** to receive the Teams meeting link and calendar invitation.\n\n- **Reach out by email:** For general questions, assistance, or site/content-related help, contact **ciroh-it-support@ua.edu**.",
+        "sources": [
+            "CIROH Hub: Your New Central Home for CIROH Research, Tools, and Community Resources",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Contact Us",
+            "Contribute to CIROH",
+            "NGIAB-CloudInfra",
+            "Contact Us",
+            "Community Resource Documentation"
+        ]
+    },
+    {
+        "topic": "Community & Collaboration",
+        "question": "How do I join CIROH office hours?",
+        "answer": "To join CIROH office hours, email CIROH IT to request the Microsoft Teams meeting link and calendar invitation.\n\n- For **Cyberinfrastructure & Community NextGen Monthly Office Hours**: email **ciroh-it-support@ua.edu**\n- The NGIAB contact page also lists **ciroh-it-admin@ua.edu** for receiving the Teams link and calendar invite.\n- For **CIROH AWS Office Hours**: email **ciroh-it-support@ua.edu** to subscribe to the monthly sessions.\n\nThese office hours are intended for engaging with experts, asking questions, and getting updates on CIROH research computing, Community NextGen/NGIAB, and related cloud or AWS topics.",
+        "sources": [
+            "NGIAB-CloudInfra",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Contact Us",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH AWS Account > CIROH AWS Office Hours",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Cyberinfrastructure and Community NextGen Office Hours",
+            "Contact Us",
+            "Enabling Community Research with the Next Generation National Water Modeling Framework on HydroShare-Linked Computing Platforms"
+        ]
+    },
+    {
+        "topic": "Community & Collaboration",
+        "question": "How do I provide feedback on CIROH services?",
+        "answer": "You can provide feedback through different channels depending on the CIROH service:\n\n- **CIROH Hub feedback or feature requests:**  \n  Submit an issue on the **ciroh_hub GitHub repository**: https://github.com/ciroh-ua/ciroh_hub  \n  Or join the **#ciroh-hub Slack channel** by emailing **ciroh-it-support@ua.edu** for access.\n\n- **General CIROH Hub contributions or documentation feedback:**  \n  Use the Hub’s **Contribute / Provide Feedback** pathways. The Contribute page invites questions, suggestions, and documentation improvement ideas, including joining the Community Resources Working Group.\n\n- **NextGen In A Box / NGIAB-CloudInfra bugs or feature requests:**  \n  Submit them in the repository issue tracker: https://github.com/CIROH-UA/NGIAB-CloudInfra/issues  \n  For help, you can also email **ciroh-it-admin@ua.edu**, attend CIROH monthly office hours, or use the **#ciroh-ua-it-support** Slack channel if you have CIROH Slack access.\n\n- **CIROH Research to Operations Hybrid Cloud / infrastructure services:**  \n  Start with the CIROH Hub infrastructure access page: https://hub.ciroh.org/docs/services/access  \n  If you know the specific request form you need, submit a ticket through the **r2ohc_platform Issues page**: https://github.com/CIROH-UA/r2ohc_platform/issues\n\nIf you are unsure where your feedback belongs, the safest general contact from the provided materials is **ciroh-it-admin@ua.edu** for support-related questions or **ciroh-it-support@ua.edu** for CIROH Hub Slack access.",
+        "sources": [
+            "CIROH Hub",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Contact Us",
+            "NGIAB-CloudInfra",
+            "Contribute to CIROH",
+            "r2ohc_platform",
+            "CIROH Hub: Your New Central Home for CIROH Research, Tools, and Community Resources"
+        ]
+    },
+    {
+        "topic": "Technical Support",
+        "question": "I can’t access my JupyterHub environment—what should I do?",
+        "answer": "If you can’t access your JupyterHub environment, the next step depends on which CIROH/CUAHSI JupyterHub you are trying to use:\n\n### If you are using **CUAHSI JupyterHub**\n1. Make sure you are a member of the **CUAHSI JupyterHub Group** in HydroShare.  \n   - When you first access the app, you should be directed to the group landing page.\n   - Request to join the group.\n   - After admission is granted, you should be able to access the computing environment.\n\n2. Check that your **HydroShare profile is complete and up to date**, as this can speed approval.\n\n3. If you still have questions or access problems, contact:  \n   **help@cuahsi.org**\n\nCUAHSI JupyterHub can be launched from the HydroShare Apps library, from a HydroShare resource using **Open with**, or directly through the JupyterHub URL, but all methods require CUAHSI JupyterHub Group membership.\n\n---\n\n### If you are using **CIROH-2i2c JupyterHub**\n1. Make sure you have requested access through the CIROH Infrastructure Access process:  \n   **Infrastructure Access → JupyterHub**\n\n2. If launching from HydroShare, CIROH-2i2c JupyterHub should appear in the HydroShare **Open with** list for resources you can access.\n\n3. On first use, you may need to:\n   - Click **Login to continue**\n   - Sign in with your **GitHub account**\n   - Authorize access\n   - Select an appropriate server size and base image before starting the server\n\n4. If you are participating in a workshop or event that uses a workshop JupyterHub environment, ask your **workshop coordinator** for login instructions.\n\n---\n\n### If you are using a Jupyter session on **Pantarhei HPC**\nIf your browser cannot connect:\n1. Confirm that the SSH tunnel terminal is still running.\n2. If it exited, rerun the `ssh -N -L ...` command from the Slurm log file.\n3. If the log file does not show tunnel instructions, the job may still be queued. Check with:\n\n```bash\nsqueue -u $USER\n```\n\nWait until the job status shows `R` for running, then re-check the log.\n\nIf prompted for a token or password, copy the full Jupyter URL from the log file, including the `?token=...` portion.\n\n---\n\nIf you are not sure which JupyterHub you are using, check whether you are logging in through **HydroShare/CUAHSI**, **CIROH-2i2c with GitHub**, or **Pantarhei via SSH/Slurm**, then follow the matching steps above.",
+        "sources": [
+            "CIROH CyberInfrastructure > Public Cloud > CUAHSI JupyterHub",
+            "Analysis of precipitation data across the Logan River Watershed for the Year 2010",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub > HydroShare Integration",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Examples > Jupyter Notebook (Normal Partition)",
+            "Enabling Community Research with the Next Generation National Water Modeling Framework on HydroShare-Linked Computing Platforms"
+        ]
+    },
+    {
+        "topic": "Technical Support",
+        "question": "My data processing job failed—how can I troubleshoot?",
+        "answer": "I can’t determine the exact cause without the job type and log output, but the CIROH/Pantarhei materials suggest this troubleshooting flow.\n\n## 1. Find and inspect the job log\n\nFor Pantarhei Slurm jobs, start with the Slurm output file. Examples in the docs use names such as:\n\n- CPU Jupyter job: `jupyter-notebook-%J.log`\n- GPU Jupyter job: `gpu_%j.out`\n- VS Code tunnel job: `VSCode-.txt` pattern in the guide\n\nUse `tail` or `tail -f` on the output file to see the most recent messages.\n\n## 2. Check whether the job actually started\n\nIf the log is empty or missing expected startup instructions, the job may still be queued:\n\n```bash\nsqueue -u $USER\n```\n\nWait until the job state shows running, then re-check the log. The Jupyter GPU guide notes that some startup output may not appear until after modules load and a port is selected, which can take 30–60 seconds after the job starts.\n\n## 3. Check resource and wall-time issues\n\nIf the job stopped unexpectedly, confirm that your Slurm directives match the workload:\n\n- Increase `--time` if the job hit its wall-time limit.\n- Add memory, e.g. `--mem=64G`, if the work is memory-intensive.\n- Adjust `--ntasks`, `--cpus-per-task`, or partition as needed.\n- Use `gpu` or `gpu-more-time` for GPU work.\n\nThe VS Code tunneling guide notes that connections close when the Slurm job reaches its wall-time limit; the same principle applies to compute jobs.\n\n## 4. If it is a GPU job, verify GPU allocation\n\nFor GPU-enabled workflows, the GPU Jupyter guide recommends checking for `nvidia-smi` output in the log.\n\nIf `nvidia-smi` output is missing, the GPU was not allocated. Confirm your script includes:\n\n```bash\n#SBATCH --gpus-per-task=1\n```\n\nand resubmit the job.\n\nIf Python reports:\n\n```python\ntorch.cuda.is_available()\n```\n\nas `False`, the active conda environment may not match the CUDA version on the node. The guide recommends checking the CUDA version from `nvidia-smi` and reinstalling PyTorch with a matching CUDA wheel.\n\n## 5. Check module/environment problems\n\nIf a required module fails to load, verify that the module exists. For example, the VS Code guide suggests:\n\n```bash\nmodule avail VSCode\n```\n\nFor Jupyter workflows, the examples load Anaconda3 and may optionally activate a conda environment. If the job fails after environment activation, inspect the log around the module load or conda activation step.\n\n## 6. For Jupyter/interactive jobs, distinguish compute failure from tunnel failure\n\nIf the browser says “Unable to connect,” the job may still be running but the SSH tunnel may have closed. The Jupyter guides recommend confirming that the SSH tunnel terminal is still running. If it exited, re-run the `ssh -N -L ...` command from the job log.\n\nIf the browser prompts for a token or password, copy the full Jupyter URL from the log, including the `?token=...` portion.\n\n## 7. If this is an `ngen` build/test job\n\nThe `ngen` documentation recommends running tests locally before pushing changes. Build with tests enabled:\n\n```bash\n-DNGEN_WITH_TESTS:BOOL=ON\n```\n\nThen run unit tests, for example:\n\n```bash\n./cmake_build/test/test_unit\n```\n\nYou can also run an example `ngen` job:\n\n```bash\n./cmake_build/ngen data/catchment_data.geojson '' data/nexus_data.geojson '' data/example_bmi_multi_realization_config.json\n```\n\nIf automated tests fail, inspect the detailed test logs first. The documentation recommends clicking the failed test’s “Details” output and checking the error information near the bottom before rerunning. Rerun only after examining the failure.\n\n## 8. If this is a scheduled cloud data-processing job\n\nFor RIVR-style Cloud Scheduler → Cloud Run processing, the documentation highlights several specific checks:\n\n- Confirm the Scheduler URI is regional, e.g. using `us-west1-run.googleapis.com`.\n- After triggering, check `status.code`; an empty value means success.\n- Verify IAM permissions for secrets, storage, Cloud Run invocation, and Remote Config as applicable.\n- Ensure build-time self-verification catches missing tools, such as `ogr2ogr`, `tippecanoe`, and required Python imports.\n- Check whether plausibility gates failed the run.\n\n## 9. Cancel and resubmit if needed\n\nIf the job is stuck, misconfigured, or using the wrong resources, cancel it:\n\n```bash\nscancel <job_id>\n```\n\nThen fix the script and resubmit with `sbatch`.\n\nIf you share the job type, Slurm script, and the last 30–50 lines of the log, I can help narrow down the likely cause using the available CIROH guidance.",
+        "sources": [
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Examples > Jupyter Notebook (GPU Partition)",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Examples > Jupyter Notebook (Normal Partition)",
+            "ngen",
+            "Improving resource utilization and fault tolerance in large simulations via actors",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Examples > VSCode Tunneling on Pantarhei",
+            "RIVR"
+        ]
+    },
+    {
+        "topic": "Technical Support",
+        "question": "How do I optimize my computational resources?",
+        "answer": "To optimize computational resources for `datastreamcli` / NextGen datastream runs, focus on sizing the run, controlling parallelism, and choosing the right execution environment.\n\n### 1. Match hardware to run size\n\n`datastreamcli` runs can be memory- and compute-intensive. A major driver is the forcing processing step: `forcingprocessor` creates a data cube with dimensions:\n\n```text\nnumber of catchments × time steps × number of variables\n```\n\nBecause of this, memory use grows with both:\n\n- the spatial domain size, especially number of catchments\n- the simulation duration / number of time steps\n\nSo, larger domains or longer simulations can run out of memory even on capable machines.\n\nFor large NextGen runs, a dedicated host is often preferred over a shared machine to avoid memory pressure and resource contention.\n\n### 2. Control the number of processes\n\nBy default, unless you throttle it, `datastreamcli` uses approximately:\n\n```text\nnumber of host processors - 2\n```\n\nYou can control this with the `-n` argument.\n\nGuidance:\n\n- On a dedicated host: using the default is generally safe, and you may set `-n` up to the full host CPU count to maximize compute use.\n- On a shared host: reduce `-n` so you do not starve other programs or users.\n- On HPC systems such as Pantarhei: submit compute-heavy work through Slurm rather than running it directly on shared login nodes.\n\n### 3. Choose model configurations carefully\n\nRuntime and memory also depend on the NextGen realization file. More complex BMI module selections will generally require:\n\n- longer runtimes\n- more memory\n\nIf you are trying to reduce compute cost or fit within available resources, consider whether your selected NextGen modules are necessary for the experiment.\n\n### 4. Reuse or provide prebuilt inputs when appropriate\n\n`datastreamcli` is “batteries included” and can generate the required NextGen input files for you. However, advanced workflows can supply prebuilt inputs, such as:\n\n- `forcing.tar.gz`\n- `ngen-bmi-configs.tar.gz`\n\nThis can help when you want to use a different forcing-processing algorithm or reuse existing BMI module configurations instead of regenerating them.\n\n### 5. Use practical sizing expectations\n\nFor a domain of roughly 10,000–11,000 catchments, the documentation gives this benchmark:\n\n- 24 hourly time steps over VPU 09, about 11,000 catchments\n- AWS `t4g.2xlarge`\n- 8 vCPU, 32 GB RAM, ARM\n- 8 processes\n- CFE, PET, SLOTH, and NOM configuration\n- runtime: about 5 minutes\n\nThe guide also notes that memory per process can be on the order of:\n\n- about 1 GB per process for days-to-weeks simulations\n- about 4 GB per process for months-to-year simulations\n\nActual performance will vary by hardware, domain, duration, and NextGen configuration.\n\n### 6. Think about cost efficiency\n\nFor NRDS-style workflows, cost efficiency is scientifically important: cheaper methods can cover larger domains, run at finer cadence, produce longer records, and leave room for more datastreams. Optimizing processing code and avoiding unnecessary compute improves scalability.\n\nIn short: use a dedicated or scheduled compute environment for large runs, set `-n` deliberately, watch memory scaling with catchments and time steps, simplify model configurations when possible, and reuse prebuilt inputs where appropriate.",
+        "sources": [
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen Research Datastream > DatastreamCLI > Usage Guide",
+            "datastreamcli",
+            "ngen-datastream",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Examples > VSCode Tunneling on Pantarhei",
+            "A HIGH-RESOLUTION NATIONAL-SCALE HYDROLOGIC FORECAST SYSTEM FROM A GLOBAL ENSEMBLE LAND SURFACE MODEL1",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Accessing the Compute Nodes"
+        ]
+    },
+    {
+        "topic": "Technical Support",
+        "question": "I need help with processing large datasets—where do I start?",
+        "answer": "A good starting point is to **avoid downloading or processing the full dataset locally unless you truly need to**. Across the CIROH-related work in the context, the recurring recommendation is to make large hydrologic/geospatial datasets **analysis-ready, standards-compliant, and accessible through subsetting services or APIs**.\n\nHere are practical starting paths depending on your dataset and goal:\n\n### 1. If you need National Water Model streamflow forecasts\nStart with the **BigQuery/API approach for the U.S. National Water Model**.\n\nThat work was designed specifically because NWM data are hard to use directly: each NetCDF file represents one forecast time step for about **2.7 million stream segments**, so retrieving values for one stream can otherwise require downloading nationwide files. The API transforms NWM data into tabular form, stores it in **BigQuery**, and lets users query by forecast type, reference time, stream segment, and ensemble member.\n\n**Best starting point:** use the NWM BigQuery/API system if your task involves current or historical NWM forecasts.\n\n---\n\n### 2. If you are working with NetCDF or multidimensional gridded data\nStart by making the data **standards-compliant** before trying to serve or analyze it at scale.\n\nThe `cfbuild` work focuses on helping users create or update NetCDF datasets so they comply with the **Climate and Forecast Conventions** and **Attribute Conventions for Data Discovery**. This makes datasets more reliably usable through services like **THREDDS Data Server** and **OPeNDAP**.\n\n**Best starting point:** check whether your NetCDF data are CF-compliant; if not, use a tool/process like `cfbuild` to assign metadata, validate, and clean the dataset.\n\n---\n\n### 3. If you need to share large spatial datasets for modeling\nConsider using **server-side access and subsetting** instead of distributing large files.\n\nThe HydroShare integration study used **HydroShare connected with GeoServer and THREDDS Data Server** to expose large spatial datasets to models. This reduced the need for manual dataset preparation and supported reproducible environmental modeling workflows.\n\n**Best starting point:** publish or organize your data in a repository such as HydroShare, then expose it through services like GeoServer or THREDDS so models can retrieve only the needed spatial subset.\n\n---\n\n### 4. If files are too large for a normal computer\nBe cautious with national-scale rasters. One study found that GeoTIFFs larger than about **1 GB** can be difficult to manipulate or convert to NetCDF on many personal computers. In that case, the authors used **state-scale aggregation** as a practical compromise.\n\n**Best starting point:** break the data into practical spatial units—such as state-scale, watershed-scale, or another manageable aggregation—before processing.\n\n---\n\n### 5. If your workflow is web-based or interactive\nFor browser-based geospatial processing, the context points to two approaches:\n\n- **RasterJS**: a progressive web application approach for client-side raster processing, including online/offline watershed analysis.\n- **HydroCompute**: a client-side computational library for hydrology and environmental science that supports parallel computation using web technologies.\n\nThese are useful when you want to shift some computation to the client side rather than relying entirely on server memory and compute.\n\n**Best starting point:** if your users need interactive web-based analysis, consider whether client-side processing can reduce server load.\n\n---\n\n### Suggested first steps\n\n1. **Identify the data type**\n   - NWM forecast data?\n   - NetCDF multidimensional gridded data?\n   - GeoTIFF/raster data?\n   - Model input datasets?\n\n2. **Avoid full-file transfer if possible**\n   - Use APIs, BigQuery, THREDDS, OPeNDAP, GeoServer, or HydroShare-connected services.\n\n3. **Make the data analysis-ready**\n   - For NetCDF, prioritize CF-compliant metadata and validation.\n\n4. **Subset early**\n   - Query by stream reach, time, watershed, state, or other relevant spatial/temporal bounds.\n\n5. **Choose the processing location**\n   - Cloud/query service for very large datasets.\n   - Server-side services for reproducible model inputs.\n   - Client-side tools for interactive web workflows.\n\nIn short: **start by defining the smallest useful subset of the data, then choose an access method that lets you retrieve or process only that subset rather than downloading the full dataset.**",
+        "sources": [
+            "Design and implementation of a BigQuery dataset and application programmer interface (API) for the U.S. National Water Model",
+            "Building and Validating Multidimensional Datasets in Hydrology for Data and Mapping Web Service Compliance",
+            "Toward reproducible and interoperable environmental modeling: Integration of HydroShare with server-side methods for exposing large-extent spatial datasets to models",
+            "Towards progressive geospatial information processing on web systems: a case study for watershed analysis in Iowa",
+            "HydroCompute: An open-source web-based computational library for hydrology and environmental sciences",
+            "HydroShare retrospective: Science and technology advances of a comprehensive data and model publication environment for the water science domain"
+        ]
+    },
+    {
+        "topic": "Technical Support",
+        "question": "How do I report a bug or issue to CIROH IT support?",
+        "answer": "To report a bug or issue to CIROH IT support, use the channel that best matches your issue:\n\n- **For NGIAB / NGIAB-CloudInfra bugs or feature requests:**  \n  Submit an issue in the GitHub issue tracker:  \n  https://github.com/CIROH-UA/NGIAB-CloudInfra/issues  \n  The documentation says this is the best place for bugs and feature requests.\n\n- **For general CIROH IT help or inquiries:**  \n  Email: **ciroh-it-admin@ua.edu**  \n  Slack: **#ciroh-ua-it-support** in the CIROH Slack workspace  \n  *Slack requires access to the CIROH Slack workspace.*\n\n- **For CIROH Cloud services support, including AWS, Google Cloud, or 2i2c JupyterHub:**  \n  Email UA’s CIROH Cloud Team: **ciroh-it-support@ua.edu**  \n  Slack: **#ciroh-ua-it-admin**  \n  For AWS-specific support, you can also use **#aws-ciroh-support**.\n\n- **For community help:**  \n  CIROH monthly office hours are available; email **ciroh-it-admin@ua.edu** to receive the Teams meeting link and calendar invitation.",
+        "sources": [
+            "CIROH CyberInfrastructure > Public Cloud > CIROH Google Account",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Distributions > NGIAB-CloudInfra > Contact Us",
+            "NGIAB-CloudInfra",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH AWS Account",
+            "CIROH CyberInfrastructure - R2O Hybrid Cloud (R2OHC) Platform"
+        ]
+    },
+    {
+        "topic": "Data & Workflow Best Practices",
+        "question": "What are the best practices for managing CIROH datasets?",
+        "answer": "Best practices for managing CIROH datasets, based on CIROH’s Data and Code Sharing / Policy guidance, include:\n\n- **Make datasets openly accessible and reusable.** CIROH follows an open data policy intended to maximize the impact and broad use of data and research products produced by CIROH projects.\n\n- **Ensure reproducibility.** CIROH’s guiding principles emphasize that science should be reproducible, and that reproducibility is enabled through open access to data, source code, computational resources, and sufficient metadata.\n\n- **Use machine-readable, preferably open formats.** Environmental data collected or created under CIROH-supported work should be made available in forms that permit further analysis or reuse.\n\n- **Provide sufficient documentation and metadata.** Datasets should be documented well enough that users can independently read, understand, interpret, and use the data. CIROH recommends using open metadata standards where possible.\n\n- **Apply and document quality control.** Data should undergo quality control consistent with NOAA Information Quality Guidelines, and the QC process and results should be referenced in the metadata.\n\n- **Share data in a timely manner.** Data should be made publicly accessible no later than the earliest of:\n  - publication of a peer-reviewed article based on the data,\n  - two years after the data are collected and verified, or\n  - two years after the original grant end date, unless NOAA authorizes a delay.\n\n- **Include the required NOAA disclaimer.** Publicly released data produced under the award must include:  \n  “These data and related items of information have not been formally disseminated by NOAA, and do not represent any agency determination, view, or policy.”\n\n- **Use clear data citation practices.** Publications and derived products should cite source data using unambiguous identifiers such as DOIs when available. Data supporting peer-reviewed conclusions must be available in a form that permits verification and reproducibility.\n\n- **Acknowledge funding.** Scholarly publications should identify federal funding sources, include relevant grant programs and award numbers, and use FundRef/Crossref reporting when supported by the publisher.\n\n- **Deposit related manuscripts as required.** Final pre-publication manuscripts from NOAA-funded work must be submitted to the NOAA Institutional Repository after acceptance and no later than journal publication.\n\nIn short, CIROH datasets should be openly shared, well documented, quality controlled, machine-readable, citable, and released on the required timeline so they can support verification, reuse, and reproducible hydrologic research.",
+        "sources": [
+            "Policies and Best Practices",
+            "Policies and Best Practices > Data and Code Sharing",
+            "Policies and Best Practices > Data and Code Sharing > Policy and Guidance",
+            "Community Resource Documentation",
+            "CIROH CyberInfrastructure - R2O Hybrid Cloud (R2OHC) Platform",
+            "CIROH Hub"
+        ]
+    },
+    {
+        "topic": "Data & Workflow Best Practices",
+        "question": "How do I ensure reproducibility in my CIROH research?",
+        "answer": "To ensure reproducibility in CIROH research, align your work with CIROH’s open-science principles and NOAA data-sharing requirements:\n\n1. **Make research outputs openly accessible**\n   - CIROH’s guiding principle is that science is reproducible, and reproducibility is enabled through openness.\n   - Data, source code, computational resources, and metadata should be accessible enough for others to interpret, reuse, and verify your work.\n\n2. **Share environmental data in reusable formats**\n   - Data produced under CIROH/NOAA funding must be publicly visible and accessible in a timely manner.\n   - Use machine-readable formats, preferably existing open standards.\n   - Provide sufficient documentation and metadata so others can independently read and understand the data.\n\n3. **Document quality control**\n   - Data should undergo quality control consistent with NOAA Information Quality Guidelines.\n   - The QC process and results should be described or referenced in the metadata.\n\n4. **Use persistent identifiers and cite data**\n   - Publications based on data, and derived products, must cite the data used.\n   - Use unambiguous identifiers such as DOIs when available.\n   - All data and derived products supporting peer-reviewed conclusions must be available in a form that permits verification and reproducibility.\n\n5. **Choose appropriate sharing platforms**\n   - Use **HydroShare** for datasets that need formal publishing with a DOI, API access, spatial services such as THREDDS or WMS, or links to related datasets.\n   - Use **CIROH Cloud storage**, such as Amazon S3 through CIROH AWS, Google Buckets, Azure, or on-premise options, for large datasets, cloud-linked workflows, or National Water Model-related data.\n   - Consider linking cloud-hosted data from HydroShare to improve discoverability.\n   - Use **Water Prediction Node** as another data-hosting option where appropriate.\n\n6. **Share code and computational workflows**\n   - CIROH guidance recommends using platforms such as GitHub for code development and sharing.\n   - For citable software snapshots, the recommendations identify Zenodo as an option for DOI-based archiving.\n   - HydroShare-hosted Jupyter notebooks can support reproducible, launchable computational artifacts, especially when integrated with CIROH/CUAHSI JupyterHub resources.\n\n7. **Record modeling decisions and provenance**\n   - Reproducibility problems often arise when modeling choices and their rationale are underdocumented.\n   - CIROH-related publication evidence highlights systematic documentation, FAIR-aligned records, uncertainty/confidence notes, and provenance tracking as ways to make assumptions and limitations transparent and revisitable.\n\n8. **Make data available on time**\n   - Data accessibility must occur no later than the earliest of:\n     - publication of a peer-reviewed article based on the data,\n     - two years after the data are collected and verified, or\n     - two years after the original grant end date,\n   unless NOAA authorizes a delay.\n\n9. **Deposit manuscripts and acknowledge funding**\n   - Final pre-publication manuscripts of NOAA-funded scholarly publications must be submitted to the NOAA Institutional Repository after acceptance and no later than journal publication.\n   - Scholarly publications must acknowledge relevant grant programs and award numbers, and use FundRef/Crossref funding reporting if supported by the publisher.\n\nIn short: document your data, code, models, workflows, assumptions, QC, and provenance; publish data and derived products with persistent identifiers; use CIROH-recommended repositories and cloud services; and meet NOAA/CIROH timing, citation, manuscript, and funding-acknowledgment requirements.",
+        "sources": [
+            "Policies and Best Practices > Data and Code Sharing > Policy and Guidance",
+            "Toward Automated Scientific Discovery in Hydrology: The Opportunities and Dangers of AI Augmented Research Frameworks",
+            "Toward reproducible and interoperable environmental modeling: Integration of HydroShare with server-side methods for exposing large-extent spatial datasets to models",
+            "Policies and Best Practices",
+            "Policies and Best Practices > Data and Code Sharing",
+            "Policies and Best Practices > Data and Code Sharing > Recommendations"
+        ]
+    },
+    {
+        "topic": "Data & Workflow Best Practices",
+        "question": "What tools are available for data visualization in CIROH?",
+        "answer": "Based on the provided CIROH context, the available visualization-related tools/resources include:\n\n1. **Visualization and Analysis Tools**  \n   - An interactive visualization platform for hydrological data analysis.  \n   - Features include **customizable dashboards** and **analytical workflows**.  \n   - Docs: https://hub.ciroh.org/docs/products/visualization/  \n   - Note: the detailed documentation excerpt for this page is empty, so no additional specifics are available in the provided context.\n\n2. **CIROH RIVR App**  \n   - A mobile/web app for viewing **real-time river conditions** and **National Water Model forecasts**.  \n   - Visualization features include an **interactive map**, station detail pages, **hydrograph visualizations**, and alternate views such as a “wave view.”  \n   - Docs: https://hub.ciroh.org/docs/products/mobile-apps/RIVR/\n\n3. **NGIAB Interactive Visualization**  \n   - For NextGen In A Box workflows, the NGIAB documentation says automatic interactive visualization is available when running NGIAB interactively using the `guide.sh` script.  \n   - Docs: https://hub.ciroh.org/docs/products/ngiab-ecosystem/ngiab/components/ngiab-preprocessor/\n\n4. **SDML FIM Ecosystem Website**  \n   - A CIROH Flood Inundation Mapping ecosystem with open-source tools for generating, simulating, evaluating, benchmarking, and **observing flood inundation maps**.  \n   - Resource: https://www.hydroshare.org/resource/a07c539e628446cb8899d0605dbbe12e/\n\nIn short, CIROH supports visualization through dashboard-style hydrologic analysis tools, the RIVR river monitoring/forecast app, NGIAB interactive visualization workflows, and flood inundation mapping tools.",
+        "sources": [
+            "Community Resource Documentation",
+            "SDML FIM Ecosystem Website",
+            "CIROH Hub",
+            "Community Resource Documentation > Visualization and Analysis Tools",
+            "Community Resource Documentation > Mobile Apps > CIROH RIVR App",
+            "Community Resource Documentation > Community NextGen Ecosystem > NextGen In A Box > Components > NGIAB Data Preprocess"
+        ]
+    },
+    {
+        "topic": "Data & Workflow Best Practices",
+        "question": "How do I convert between different hydrological data formats?",
+        "answer": "The provided context does not include a general, step-by-step guide for converting between all hydrological data formats. However, it does support several common conversion/access patterns used in CIROH and National Water Model workflows:\n\n### 1. NetCDF → time series / CSV\n\nNational Water Model outputs are stored in NetCDF formats, including:\n\n1. **1 km gridded NetCDF** for land surface variables and forcing data  \n2. **100 m / 250 m gridded NetCDF** for ponded water depth and depth to soil saturation  \n3. **Point-type NetCDF** for stream routing and reservoir variables  \n\nFor streamflow or routing outputs, a common workflow is to extract data by **NWM feature_id / reach ID** and export the resulting time series to CSV. The Data Access documentation describes an example using **Python, xarray, and s3fs** to query NWM Zarr channel output by `feature_id` and export the time series to CSV.\n\nFIMserv uses a similar pattern: it extracts NWM retrospective or forecast discharge by `feature_id` and converts those values into **CSV discharge inputs** for flood inundation mapping.\n\n---\n\n### 2. NetCDF archives → cloud-optimized access using Zarr or kerchunk\n\nThe context describes several NWM retrospective datasets available as **NetCDF and/or Zarr** on cloud storage. Zarr is used for cloud-friendly access with tools like **xarray**, allowing users to select only the needed variables, locations, and time ranges before loading data into memory.\n\nCIROH also provides **kerchunk catalogs**, which map NWM NetCDF archives into cloud-optimized access patterns. In practice, kerchunk can let you work with collections of NetCDF files more like a consolidated cloud dataset, though the provided context does not give detailed kerchunk commands.\n\n---\n\n### 3. Modeled streamflow → observed streamflow comparison\n\nThe training workflow materials show how to acquire:\n\n- observed USGS streamflow through NWIS/dataretrieval, and  \n- modeled NWM retrospective streamflow from cloud-friendly Zarr archives,\n\nthen manipulate and compare the time series in Python.\n\nA key step is making sure the two datasets have compatible:\n\n- units,\n- time zones,\n- sampling rates,\n- time ranges,\n- variable names or standardized workflow outputs.\n\nThe materials emphasize putting this kind of transformation in a “Manipulate Data” stage of the workflow.\n\n---\n\n### 4. Unit conversion: cfs ↔ cms\n\nThe workshop materials explicitly note that different services use different native units:\n\n| Source | Native unit |\n|---|---|\n| NOAA NWPS API | reconciled to ft³/s in notebook |\n| CIROH NWM API | m³/s, converted in notebook |\n| USGS NWIS discharge | ft³/s |\n| GEOGLOWS streamflow | m³/s |\n\nThe context gives one specific conversion:\n\n```text\nUSGS discharge is converted to cms by multiplying by 0.028317.\n```\n\nSo:\n\n```python\ncms = cfs * 0.028317\n```\n\nThe reverse conversion is implied mathematically, but not explicitly stated in the context.\n\n---\n\n### 5. Forecast discharge → inundation mapping input\n\nFIMserv converts NWM or GeoGLOWS discharge products into the inputs needed for flood inundation mapping. Specifically:\n\n- NWMv3.0 retrospective hourly discharge is accessed from NOAA public AWS S3.\n- NWMv3.0 forecast discharge is accessed from Google Cloud Storage in NetCDF format.\n- Forecast products are extracted by `feature_id`.\n- FIMserv converts the extracted discharge into CSV inputs for inundation mapping.\n\n---\n\n### Practical CIROH-supported pattern\n\nA typical supported workflow is:\n\n1. Identify the source dataset, such as NWM NetCDF, Zarr, API streamflow, or USGS NWIS.\n2. Open the data using an appropriate Python tool, such as `xarray` for NetCDF/Zarr.\n3. Select only the needed location, usually by `feature_id`, reach ID, gauge ID, or COMID.\n4. Select the needed time range and variable.\n5. Convert units if needed, for example cfs to cms.\n6. Export to the desired analysis format, commonly a pandas time series or CSV.\n\nIn short: the context supports conversion workflows such as **NetCDF/Zarr to time series**, **time series to CSV**, and **unit harmonization between cfs and cms**, but it does not provide a comprehensive format-conversion manual for every hydrological data format.",
+        "sources": [
+            "Community Resource Documentation > Data Management and Access Tools > Data Access",
+            "FIMserv v.1.0: A tool for streamlining Flood Inundation Mapping (FIM) using the United States operational hydrological forecasting framework",
+            "Workshop: Will it flood? Accessing and analyzing the US National Water Model forecasts through public APIs.",
+            "training-data-workflows-101",
+            "Conceptual Framework for the National Flood Interoperability Experiment",
+            "Assessing and Enhancing National Water Model Streamflow Predictions for Montane Catchments in the Northeastern United States"
+        ]
+    },
+    {
+        "topic": "Policies & Administration",
+        "question": "What are CIROH’s usage policies?",
+        "answer": "CIROH’s usage policies in the provided context cover **data/code sharing** and **cyberinfrastructure use**.\n\n### Data and code sharing policy\nCIROH is committed to an **open data policy** intended to maximize the impact and broad use of CIROH-produced data and research products while meeting federal data-sharing requirements.\n\nKey principles include:\n\n- Science should be reproducible.\n- Reproducibility is enabled by openness.\n- Open science requires access to data, source code, computational resources, and sufficient metadata.\n- CIROH research products are publicly funded and should be broadly accessible.\n\nCIROH follows **NOAA’s Data Sharing Directive**, which applies to CIROH and its sub-recipients/subcontractors. Environmental data created or collected under CIROH-supported work must be:\n\n- Publicly visible and accessible in a timely manner.\n- Free or available at minimal distribution cost.\n- Provided in machine-readable, preferably open, formats.\n- Sufficiently documented with metadata.\n- Quality controlled, with QC processes described in metadata.\n\nData must generally be made accessible no later than the earliest of:\n\n- Publication of a peer-reviewed article based on the data,\n- Two years after the data are collected and verified,\n- Two years after the original grant end date,\n\nunless NOAA authorizes a delay.\n\nPublicly released data must include the NOAA disclaimer:\n\n> “These data and related items of information have not been formally disseminated by NOAA, and do not represent any agency determination, view, or policy.”\n\nPublications must acknowledge federal funding, including grant programs and award numbers, and use FundRef/Crossref when supported by the publisher. Final pre-publication manuscripts from NOAA-funded work must be submitted to the **NOAA Institutional Repository** after acceptance and no later than publication.\n\nPublications and derived products must cite supporting data using clear identifiers such as DOIs when available.\n\n### Cyberinfrastructure usage and access\nCIROH provides access to:\n\n- Public cloud services,\n- HPC resources,\n- On-premises infrastructure,\n\nto support research projects by CIROH members and partners.\n\nUse of CIROH cyberinfrastructure is governed by the **Standard Operating Procedures for CIROH Cyberinfrastructure**, which define processes for administering CIROH cloud and on-premise resources and provisioning researcher accounts.\n\nFor access guidance, users are directed to the **Infrastructure Access** page. Questions about SOPs can be sent to:\n\n**ciroh-it-support@ua.edu**\n\n### Overall policy purpose\nCIROH’s policies and best-practice guidance are intended to help researchers comply with CIROH’s **Data, Code, and Infrastructure Policy** for different kinds of research products, including data, software/code, and computational infrastructure use.",
+        "sources": [
+            "Policies and Best Practices > Data and Code Sharing > Policy and Guidance",
+            "Policies and Best Practices > Data and Code Sharing",
+            "CIROH CyberInfrastructure > Infrastructure Access",
+            "Policies and Best Practices",
+            "CIROH Hub",
+            "Policies and Best Practices > Cyberinfrastructure > Standard Operating Procedures"
+        ]
+    },
+    {
+        "topic": "Policies & Administration",
+        "question": "How much compute time am I allocated?",
+        "answer": "It depends on what you request in Slurm and which partition/queue you use.\n\nFrom the Pantarhei docs:\n\n- If you **do not specify a time limit**, Slurm’s default is **30 minutes of wall time** and **1 node**.\n- You can request a different wall time with `--time`, for example:\n\n```bash\nsalloc --nodes 1 --partition normal --time 01:00:00\n```\n\nor in an `sbatch` script:\n\n```bash\n#SBATCH --time=01:00:00\n```\n\n- The `normal` partition documentation notes a maximum of **up to 7 days**.\n- Pantarhei supports long-running jobs **up to seven days** for jobs using up to **6 full nodes**.\n- The maximum job size mentioned is **240 CPU cores**; larger needs should be discussed with Pantarhei support.\n\nFor an already-running job, check what you were allocated with:\n\n```bash\nsqueue --me\n```\n\nor inspect the job details with Slurm tools such as `scontrol show job` or `sacct`.",
+        "sources": [
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Examples > VSCode Tunneling on Pantarhei",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Accessing the Compute Nodes",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Examples > Interactive Node",
+            "CIROH CyberInfrastructure > On-Premises > Pantarhei > Running Jobs > Running Jobs on Compute Nodes",
+            "Accurate and Efficient Numerical Simulation of Land Models Using SUMMA With SUNDIALS",
+            "RIVR"
+        ]
+    },
+    {
+        "topic": "Policies & Administration",
+        "question": "What are the CIROH data sharing policies?",
+        "answer": "CIROH’s data sharing policies are based on an open-science approach and follow NOAA’s Data and Publication Sharing Directive, which is part of CIROH’s Cooperative Agreement with NOAA. CIROH is responsible for ensuring that these requirements are met by CIROH investigators, sub-recipients, and subcontractors.\n\nKey CIROH data sharing policy requirements include:\n\n- **Open and reproducible science:** CIROH expects research outputs produced with public funding to be broadly accessible. Reproducibility is supported through open access to data, source code, computational resources, and sufficient metadata.\n\n- **Public access to environmental data:** Environmental data collected or created under CIROH-supported grants, cooperative agreements, or contracts must be made publicly visible and accessible in a timely manner, free of charge or at minimal cost.\n\n- **Reusable formats and documentation:** Shared data must be provided in a form that permits further analysis and reuse. Data should be machine-readable, preferably using open format standards, and sufficiently documented with metadata so users can independently understand and use them.\n\n- **Quality control:** Data should undergo quality control consistent with NOAA Information Quality Guidelines, and the QC process and results should be referenced in the metadata.\n\n- **Timeliness:** Data must be made accessible no later than the earliest of:\n  - publication of a peer-reviewed article based on the data,\n  - two years after the data are collected and verified, or\n  - two years after the original grant end date, not including extensions or follow-on funding,  \n  unless NOAA authorizes a delay.\n\n- **Required disclaimer:** Publicly released data produced under the award must include the statement:  \n  “These data and related items of information have not been formally disseminated by NOAA, and do not represent any agency determination, view, or policy.”\n\n- **Consequences for failure to share:** Failing or delaying data sharing in accordance with the Data Management Plan, unless authorized by NOAA, may lead to enforcement actions and may affect future NOAA award decisions.\n\n- **Funding acknowledgment:** Scholarly publications must identify federal funding sources, including relevant grant programs and award numbers. If supported by the publisher, funding sources should also be reported using FundRef/Crossref.\n\n- **Manuscript submission:** Final pre-publication manuscripts of NOAA-funded scholarly publications must be submitted to the NOAA Institutional Repository after acceptance and no later than journal publication. NOAA will make the manuscript publicly visible after a one-year embargo.\n\n- **Data citation:** Publications and derived products must cite the data used, preferably with persistent identifiers such as DOIs. Data and derived products supporting peer-reviewed conclusions must be available in a form that allows verification and reproducibility.\n\nCIROH’s policy defines “data” in this context as **environmental data**, including recorded and derived environmental observations, measurements, metadata, related documentation, digital audio or video recordings of environmental phenomena, numerical model outputs used to support peer-reviewed publications, and certain laboratory or controlled-environment data.\n\nThe policy excludes items such as laboratory notebooks, preliminary analyses, draft papers, future research plans, peer review reports, colleague communications, and physical objects.",
+        "sources": [
+            "Policies and Best Practices > Data and Code Sharing > Policy and Guidance",
+            "Policies and Best Practices > Data and Code Sharing",
+            "CIROH Hub",
+            "Policies and Best Practices",
+            "CIROH CyberInfrastructure > Infrastructure Access",
+            "Policies and Best Practices > Data and Code Sharing > Recommendations"
+        ]
+    },
+    {
+        "topic": "Policies & Administration",
+        "question": "Are there restrictions on using CIROH resources for commercial work?",
+        "answer": "The provided context does **not state a specific restriction or prohibition on using CIROH resources for commercial work**.\n\nWhat it does say:\n\n- CIROH cyberinfrastructure is provided “to support the research projects of CIROH’s members and partners.”\n- CIROH-2i2c JupyterHub is “free to use for consortium members,” with costs covered by CIROH Infrastructure project funds.\n- CIROH GitHub project terms say CIROH code is provided “as is,” and that references to commercial products/services do **not** imply CIROH endorsement. CIROH’s seal and logo may not be used to imply endorsement of any commercial product or activity.\n\nSo, based on the available context: **commercial use is not directly addressed**, but CIROH resources are framed as supporting CIROH member/partner research, and users must not imply CIROH endorsement of commercial products or activities. For a definitive answer, the context points users to the formal cyberinfrastructure Standard Operating Procedures, but those SOP details are not included here.",
+        "sources": [
+            "Policies and Best Practices > Data and Code Sharing > Policy and Guidance",
+            "CIROH CyberInfrastructure > Infrastructure Access",
+            "CIROH CyberInfrastructure > Public Cloud > CIROH-2i2c JupyterHub",
+            "CIROH-open-source-project-template",
+            "Policies and Best Practices > Data and Code Sharing",
+            "CIROH Hub"
+        ]
+    }
+]

@@ -1,0 +1,437 @@
+[
+    {
+        "answer": "## What is NGIAB?\n\n**NGIAB stands for “NextGen In A Box.”** It packages the NextGen Water Resources Modeling Framework and its modeling dependencies into containers, so you can run hydrologic simulations without compiling and configuring everything yourself. Think of **NextGen as the modeling framework and NGIAB as a ready-to-run software environment around it**—not a separate hydrologic model. ([hub.ciroh.org](https://hub.ciroh.org/docs/products/ngiab/?utm_source=openai))\n\nFor a first local run, I recommend **the Docker-based `NGIAB-CloudInfra` distribution with a supplied example dataset**. Despite “Cloud” in its name, it supports personal computers. Start with the example before preparing your own watershed. ([hub.ciroh.org](https://hub.ciroh.org/docs/products/ngiab/?utm_source=openai))\n\n## 1. Prepare your computer\n\nCIROH lists **Windows with WSL, macOS, or Linux**, with **8 GB RAM as a recommended minimum**, plus Docker and Git. ([ngiab.ciroh.org](https://ngiab.ciroh.org/training-NGIAB-101/?utm_source=openai))\n\n- **Windows:** Install WSL with an Ubuntu distribution, then install and launch Docker Desktop using its WSL 2 backend. Run the Bash commands below in **Ubuntu/WSL**, not PowerShell or the `docker-desktop` distribution. ([ngiab.ciroh.org](https://ngiab.ciroh.org/training-NGIAB-101/installation.html))\n- **macOS:** Install and launch Docker Desktop; choose the installer matching your Mac. ([docs.docker.com](https://docs.docker.com/desktop/setup/install/mac-install/))\n- **Linux:** Follow Docker’s installation instructions for your distribution and ensure Docker is running. ([docs.docker.com](https://docs.docker.com/desktop/setup/install/linux/))\n\nIn your terminal, check:\n\n```bash\ngit --version\ndocker run hello-world\n```\n\n**Do not proceed until Docker’s test succeeds.** CIROH uses this test to verify the container environment. ([ngiab.ciroh.org](https://ngiab.ciroh.org/training-NGIAB-101/installation.html))\n\n## 2. Download a prepared example\n\nThe official tutorial provides the small **AWI-007** example—about **1.87 MB compressed**. These commands use `curl` to download the same archive supplied by CIROH: ([ngiab.ciroh.org](https://ngiab.ciroh.org/training-NGIAB-101/installation.html))\n\n```bash\nmkdir -p ~/NextGen/ngen-data\ncd ~/NextGen/ngen-data\n\ncurl -fLO https://ciroh-ua-ngen-data.s3.us-east-2.amazonaws.com/AWI-007/AWI_16_2863657_007.tar.gz\ntar -xf AWI_16_2863657_007.tar.gz\n\nls\n```\n\nYou should now have an extracted directory named `AWI_16_2863657_007`, not just the archive. ([ngiab.ciroh.org](https://ngiab.ciroh.org/training-NGIAB-101/installation.html))\n\n## 3. Get NGIAB and start its interactive guide\n\n**Windows/WSL users:** Before cloning, CIROH recommends disabling Git’s CRLF conversion so the shell scripts retain Linux line endings:\n\n```bash\ngit config --global core.autocrlf false\n```\n\nThen run these commands on any supported operating system: ([ngiab.ciroh.org](https://ngiab.ciroh.org/training-NGIAB-101/aio.html))\n\n```bash\ncd ~/NextGen\ngit clone https://github.com/CIROH-UA/NGIAB-CloudInfra.git\ncd NGIAB-CloudInfra\n./guide.sh\n```\n\n## 4. Follow the prompts\n\n- **Data directory:** Supply the **full path to the extracted example folder**—the folder containing `config`, `forcings`, and related inputs. To obtain that path, run this in another terminal:\n\n  ```bash\n  cd ~/NextGen/ngen-data/AWI_16_2863657_007\n  pwd\n  ```\n\n- **Container image:** Follow the prompts to obtain the NGIAB image if it is not already present.\n- **Execution mode:** Serial or parallel is supported. For a simple first check, I suggest serial.\n- **Console output:** Keep it visible rather than redirecting it to `/dev/null`, so you can follow the run. ([ngiab.ciroh.org](https://ngiab.ciroh.org/training-NGIAB-101/aio.html))\n\n## 5. Check the results\n\nModel results are saved in the example run directory’s **`outputs/`** subfolder. After execution, the guide offers optional **TEEHR evaluation** and **visualization**; you can leave those for after your first successful simulation. ([github.com](https://github.com/CIROH-UA/NGIAB-CloudInfra/blob/main/docs/03_01_CONTAINERS.md))\n\nIf something fails, first check that Docker is running and that you launched `guide.sh` from `~/NextGen/NGIAB-CloudInfra`. The official **NGIAB 101 Installation and Setup** lesson is the step-by-step reference for this workflow. ([ngiab.ciroh.org](https://ngiab.ciroh.org/training-NGIAB-101/installation.html))\n\nOnce the example works, the **Data Preprocessor** is the next tool to learn: it prepares watershed subsets, meteorological forcings, and model configurations for your own study area. ([github.com](https://github.com/CIROH-UA/NGIAB_data_preprocess/blob/main/README.md?utm_source=openai))\n\n**What operating system are you using—Windows, macOS, or Linux?**",
+        "sources": [
+            "NextGen In A Box | CIROH Hub — https://hub.ciroh.org/docs/products/ngiab/?utm_source=openai",
+            "NGIAB 101: Summary and Setup — https://ngiab.ciroh.org/training-NGIAB-101/?utm_source=openai",
+            "NGIAB 101: Installation and Setup — https://ngiab.ciroh.org/training-NGIAB-101/installation.html",
+            "Install Docker Desktop on Mac | Docker Docs — https://docs.docker.com/desktop/setup/install/mac-install/",
+            "Install Docker Desktop on Linux | Docker Docs — https://docs.docker.com/desktop/setup/install/linux/",
+            "NGIAB 101: All in One View — https://ngiab.ciroh.org/training-NGIAB-101/aio.html",
+            "NGIAB-CloudInfra/docs/03_01_CONTAINERS.md at main · CIROH-UA/NGIAB-CloudInfra · GitHub — https://github.com/CIROH-UA/NGIAB-CloudInfra/blob/main/docs/03_01_CONTAINERS.md",
+            "NGIAB_data_preprocess/README.md at main · CIROH-UA/NGIAB_data_preprocess · GitHub — https://github.com/CIROH-UA/NGIAB_data_preprocess/blob/main/README.md?utm_source=openai"
+        ],
+        "cited_urls": [
+            {
+                "title": "NextGen In A Box | CIROH Hub",
+                "url": "https://hub.ciroh.org/docs/products/ngiab/?utm_source=openai"
+            },
+            {
+                "title": "NGIAB 101: Summary and Setup",
+                "url": "https://ngiab.ciroh.org/training-NGIAB-101/?utm_source=openai"
+            },
+            {
+                "title": "NGIAB 101: Installation and Setup",
+                "url": "https://ngiab.ciroh.org/training-NGIAB-101/installation.html"
+            },
+            {
+                "title": "Install Docker Desktop on Mac | Docker Docs",
+                "url": "https://docs.docker.com/desktop/setup/install/mac-install/"
+            },
+            {
+                "title": "Install Docker Desktop on Linux | Docker Docs",
+                "url": "https://docs.docker.com/desktop/setup/install/linux/"
+            },
+            {
+                "title": "NGIAB 101: All in One View",
+                "url": "https://ngiab.ciroh.org/training-NGIAB-101/aio.html"
+            },
+            {
+                "title": "NGIAB-CloudInfra/docs/03_01_CONTAINERS.md at main · CIROH-UA/NGIAB-CloudInfra · GitHub",
+                "url": "https://github.com/CIROH-UA/NGIAB-CloudInfra/blob/main/docs/03_01_CONTAINERS.md"
+            },
+            {
+                "title": "NGIAB_data_preprocess/README.md at main · CIROH-UA/NGIAB_data_preprocess · GitHub",
+                "url": "https://github.com/CIROH-UA/NGIAB_data_preprocess/blob/main/README.md?utm_source=openai"
+            }
+        ],
+        "consulted_urls": [
+            {
+                "title": "",
+                "url": "https://ngiab.ciroh.org/training-NGIAB-101/aio.html"
+            },
+            {
+                "title": "",
+                "url": "https://ngiab.ciroh.org/training-NGIAB-101/"
+            },
+            {
+                "title": "",
+                "url": "https://ngiab.ciroh.org/training-NGIAB-101/instructor/ways-to-run-NGIAB.html"
+            },
+            {
+                "title": "",
+                "url": "https://hub.ciroh.org/docs/products/ngiab/"
+            },
+            {
+                "title": "",
+                "url": "https://github.com/CIROH-UA/NGIAB_data_preprocess/blob/main/README.md"
+            },
+            {
+                "title": "",
+                "url": "https://www.goodfirstissue.org/CIROH-UA"
+            },
+            {
+                "title": "",
+                "url": "https://repository.library.noaa.gov/view/noaa/72761/noaa_72761_DS1.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://hub.ciroh.org/"
+            },
+            {
+                "title": "",
+                "url": "https://hub.ciroh.org/docs/products/ngiab-ecosystem/"
+            },
+            {
+                "title": "",
+                "url": "https://hub.ciroh.org/blog/"
+            },
+            {
+                "title": "",
+                "url": "https://hub.ciroh.org/docs/products/ngiab/distributions/nextgen-2i2c/"
+            },
+            {
+                "title": "",
+                "url": "https://ngiab.ciroh.org/training-NGIAB-101/devcon25js.html"
+            },
+            {
+                "title": "",
+                "url": "https://hub.ciroh.org/docs/services/cloudservices/google-cloud/"
+            },
+            {
+                "title": "",
+                "url": "https://docs.ciroh.org/assets/files/DevCon25-PlenaryKeyNote-Arpita-Dan-67d90820666d6780a04b5512bc0572df.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://d197for5662m48.cloudfront.net/documents/publicationstatus/238527/preprint_pdf/a2c2ff2a1fda01ec34739197cc5b1fa0.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://ams.confex.com/ams/106ANNUAL/mediafile/Handout/Paper470335/Tarboton_Hydroshare_AMS_1_27_26.pdf"
+            }
+        ],
+        "web_search_calls": 5,
+        "usage": {
+            "input_tokens": 37474,
+            "output_tokens": 1547,
+            "total_tokens": 39021
+        },
+        "preserve_context": false,
+        "response_id": "resp_08bb0554662a64d6006afc78d68ebc87d2a184699c8be8301f",
+        "previous_response_id": null,
+        "topic": "GitHub (also CIROH Hub)",
+        "question": "I'm new to CIROH and keep hearing about NGIAB. What is it, and how do I get it running on my computer for the first time?",
+        "model": "gpt-6.1-sol",
+        "baseline": "llm_with_web_search_no_local_rag",
+        "elapsed_seconds": 39.77,
+        "error": null,
+        "compact_context": false,
+        "compact_threshold": null,
+        "reasoning_context_requested": "all_turns",
+        "web_search_context_size": "medium"
+    },
+    {
+        "answer": "**Yes—CIROH researchers have run LSTMs directly inside NextGen, not just used them to post-process National Water Model forecasts.** A clear example is Jonathan M. Frame and colleagues’ *“Machine Learning for a Heterogeneous Water Modeling Framework,”* published in **JAWRA on February 10, 2025**, following a presentation at CIROH’s 2024 developers conference. The work came from the CIROH-supported National Water Center Innovators Program Summer Institute. ([onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000?af=R&utm_source=openai))\n\n### What they tested—and found\n\n- **An hourly LSTM running across New England inside NextGen.** They trained on CAMELS gauged watersheds, then applied the model to NextGen’s much smaller hydrofabric catchments. The regional average flow-duration curve matched observed **higher flows reasonably well**, but **slightly overestimated the lowest flows**. This demonstrated promising transfer across catchment scales—not perfect prediction at every location. ([onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000?utm_source=openai))\n\n- **LSTM versus other models and ML-weighted ensembles.** LSTM was the strongest individual model in their comparison, but a **random-forest-weighted multimodel ensemble generally performed better**. Importantly, the authors framed this as a model-selection demonstration, not proof of universal LSTM superiority: LSTM test basins were withheld from training, while the other models were calibrated or trained individually. ([onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000?utm_source=openai))\n\n- **How much catchment information the LSTM needs.** In a separate sensitivity experiment across **131 withheld basins**, the best median Nash–Sutcliffe efficiency was about **0.62**, using **10 PCA-derived catchment attributes**. Adding more attributes did not improve that configuration. That score should **not** be interpreted as the accuracy of the routed New England NextGen experiment. ([onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000?utm_source=openai))\n\n- **Related differentiable hydrologic models.** Their δCFE experiments improved peak-flow predictions, but sometimes at the expense of physically representative internal hydrologic states—a caution against judging models solely by discharge accuracy. ([repository.library.noaa.gov](https://repository.library.noaa.gov/view/noaa/72811?utm_source=openai))\n\n### Bottom line\n\nThe evidence supports **LSTM as a working, promising NextGen component**, with low-flow behavior and catchment-scale training still needing attention. CIROH’s associated project also reports demonstrated BMI integration, ensemble prediction, state saving, and restart capabilities. That is stronger evidence of practical integration than a stand-alone ML experiment, but not proof that LSTM is best everywhere. ([onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000?af=R&utm_source=openai))\n\n**Sources to explore:**\n- [Paper and NOAA repository record](https://repository.library.noaa.gov/view/noaa/72811)\n- [CIROH project description](https://ciroh.ua.edu/research-project/deep-learning-modeling-and-data-assimilation-capabilities-in-the-nextgen-framework/)\n- [NextGen LSTM module record on HydroShare](https://www.hydroshare.org/resource/881959bd0602490494f29dd1f674ebce/)",
+        "sources": [
+            "Machine Learning for a Heterogeneous Water Modeling Framework — https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000?af=R&utm_source=openai",
+            "Machine Learning for a Heterogeneous Water Modeling Framework — https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000?utm_source=openai",
+            "Machine Learning for a Heterogeneous Water Modeling Framework — https://repository.library.noaa.gov/view/noaa/72811?utm_source=openai"
+        ],
+        "cited_urls": [
+            {
+                "title": "Machine Learning for a Heterogeneous Water Modeling Framework",
+                "url": "https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000?af=R&utm_source=openai"
+            },
+            {
+                "title": "Machine Learning for a Heterogeneous Water Modeling Framework",
+                "url": "https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000?utm_source=openai"
+            },
+            {
+                "title": "Machine Learning for a Heterogeneous Water Modeling Framework",
+                "url": "https://repository.library.noaa.gov/view/noaa/72811?utm_source=openai"
+            }
+        ],
+        "consulted_urls": [
+            {
+                "title": "",
+                "url": "https://ciroh.ua.edu/research-project/deep-learning-modeling-and-data-assimilation-capabilities-in-the-nextgen-framework/"
+            },
+            {
+                "title": "",
+                "url": "https://ciroh.ua.edu/abstracts/improving-the-nwm-streamflow-predictions-using-a-hybrid-lstm-model-across-climatic-regions/"
+            },
+            {
+                "title": "",
+                "url": "https://ciroh.ua.edu/abstracts/machine-learning-for-a-heterogeneous-water-modeling-framework/"
+            },
+            {
+                "title": "",
+                "url": "https://github.com/CIROH-UA/ngen-datastream/blob/main/docs/nrds/DATASTREAMS.md"
+            },
+            {
+                "title": "",
+                "url": "https://ciroh.ua.edu/abstracts/leveraging-probabilistic-forecasting-in-nextgen-evaluating-gefs-based-streamflow-predictions-across-hydrologic-models/"
+            },
+            {
+                "title": "",
+                "url": "https://ciroh.ua.edu/abstracts/informing-post-wildfire-hydrologic-modeling-with-lstm-based-streamflow-models/"
+            },
+            {
+                "title": "",
+                "url": "https://hub.ciroh.org/staging/main/blog/nextgen-research-datastream-april-2026/"
+            },
+            {
+                "title": "",
+                "url": "https://ciroh.ua.edu/abstracts/towards-an-operational-early-warning-system-for-precipitation-and-flood-nowcasting/"
+            },
+            {
+                "title": "",
+                "url": "https://ciroh.ua.edu/abstracts/experimental-use-of-the-nextgen-water-resources-modeling-framework-for-streamflow-prediction-in-clear-creek-colorado/"
+            },
+            {
+                "title": "",
+                "url": "https://www.hydroshare.org/resource/881959bd0602490494f29dd1f674ebce/"
+            },
+            {
+                "title": "",
+                "url": "https://www.hydroshare.org/user/29413/"
+            },
+            {
+                "title": "",
+                "url": "https://prezi.com/p/rjzmba4uy6z_/nrtgrouppresentation/"
+            },
+            {
+                "title": "",
+                "url": "https://www.cuahsi.org/uploads/pages/img/250728_SI_Final_Report.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://www.uvm.edu/d10-files/documents/2026-04/CIROH-FY26-Research-Priorities.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://ciroh.ua.edu/wp-content/uploads/2024/05/DevCon_DraftSchedule_May2_forWeb.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://www.uvm.edu/d10-files/documents/2026-04/CIROH-FY25-Research-Priorities.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://media.studio.m-anage.com/data/agu/filelibrary/3310.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://csdms.colorado.edu/w/images/2025_11_CSDMS_QUARTERLY_NEWSLETTER.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://arxiv.org/abs/2606.02791"
+            },
+            {
+                "title": "",
+                "url": "https://arxiv.org/abs/2001.05681"
+            },
+            {
+                "title": "",
+                "url": "https://arxiv.org/abs/2305.12335"
+            },
+            {
+                "title": "",
+                "url": "https://arxiv.org/abs/1912.08949"
+            },
+            {
+                "title": "",
+                "url": "https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000"
+            },
+            {
+                "title": "",
+                "url": "https://repository.library.noaa.gov/view/noaa/72811"
+            },
+            {
+                "title": "",
+                "url": "https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000?af=R"
+            },
+            {
+                "title": "",
+                "url": "https://d197for5662m48.cloudfront.net/documents/publicationstatus/209317/preprint_pdf/894b310b82bd46e38a362c837d298e2f.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://repository.library.noaa.gov/view/noaa/72811/noaa_72811_DS1.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://www.citedrive.com/en/discovery/machine-learning-for-a-heterogeneous-water-modeling-framework/"
+            },
+            {
+                "title": "",
+                "url": "https://ciroh.ua.edu/devconference-old/abstracts-2326/"
+            },
+            {
+                "title": "",
+                "url": "https://repository.library.noaa.gov/cbrowse?maxResults=100&parentId=noaa%3A6&pid=noaa%3A6&start=5000"
+            },
+            {
+                "title": "",
+                "url": "https://openurl.ebsco.com/results?bquery=AU+Frame%2C+Jonathan&page=1&sid=ebsco%3Aocu.results%3Acrawler"
+            },
+            {
+                "title": "",
+                "url": "https://onlinelibrary.wiley.com/toc/17521688/2025/61/1"
+            },
+            {
+                "title": "",
+                "url": "https://colab.ws/articles/10.1111%2F1752-1688.70000"
+            },
+            {
+                "title": "",
+                "url": "https://repository.library.noaa.gov/cbrowse?maxResults=50&parentId=noaa%3A6&pid=noaa%3A6&start=5000"
+            },
+            {
+                "title": "",
+                "url": "https://www.kyodai-collaborative.org/wp-content/uploads/2025/05/Ryoko-Araki-Annual-Progress-Report-2024-2025.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://geo.ua.edu/wp-content/uploads/2025/12/Alumni-Newsletter-FALL2025.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000?af=R&utm_source=openai"
+            },
+            {
+                "title": "",
+                "url": "https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.70000?utm_source=openai"
+            },
+            {
+                "title": "",
+                "url": "https://repository.library.noaa.gov/view/noaa/72811?utm_source=openai"
+            }
+        ],
+        "web_search_calls": 3,
+        "usage": {
+            "input_tokens": 29271,
+            "output_tokens": 954,
+            "total_tokens": 30225
+        },
+        "preserve_context": false,
+        "response_id": "resp_0668dd8503d18789006afc78fe4f1887d285717beb0aa60ed1",
+        "previous_response_id": null,
+        "topic": "Zotero",
+        "question": "Has anyone in CIROH tested machine learning models like LSTM inside NextGen for streamflow prediction? What did they find?",
+        "model": "gpt-6.1-sol",
+        "baseline": "llm_with_web_search_no_local_rag",
+        "elapsed_seconds": 16.71,
+        "error": null,
+        "compact_context": false,
+        "compact_threshold": null,
+        "reasoning_context_requested": "all_turns",
+        "web_search_context_size": "medium"
+    },
+    {
+        "answer": "**Yes—the Provo River near Woodland, Utah case study (USGS gage `10154200`) is a good match.** The NGIAB repository explicitly links it as a worked example with **input data, calibration files, and setup instructions**. ([raw.githubusercontent.com](https://raw.githubusercontent.com/CIROH-UA/NGIAB-CloudInfra/main/README.md))\n\n### Download and run the calibrated example\n\n**[Provo River NGIAB Case Study on HydroShare](https://www.hydroshare.org/resource/88e0ebf2719c492381efcb27fba71032/)** — approximately **877 MB**. Its README covers model execution, **TEEHR evaluation**, and **Tethys visualization**. ([hydroshare.org](https://www.hydroshare.org/resource/88e0ebf2719c492381efcb27fba71032/))\n\nThe documented steps are:\n\n1. Download and extract the provided ZIP.\n2. Run:\n   ```bash\n   git clone https://github.com/CIROH-UA/NGIAB-CloudInfra.git\n   cd NGIAB-CloudInfra\n   ./guide.sh\n   ```\n3. Supply the **absolute path to the extracted model-data folder** when prompted, then follow the evaluation and visualization prompts. ([hydroshare.org](https://www.hydroshare.org/resource/88e0ebf2719c492381efcb27fba71032/))\n\n### Reproduce the calibration, too\n\nThe same README documents how the package was generated:\n\n```bash\nuvx ngiab-prep -i gage-10154200 -sfr \\\n  --start 2017-01-01 --end 2023-01-02\n\nuvx ngiab-cal ~/ngiab_preprocess_output/gage-10154200 \\\n  -i 200 -g 10154200 --run -f --cr 0.8\n```\n\nThis uses **200 calibration iterations** and an **80% calibration / 20% validation split**. The recorded versions are Data Preprocess **v4.3.3** and CloudInfra **v1.4.3**. ([hydroshare.org](https://www.hydroshare.org/resource/88e0ebf2719c492381efcb27fba71032/))\n\n**Caveats:** The [calibration tool](https://github.com/CIROH-UA/ngiab-cal) requires Python 3.10+, Docker, and internet access for USGS observations. Its documentation warns that automatic execution with `--run` may be unstable. I verified the published instructions, but have not executed the package myself. ([github.com](https://github.com/CIROH-UA/ngiab-cal))\n\n### Prefer a notebook-based walkthrough?\n\nThe **[NextGen Water Modeling Workflow for Research-Scale Applications](https://www.hydroshare.org/resource/27045581bdea4808a393330f2417379c/)** provides separate notebooks for preparation, execution, output analysis, **TEEHR evaluation against USGS observations and NWM v3.0**, and **SPOTPY calibration**. It is designed for **CIROH-2i2c JupyterHub**, rather than being a standalone local-install bundle. ([hydroshare.org](https://www.hydroshare.org/resource/27045581bdea4808a393330f2417379c/))\n\n**My recommendation:** start with the **Provo River download** for a ready-made basin example; use the notebook resource if you want to study or adapt each workflow stage.",
+        "sources": [
+            "raw.githubusercontent.com — https://raw.githubusercontent.com/CIROH-UA/NGIAB-CloudInfra/main/README.md",
+            "Provo River near Woodland (gage-10154200) NGIAB Case Study (calibrated) | CUAHSI HydroShare — https://www.hydroshare.org/resource/88e0ebf2719c492381efcb27fba71032/",
+            "GitHub - CIROH-UA/ngiab-cal: a tool for calibrating NGIAB compliant data packages · GitHub — https://github.com/CIROH-UA/ngiab-cal",
+            "NextGen Water Modeling Workflow for Research-Scale Applications | CUAHSI HydroShare — https://www.hydroshare.org/resource/27045581bdea4808a393330f2417379c/"
+        ],
+        "cited_urls": [
+            {
+                "title": "raw.githubusercontent.com",
+                "url": "https://raw.githubusercontent.com/CIROH-UA/NGIAB-CloudInfra/main/README.md"
+            },
+            {
+                "title": "Provo River near Woodland (gage-10154200) NGIAB Case Study (calibrated) | CUAHSI HydroShare",
+                "url": "https://www.hydroshare.org/resource/88e0ebf2719c492381efcb27fba71032/"
+            },
+            {
+                "title": "GitHub - CIROH-UA/ngiab-cal: a tool for calibrating NGIAB compliant data packages · GitHub",
+                "url": "https://github.com/CIROH-UA/ngiab-cal"
+            },
+            {
+                "title": "NextGen Water Modeling Workflow for Research-Scale Applications | CUAHSI HydroShare",
+                "url": "https://www.hydroshare.org/resource/27045581bdea4808a393330f2417379c/"
+            }
+        ],
+        "consulted_urls": [
+            {
+                "title": "",
+                "url": "https://www.hydroshare.org/resource/88e0ebf2719c492381efcb27fba71032/"
+            },
+            {
+                "title": "",
+                "url": "https://github.com/CIROH-UA"
+            },
+            {
+                "title": "",
+                "url": "https://github.com/CIROH-UA/NGIAB_data_preprocess/blob/main/README.md"
+            },
+            {
+                "title": "",
+                "url": "https://www.hydroshare.org/resource/27045581bdea4808a393330f2417379c/"
+            },
+            {
+                "title": "",
+                "url": "https://ngiab.ciroh.org/training-NGIAB-101/instructor/key-points.html"
+            },
+            {
+                "title": "",
+                "url": "https://github.com/CIROH-UA/datastreamcli"
+            },
+            {
+                "title": "",
+                "url": "https://ngiab.ciroh.org/training-NGIAB-101/instructor/installation.html"
+            },
+            {
+                "title": "",
+                "url": "https://repository.library.noaa.gov/view/noaa/72761/noaa_72761_DS1.pdf"
+            },
+            {
+                "title": "",
+                "url": "https://ngiab.ciroh.org/training-NGIAB-101/aio.html"
+            },
+            {
+                "title": "",
+                "url": "https://github.com/CIROH-UA/NGIAB-CloudInfra"
+            },
+            {
+                "title": "",
+                "url": "https://github.com/CIROH-UA/ngen-datastream/issues/337"
+            },
+            {
+                "title": "",
+                "url": "https://docs.ciroh.org/ngiab-website-staging/"
+            },
+            {
+                "title": "",
+                "url": "https://ngiab.ciroh.org/training-NGIAB-101/ngiab-related-software.html"
+            },
+            {
+                "title": "",
+                "url": "https://d197for5662m48.cloudfront.net/documents/publicationstatus/238527/preprint_pdf/a2c2ff2a1fda01ec34739197cc5b1fa0.pdf"
+            }
+        ],
+        "web_search_calls": 3,
+        "usage": {
+            "input_tokens": 27631,
+            "output_tokens": 860,
+            "total_tokens": 28491
+        },
+        "preserve_context": false,
+        "response_id": "resp_02952856babe01dc006afc790f0d0c87d2b5bfb1b5c4e9aba5",
+        "previous_response_id": null,
+        "topic": "HydroShare (also NGIAB-CloudInfra on GitHub) ",
+        "question": "Is there a complete worked example of NGIAB I can download and run, ideally one that includes calibration and evaluation?",
+        "model": "gpt-6.1-sol",
+        "baseline": "llm_with_web_search_no_local_rag",
+        "elapsed_seconds": 16.16,
+        "error": null,
+        "compact_context": false,
+        "compact_threshold": null,
+        "reasoning_context_requested": "all_turns",
+        "web_search_context_size": "medium"
+    }
+]
