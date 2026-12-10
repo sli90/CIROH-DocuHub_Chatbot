@@ -1,0 +1,10 @@
+comparison_base,approach,n_paired,question_ids,mean_total_tokens,mean_generation_s,mean_pipeline_s,pipeline_seconds_kind
+top_down,top_down,9,Q01;Q02;Q03;Q04;Q05;Q06;Q07;Q08;Q09,7672.111111111111,12.584828439996475,30.819161268565544,historical_measured
+top_down,top_down_mcp,9,Q01;Q02;Q03;Q04;Q05;Q06;Q07;Q08;Q09,13185.222222222223,17.638692370447743,35.873025199016816,reconstructed
+top_down,web_search,9,Q01;Q02;Q03;Q04;Q05;Q06;Q07;Q08;Q09,36368.88888888889,33.94008829610862,33.94011732421091,historical_measured
+bottom_up,bottom_up,9,Q01;Q02;Q03;Q04;Q05;Q06;Q07;Q08;Q09,7848.666666666667,12.389341588015668,31.973945222109453,historical_measured
+bottom_up,bottom_up_mcp,9,Q01;Q02;Q03;Q04;Q05;Q06;Q07;Q08;Q09,34024.333333333336,24.806992648124126,44.39159628221791,reconstructed
+bottom_up,web_search,9,Q01;Q02;Q03;Q04;Q05;Q06;Q07;Q08;Q09,36368.88888888889,33.94008829610862,33.94011732421091,historical_measured
+hybrid_adaptive,hybrid_adaptive,8,Q01;Q02;Q03;Q04;Q06;Q07;Q08;Q09,8733.75,19.583562760119094,48.56508510387357,historical_measured
+hybrid_adaptive,hybrid_adaptive_mcp,8,Q01;Q02;Q03;Q04;Q06;Q07;Q08;Q09,16047.875,18.31176011988282,47.2932824636373,reconstructed
+hybrid_adaptive,web_search,8,Q01;Q02;Q03;Q04;Q06;Q07;Q08;Q09,36584.5,33.113156671744946,33.113185724112554,historical_measured

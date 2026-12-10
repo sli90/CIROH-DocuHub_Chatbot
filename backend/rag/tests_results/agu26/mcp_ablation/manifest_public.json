@@ -1,0 +1,101 @@
+{
+  "created_utc": "2026-12-02T01:31:04.699304+00:00",
+  "recorded_conditions": 27,
+  "attempt_count": 29,
+  "updated_utc": "2026-12-02T02:29:46.560512+00:00",
+  "all_conditions_recorded": true,
+  "baseline_files_unchanged": true,
+  "config": {
+    "revision": "agu26_mcp_replay_v3_github_http_bridge",
+    "baseline_config_sha256": "b32345d43510cb86bd1cb1d49d125d30812bdd087ae9c313e5601fa8252a172c",
+    "selected_ids": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q09"
+    ],
+    "approaches": [
+      "top_down",
+      "bottom_up",
+      "hybrid_adaptive"
+    ],
+    "model": "gpt-6.1-sol",
+    "mode": "github+context7+zotero_local",
+    "retrieval": "exact_context_replay",
+    "max_github_repositories": 5,
+    "github_tools": [
+      "search_code",
+      "get_file_contents",
+      "get_repository_tree",
+      "get_commit"
+    ],
+    "github_transport": "notebook_sdk_streamable_http_dynamic_param_headers",
+    "max_github_calls": 8,
+    "context7_tools": [
+      "resolve-library-id",
+      "query-docs"
+    ],
+    "zotero_group": "5261687",
+    "zotero_catalog_sha256": "b6fdeaf3f1cd4ca86daa793c84d1bb7552dd353e795a62ca9518af720985a7bb",
+    "require_all_local_markdown": true,
+    "zotero_server_sha256": "64e4bff3d1bc79ddcc71ba7fef2e4a1d47624805823c3b544efa6e55f09cfd90",
+    "max_native_calls_requested": 8,
+    "max_local_calls": 4,
+    "max_local_rounds": 12,
+    "timeout_seconds": 240,
+    "answer_reasoning_effort": "medium",
+    "verbosity": "medium",
+    "no_cross_question_context": true
+  },
+  "original_manifest_sha256": "b4a8eada8307c66d896944de15c334a52e0d706098e395c1a25ca5ccd2a7b3e6",
+  "original_config_sha256": "3bea723a459c5fdd36d69f168ff6ed60831ecd62ad7a2414bd41a0b778dac8ae",
+  "corrections": [
+    {
+      "correction_id": "q05_bottom_up_mcp_20261202T020330_062721Z",
+      "reason_code": "observed_api_timeout",
+      "question_id": "Q05",
+      "base_approach": "bottom_up",
+      "repetition": 1,
+      "original_attempt": 1,
+      "retry_attempt": 2,
+      "original_generation_seconds": 271.34657916700235,
+      "retry_generation_seconds": 42.43849487497937,
+      "retry_status": "answered",
+      "retry_mcp_status": "used",
+      "retry_total_tokens": 86209,
+      "recorded_utc": "2026-12-02T02:04:12.693913+00:00"
+    },
+    {
+      "correction_id": "q05_hybrid_adaptive_mcp_20261202T022829_391219Z",
+      "reason_code": "observed_mcp_tool_error_q05_hybrid",
+      "question_id": "Q05",
+      "base_approach": "hybrid_adaptive",
+      "repetition": 1,
+      "original_attempt": 1,
+      "retry_attempt": 2,
+      "original_generation_seconds": 45.10775925003691,
+      "retry_generation_seconds": 76.99578866700176,
+      "retry_status": "answered",
+      "retry_mcp_status": "tool_error",
+      "retry_total_tokens": 70622,
+      "recorded_utc": "2026-12-02T02:29:46.559915+00:00"
+    }
+  ],
+  "original_baseline_hashes": {
+    "manifest.json": "37d4728ae89198888f1f2315d45466a3fff52d45ac99e334f870b413be48e686",
+    "question_bank.json": "a30647cde1fbac96be0f8534530c5912a60082116dd3e20f088e0d24c6e00ae5",
+    "benchmark_results.json": "538096b1bd209fcb55b48b0869c721aaeb7c62ae7419b813cc62201a8554f37a"
+  },
+  "technical_retry_selection": {
+    "question_id": "Q05",
+    "base_approach": "hybrid_adaptive",
+    "selected_attempt": 1
+  },
+  "original_mcp_results_sha256": "f7b17df337799ff2b74315088e9206d0ba18f6b99fc5ab0b4eddb62e90029ee6",
+  "note": "Public projection of the original manifest. Original hashes identify private source artifacts and do not authenticate the modified public files."
+}

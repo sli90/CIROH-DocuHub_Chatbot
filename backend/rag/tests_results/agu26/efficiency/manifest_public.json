@@ -1,0 +1,326 @@
+{
+  "created_utc": "2026-12-01T22:13:02.767224+00:00",
+  "completed_utc": "2026-12-01T23:13:17.863618+00:00",
+  "corpus_inventory_unchanged": true,
+  "recorded_attempts": 36,
+  "config": {
+    "notebook_revision": "agu26_telemetry_v1",
+    "model": "gpt-6.1-sol",
+    "embedding_model": "text-embedding-3-large",
+    "embedding_dimensions": 1792,
+    "question_set": "agu26_extended",
+    "question_limit": null,
+    "require_new_question_anchors": true,
+    "included_question_ids": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q09"
+    ],
+    "excluded_question_ids": [],
+    "approaches": [
+      "top_down",
+      "bottom_up",
+      "hybrid_adaptive",
+      "web_search"
+    ],
+    "repetitions": 1,
+    "preserve_context": false,
+    "web_search_context_size": "medium",
+    "answer_reasoning_effort": "medium",
+    "classifier_reasoning_effort": "low",
+    "reasoning_context_requested_web": "all_turns",
+    "mcp_enabled": false,
+    "retrieval_settings": {
+      "max_relevant_artifacts": 6,
+      "max_chunks_per_artifact": 4,
+      "neighbor_window": 1,
+      "artifact_distance_threshold": null,
+      "use_adaptive_artifact_pruning": true,
+      "adaptive_min_keep": 1,
+      "adaptive_max_considered_for_cut": 5,
+      "adaptive_robust_gap_multiplier": 3.0,
+      "adaptive_min_gap_share": 0.45,
+      "max_relevant_chunks_global": 12,
+      "max_seed_chunks_per_artifact": 2,
+      "max_artifacts_bottomup": 6,
+      "use_neighbor_expansion_bottomup": true,
+      "neighbor_window_bottomup": 1,
+      "hybrid_confidence_threshold": 0.7,
+      "hybrid_max_artifacts": 6,
+      "hybrid_rrf_k": 60
+    },
+    "token_prices_per_million": {},
+    "schedule": [
+      {
+        "question_id": "Q01",
+        "approach": "top_down",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q01",
+        "approach": "bottom_up",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q01",
+        "approach": "hybrid_adaptive",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q01",
+        "approach": "web_search",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q02",
+        "approach": "bottom_up",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q02",
+        "approach": "hybrid_adaptive",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q02",
+        "approach": "web_search",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q02",
+        "approach": "top_down",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q03",
+        "approach": "hybrid_adaptive",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q03",
+        "approach": "web_search",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q03",
+        "approach": "top_down",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q03",
+        "approach": "bottom_up",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q04",
+        "approach": "web_search",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q04",
+        "approach": "top_down",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q04",
+        "approach": "bottom_up",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q04",
+        "approach": "hybrid_adaptive",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q05",
+        "approach": "top_down",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q05",
+        "approach": "bottom_up",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q05",
+        "approach": "hybrid_adaptive",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q05",
+        "approach": "web_search",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q06",
+        "approach": "bottom_up",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q06",
+        "approach": "hybrid_adaptive",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q06",
+        "approach": "web_search",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q06",
+        "approach": "top_down",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q07",
+        "approach": "hybrid_adaptive",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q07",
+        "approach": "web_search",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q07",
+        "approach": "top_down",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q07",
+        "approach": "bottom_up",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q08",
+        "approach": "web_search",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q08",
+        "approach": "top_down",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q08",
+        "approach": "bottom_up",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q08",
+        "approach": "hybrid_adaptive",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q09",
+        "approach": "top_down",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q09",
+        "approach": "bottom_up",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q09",
+        "approach": "hybrid_adaptive",
+        "repetition": 1
+      },
+      {
+        "question_id": "Q09",
+        "approach": "web_search",
+        "repetition": 1
+      }
+    ]
+  },
+  "original_manifest_sha256": "37d4728ae89198888f1f2315d45466a3fff52d45ac99e334f870b413be48e686",
+  "original_config_sha256": "b32345d43510cb86bd1cb1d49d125d30812bdd087ae9c313e5601fa8252a172c",
+  "corrections": [
+    {
+      "correction_id": "q05_hybrid_20261201T232358_116171Z",
+      "reason_code": "suspected_sleep_or_connection_interruption",
+      "question_id": "Q05",
+      "approach": "hybrid_adaptive",
+      "repetition": 1,
+      "original_elapsed_seconds": 650.8839707919979,
+      "remeasured_elapsed_seconds": 39.387088916031644,
+      "original_total_tokens": 12460,
+      "remeasured_total_tokens": 12423,
+      "original_started_utc": "2026-12-01T22:31:20.072728+00:00",
+      "remeasured_started_utc": "2026-12-01T23:23:58.132289+00:00",
+      "recorded_utc": "2026-12-01T23:24:38.411396+00:00",
+      "inventory_sha256_before": "73b2efc7ac63488471323e5e7bf624381ebb6dc1c3681250f21d035a202a2fcd",
+      "inventory_sha256_after": "73b2efc7ac63488471323e5e7bf624381ebb6dc1c3681250f21d035a202a2fcd"
+    }
+  ],
+  "corpus_start": {
+    "inventory_sha256": "73b2efc7ac63488471323e5e7bf624381ebb6dc1c3681250f21d035a202a2fcd",
+    "active_artifacts": 687,
+    "active_chunks": 16263,
+    "by_artifact_type": {
+      "Publication": {
+        "artifacts": 228,
+        "artifact_embeddings": 228,
+        "chunks": 7433,
+        "chunk_embeddings": 7433
+      },
+      "CIROH Hub Page": {
+        "artifacts": 250,
+        "artifact_embeddings": 250,
+        "chunks": 2018,
+        "chunk_embeddings": 1776
+      },
+      "GitHub Repository": {
+        "artifacts": 55,
+        "artifact_embeddings": 55,
+        "chunks": 3500,
+        "chunk_embeddings": 3500
+      },
+      "Dataset": {
+        "artifacts": 154,
+        "artifact_embeddings": 154,
+        "chunks": 3312,
+        "chunk_embeddings": 3312
+      }
+    }
+  },
+  "corpus_end": {
+    "inventory_sha256": "73b2efc7ac63488471323e5e7bf624381ebb6dc1c3681250f21d035a202a2fcd",
+    "active_artifacts": 687,
+    "active_chunks": 16263,
+    "by_artifact_type": {
+      "Publication": {
+        "artifacts": 228,
+        "artifact_embeddings": 228,
+        "chunks": 7433,
+        "chunk_embeddings": 7433
+      },
+      "CIROH Hub Page": {
+        "artifacts": 250,
+        "artifact_embeddings": 250,
+        "chunks": 2018,
+        "chunk_embeddings": 1776
+      },
+      "GitHub Repository": {
+        "artifacts": 55,
+        "artifact_embeddings": 55,
+        "chunks": 3500,
+        "chunk_embeddings": 3500
+      },
+      "Dataset": {
+        "artifacts": 154,
+        "artifact_embeddings": 154,
+        "chunks": 3312,
+        "chunk_embeddings": 3312
+      }
+    }
+  },
+  "original_benchmark_results_sha256": "538096b1bd209fcb55b48b0869c721aaeb7c62ae7419b813cc62201a8554f37a",
+  "note": "Public projection of the original manifest. Original hashes identify private source artifacts and do not authenticate the modified public files."
+}

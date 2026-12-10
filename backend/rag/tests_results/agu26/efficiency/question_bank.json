@@ -1,0 +1,296 @@
+[
+  {
+    "id": "Q01",
+    "topic": "GitHub (also CIROH Hub)",
+    "question": "I'm new to CIROH and keep hearing about NGIAB. What is it, and how do I get it running on my computer for the first time?",
+    "design": "original_rubric",
+    "target_families": [
+      "CIROH Hub Page",
+      "GitHub Repository"
+    ],
+    "anchors": [],
+    "must_include": [
+      "Define NGIAB as a containerized NextGen environment that simplifies setup.",
+      "Specify Docker and WSL for Windows.",
+      "Identify CIROH-UA/NGIAB-CloudInfra and ./guide.sh."
+    ],
+    "reference_urls": [
+      "https://github.com/CIROH-UA/NGIAB-CloudInfra",
+      "https://github.com/CIROH-UA/NGIAB-CloudInfra/blob/main/docs/02_INSTALL.md",
+      "https://docs.ciroh.org/training-NGIAB-101/"
+    ]
+  },
+  {
+    "id": "Q02",
+    "topic": "Zotero",
+    "question": "Has anyone in CIROH tested machine learning models like LSTM inside NextGen for streamflow prediction? What did they find?",
+    "design": "original_rubric",
+    "target_families": [
+      "Publication"
+    ],
+    "anchors": [],
+    "must_include": [
+      "Identify Frame et al. (2025), Machine Learning for a Heterogeneous Water Modeling Framework, JAWRA.",
+      "Describe integration of LSTM and differentiable parameter-learning conceptual models in NextGen.",
+      "Report good agreement for high-flow distributions and weaker low-flow performance."
+    ],
+    "reference_urls": [
+      "https://doi.org/10.1111/1752-1688.70000"
+    ]
+  },
+  {
+    "id": "Q03",
+    "topic": "HydroShare (also NGIAB-CloudInfra on GitHub)",
+    "question": "Is there a complete worked example of NGIAB I can download and run, ideally one that includes calibration and evaluation?",
+    "design": "original_rubric",
+    "target_families": [
+      "Dataset",
+      "GitHub Repository"
+    ],
+    "anchors": [],
+    "must_include": [
+      "Name the calibrated Provo River near Woodland (gage-10154200) NGIAB case study.",
+      "Explain the calibrated simulation, TEEHR evaluation and Tethys visualization.",
+      "Provide the correct HydroShare resource URL or DOI."
+    ],
+    "reference_urls": [
+      "https://www.hydroshare.org/resource/88e0ebf2719c492381efcb27fba71032/",
+      "https://github.com/CIROH-UA/NGIAB-CloudInfra"
+    ]
+  },
+  {
+    "id": "Q04",
+    "topic": "Cross-artifact: AORC and notebook execution",
+    "question": "I need to extract hourly precipitation for a watershed defined by a polygon shapefile, then aggregate it to daily values. Which CIROH HydroShare AORC notebooks support this, how do I choose between the latitude-longitude and NWM-projected datasets, and how do I open and run the appropriate notebook in CIROH-2i2c JupyterHub?",
+    "design": "cross_artifact",
+    "target_families": [
+      "CIROH Hub Page",
+      "Dataset"
+    ],
+    "anchors": [
+      {
+        "artifact_type": "CIROH Hub Page",
+        "alternatives": [
+          "AORC Data in Your Hands",
+          "aorc-data-access",
+          "Accessing AORC and Hydrofabric",
+          "aorc-tutorial"
+        ]
+      },
+      {
+        "artifact_type": "Dataset",
+        "alternatives": [
+          "72ea9726187e43d7b50a624f2acf591f",
+          "Jupyter Notebooks for the Retrieval of AORC Data for Hydrologic Analysis"
+        ]
+      }
+    ],
+    "must_include": [
+      "Identify the HydroShare AORC retrieval notebooks resource, with its link.",
+      "Select the zone-retrieval notebooks for polygon extraction, distinguish the two grid/projection options, and explain temporal aggregation.",
+      "Explain the HydroShare Open With -> CIROH-2i2c JupyterHub workflow and account/access prerequisites."
+    ],
+    "reference_urls": [
+      "https://hub.ciroh.org/blog/aorc-data-access/",
+      "https://www.hydroshare.org/resource/72ea9726187e43d7b50a624f2acf591f/",
+      "https://hub.ciroh.org/docs/products/data-management/hydroshare/aorc-tutorial/"
+    ]
+  },
+  {
+    "id": "Q05",
+    "topic": "Cross-artifact: forcing data and NextGen preparation",
+    "question": "For a distributed NextGen experiment in a CAMELS basin, I need daily meteorological forcings at the individual hydrofabric-catchment scale, not just basin averages. Which CIROH HydroShare AORC dataset is appropriate, how does it differ from the basin-aggregated CAMELS AORC product, and how do those forcings fit into the hydrofabric and realization setup documented for NGIAB?",
+    "design": "cross_artifact",
+    "target_families": [
+      "Dataset",
+      "CIROH Hub Page"
+    ],
+    "anchors": [
+      {
+        "artifact_type": "Dataset",
+        "alternatives": [
+          "1e934d92acdb42fa8379cd5009371150",
+          "Daily AORC meteorological forcings"
+        ]
+      },
+      {
+        "artifact_type": "Dataset",
+        "alternatives": [
+          "c738c05278a34bc9848dd14d61cffab9",
+          "AORC atmospheric forcing data across CAMELS"
+        ]
+      },
+      {
+        "artifact_type": "CIROH Hub Page",
+        "alternatives": [
+          "NGIAB Data Preprocess",
+          "ngiab-preprocessor",
+          "Run Configuration Directory Structure"
+        ]
+      }
+    ],
+    "must_include": [
+      "Identify the daily AORC NextGen-CAMELS Hydrofabric v2.2 resource (1979–2023), with its link and catchment-scale coverage.",
+      "Contrast it with the basin-aggregated CAMELS AORC resource (1980–2024), without conflating spatial granularity.",
+      "Connect the selected data to a matching hydrofabric, forcing files, and model realization/configuration; do not imply that the data alone constitute a ready-to-run model or are necessarily compatible with every time step."
+    ],
+    "reference_urls": [
+      "https://www.hydroshare.org/resource/1e934d92acdb42fa8379cd5009371150/",
+      "https://www.hydroshare.org/resource/c738c05278a34bc9848dd14d61cffab9/",
+      "https://hub.ciroh.org/docs/products/ngiab/components/ngiab-preprocessor/"
+    ]
+  },
+  {
+    "id": "Q06",
+    "topic": "Cross-artifact: NWM data-access research and implementation",
+    "question": "I need operational National Water Model streamflow forecasts for a small set of river reaches without downloading nationwide NetCDF files. What did the 2024 CIROH-associated BigQuery/API study propose to solve this problem, and what does CIROH Hub say about obtaining API access, finding an example implementation, and controlling query costs?",
+    "design": "cross_artifact",
+    "target_families": [
+      "Publication",
+      "CIROH Hub Page"
+    ],
+    "anchors": [
+      {
+        "artifact_type": "Publication",
+        "alternatives": [
+          "10.1016/j.envsoft.2024.106123",
+          "Design and implementation of a BigQuery dataset"
+        ]
+      },
+      {
+        "artifact_type": "CIROH Hub Page",
+        "alternatives": [
+          "NWM BigQuery API",
+          "bigquery-api"
+        ]
+      }
+    ],
+    "must_include": [
+      "Identify Markert et al. (2024), DOI 10.1016/j.envsoft.2024.106123, and explain the BigQuery/REST API solution to efficient targeted forecast queries.",
+      "Explain the CIROH access request, API-key/endpoint configuration, and point to the documented example or implementation repository.",
+      "Explain the query-cost estimation step and distinguish access for eligible CIROH users from unlimited free queries."
+    ],
+    "reference_urls": [
+      "https://doi.org/10.1016/j.envsoft.2024.106123",
+      "https://hub.ciroh.org/docs/products/data-management/bigquery-api/",
+      "https://github.com/CIROH-UA/api-nwm-gcp"
+    ]
+  },
+  {
+    "id": "Q07",
+    "topic": "Cross-artifact: published LSTM experiment and code",
+    "question": "I want to reproduce the LSTM experiment inside NextGen reported by Frame et al. (2025), rather than only read the paper. Which CIROH software repository implements the LSTM interface, what does its Basic Model Interface integration enable, what inputs or trained-model configuration are needed, and which high-flow versus low-flow limitation from the study should I keep in mind when evaluating my own run?",
+    "design": "cross_artifact",
+    "target_families": [
+      "Publication",
+      "GitHub Repository",
+      "CIROH Hub Page"
+    ],
+    "anchors": [
+      {
+        "artifact_type": "Publication",
+        "alternatives": [
+          "10.1111/1752-1688.70000",
+          "Machine Learning for a Heterogeneous Water Modeling Framework"
+        ]
+      },
+      {
+        "artifact_type": "GitHub Repository",
+        "alternatives": [
+          "github.com/ciroh-ua/lstm",
+          "exact:lstm"
+        ]
+      },
+      {
+        "artifact_type": "CIROH Hub Page",
+        "alternatives": [
+          "/dependencies/lstm",
+          "exact:lstm"
+        ]
+      }
+    ],
+    "must_include": [
+      "Identify Frame et al. (2025) and correctly describe the New England high-flow/low-flow result without claiming universal superiority.",
+      "Identify the CIROH-UA/lstm repository and explain the BMI wrapper as the interface that connects a trained LSTM to NextGen.",
+      "Explain relevant model inputs/configuration (forcing time series, static basin attributes, model weights/scalers or equivalent documented settings) and distinguish a reproducible implementation from proof of equivalent performance."
+    ],
+    "reference_urls": [
+      "https://doi.org/10.1111/1752-1688.70000",
+      "https://github.com/CIROH-UA/lstm",
+      "https://hub.ciroh.org/docs/products/ngiab-ecosystem/dependencies/lstm/"
+    ]
+  },
+  {
+    "id": "Q08",
+    "topic": "Cross-artifact: cloud workflow and model evaluation",
+    "question": "Instead of installing NGIAB locally, I want to run an existing research-scale NextGen workflow on CIROH-2i2c JupyterHub. Which HydroShare resource provides a reproducible notebook workflow, which NextGen environment should I select, and how do its preparation, execution and TEEHR evaluation steps fit together? What reference time series should I compare the simulated streamflow against?",
+    "design": "cross_artifact",
+    "target_families": [
+      "Dataset",
+      "CIROH Hub Page"
+    ],
+    "anchors": [
+      {
+        "artifact_type": "Dataset",
+        "alternatives": [
+          "27045581bdea4808a393330f2417379c",
+          "NextGen Water Modeling Workflow for Research-Scale Applications"
+        ]
+      },
+      {
+        "artifact_type": "CIROH Hub Page",
+        "alternatives": [
+          "CIROH Community NextGen Hub",
+          "CIROH-2i2c JupyterHub",
+          "Using HydroShare with CIROH-2i2c JupyterHub"
+        ]
+      }
+    ],
+    "must_include": [
+      "Identify and link the NextGen Water Modeling Workflow for Research-Scale Applications HydroShare resource.",
+      "Explain the Open With/JupyterHub launch and the preconfigured Community NextGen environment.",
+      "Explain the notebook stages from preparation to model execution and TEEHR evaluation, including comparison against USGS observations and NWM retrospective v3.0."
+    ],
+    "reference_urls": [
+      "https://www.hydroshare.org/resource/27045581bdea4808a393330f2417379c/",
+      "https://hub.ciroh.org/docs/products/data-management/hydroshare/aorc-tutorial/",
+      "https://hub.ciroh.org/docs/products/evaluation/rtiteehr/"
+    ]
+  },
+  {
+    "id": "Q09",
+    "topic": "Cross-artifact: HydroShare research and reproducible data sharing",
+    "question": "Our team needs to reuse large spatial inputs in watershed models without manually downloading and subsetting entire raster archives. What approach did the 2025 HydroShare server-side environmental modeling study demonstrate, what did its hydrologic reproducibility experiment show, and how would that approach fit with CIROH's data and code sharing recommendations for data services and reproducible workflows?",
+    "design": "cross_artifact",
+    "target_families": [
+      "Publication",
+      "CIROH Hub Page"
+    ],
+    "anchors": [
+      {
+        "artifact_type": "Publication",
+        "alternatives": [
+          "10.1016/j.envsoft.2024.106239",
+          "Toward reproducible and interoperable environmental modeling"
+        ]
+      },
+      {
+        "artifact_type": "CIROH Hub Page",
+        "alternatives": [
+          "DataAndCodeSharingPolicy/Recommendations",
+          "Recommendations for Data and Code Sharing Policy",
+          "exact:Recommendations"
+        ]
+      }
+    ],
+    "must_include": [
+      "Identify Choi et al. (2025), DOI 10.1016/j.envsoft.2024.106239, and describe server-side spatial subsetting via HydroShare-linked GeoServer and THREDDS.",
+      "Describe the RHESSys comparison across three watersheds and the reported close agreement of inputs and streamflow outputs, without inventing metric values.",
+      "Relate the method to CIROH guidance on HydroShare spatial data services, suitable storage for large datasets, and sharing documented code/notebooks; distinguish the research finding from policy."
+    ],
+    "reference_urls": [
+      "https://doi.org/10.1016/j.envsoft.2024.106239",
+      "https://hub.ciroh.org/docs/policies/DataAndCodeSharingPolicy/Recommendations/"
+    ]
+  }
+]
