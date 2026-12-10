@@ -8,3 +8,6 @@ venv/
 __pycache__/
 *.pyc
 .vscode/
+
+# Local project backups
+/backups/
