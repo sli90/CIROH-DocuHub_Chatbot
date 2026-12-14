@@ -15,11 +15,13 @@ import html
 import json
 import os
 import re
+import time
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable
+from urllib.parse import urlsplit
 
 try:  # Optional until a live HydroShare synchronization is requested.
     from hsclient import HydroShare
@@ -39,6 +41,8 @@ CHUNK_SCHEMA_VERSION = 1
 ARTIFACT_SCHEMA_VERSION = 2
 MAX_ARTIFACT_SUMMARY_CHARS = 12_000
 MAX_README_CHUNK_CHARS = 12_000
+HTTP_TIMEOUT = (10, 60)  # Connect timeout and idle read timeout, in seconds.
+HTTP_MAX_ATTEMPTS = 3
 # Refuse a discovery result that would remove at least five prior resources and
 # at least 25% of the prior snapshot.  The absolute floor avoids obstructing
 # normal cleanup in tiny development snapshots; the ratio catches partial,
@@ -143,15 +147,62 @@ def create_hydroshare_client(
         raise ValueError(
             "HYDROSHARE_USERNAME and HYDROSHARE_PASSWORD must be provided together"
         )
-    return HydroShare(username=username, password=password) if username else HydroShare()
+    # The authenticated constructor immediately validates credentials over HTTP.
+    # Install our bounded session first so that validation is covered as well.
+    client = HydroShare()
+    original_session = client._hs_session._session
+    bounded_session = _http_session(None)
+    bounded_session.headers.update(original_session.headers)
+    client._hs_session._session = bounded_session
+    original_session.close()
+    if username:
+        client._hs_session.set_auth((username, password))
+        try:
+            client.my_user_info()
+        except BaseException:
+            bounded_session.close()
+            raise
+    return client
+
+
+def _progress(message: str) -> None:
+    print(f"[HydroShare] {message}", flush=True)
 
 
 def _http_session(session: Any | None) -> Any:
     if session is not None:
         return session
     if requests is None:
-        raise RuntimeError("The 'requests' package is required for community discovery")
-    return requests.Session()
+        raise RuntimeError("The 'requests' package is required for HydroShare requests")
+
+    class BoundedSession(requests.Session):
+        def request(self, method: str, url: str, **kwargs: Any) -> Any:
+            # Requests can pass timeout=None explicitly; setdefault is insufficient.
+            if kwargs.get("timeout") is None:
+                kwargs["timeout"] = HTTP_TIMEOUT
+            attempts = HTTP_MAX_ATTEMPTS if method.upper() == "GET" else 1
+            for attempt in range(1, attempts + 1):
+                try:
+                    # Retry here, rather than only in an adapter, to include
+                    # timeouts while consuming a non-streamed response body.
+                    return super().request(method, url, **kwargs)
+                except (requests.Timeout, requests.ConnectionError) as exc:
+                    target = urlsplit(url)
+                    # Exclude credentials and query parameters from progress logs.
+                    location = f"{target.hostname or ''}{target.path}"
+                    if attempt == attempts:
+                        _progress(
+                            f"{method.upper()} {location}: {type(exc).__name__}; "
+                            f"failed after {attempts} attempt(s)"
+                        )
+                        raise
+                    _progress(
+                        f"{method.upper()} {location}: {type(exc).__name__}; "
+                        f"retry {attempt + 1}/{attempts} in {attempt}s"
+                    )
+                    time.sleep(attempt)
+
+    return BoundedSession()
 
 
 def _load_json(path: Path, default: Any) -> Any:
@@ -250,8 +301,9 @@ def discover_ciroh_community_resource_ids(
 ) -> set[str]:
     """Discover resources in every group belonging to a HydroShare community."""
 
+    _progress(f"Discovering community {community_id} groups")
     response = session.get(
-        f"https://www.hydroshare.org/community/{community_id}/", timeout=60
+        f"https://www.hydroshare.org/community/{community_id}/", timeout=HTTP_TIMEOUT
     )
     response.raise_for_status()
     match = re.search(
@@ -273,11 +325,12 @@ def discover_ciroh_community_resource_ids(
     for group_id in group_ids:
         page = 1
         while True:
+            _progress(f"Discovering community group {group_id}, page {page}")
             payload = _response_json(
                 session.get(
                     "https://www.hydroshare.org/hsapi/resource/",
                     params={"group": group_id, "page": page, "count": 100},
-                    timeout=60,
+                    timeout=HTTP_TIMEOUT,
                 )
             )
             if not isinstance(payload, dict):
@@ -303,6 +356,7 @@ def discover_hydroshare_resources(
     discovered: dict[str, dict[str, Any]] = {}
     for category in PORTAL_CATEGORY_ORDER:
         for subject in PORTAL_CATEGORY_SUBJECTS[category]:
+            _progress(f"Discovering {category}: {subject}")
             for resource in client.search(subject=[subject]):
                 resource_id = _resource_id(resource)
                 if not resource_id:
@@ -1206,9 +1260,14 @@ def synchronize_hydroshare_resources(
     known_chunk_ids = [int(item.get("idChunk") or 0) for item in previous_chunks_payload if isinstance(item, dict)]
     next_chunk_id = max(known_chunk_ids + [int(previous_state.get("next_chunk_id") or 1) - 1, 0]) + 1
 
+    _progress(
+        "Starting discovery (connect timeout 10s, idle read timeout 60s; "
+        "up to 3 attempts per GET)"
+    )
     discovered = discover_hydroshare_resources(
         hydroshare, session=http, community_id=config.community_id
     )
+    _progress(f"Discovered {len(discovered)} unique resources")
     discovery_guard = _discovery_shrink_guard(
         previous_resources,
         discovered,
@@ -1283,7 +1342,10 @@ def synchronize_hydroshare_resources(
     inaccessible_skipped_ids: list[str] = []
     errors: list[dict[str, str]] = []
 
-    for resource_id, discovery in discovered.items():
+    for index, (resource_id, discovery) in enumerate(discovered.items(), 1):
+        resource_started = time.monotonic()
+        resource_label = f"[{index}/{len(discovered)}] {resource_id}"
+        _progress(f"{resource_label}: fetching metadata, file inventory and README files")
         old_state_value = previous_resources.get(resource_id)
         old_state = old_state_value if isinstance(old_state_value, dict) else {}
         old_artifact = previous_artifacts.get(resource_id)
@@ -1294,6 +1356,7 @@ def synchronize_hydroshare_resources(
             old_resource_chunks = previous_chunks.get(int(old_artifact_id), []) if old_artifact_id else []
         except Exception as exc:
             errors.append({"resource_id": resource_id, "error": str(exc)})
+            _progress(f"{resource_label}: FAILED loading previous state ({type(exc).__name__})")
             continue
 
         try:
@@ -1301,6 +1364,10 @@ def synchronize_hydroshare_resources(
         except Exception as exc:
             if not _is_inaccessible_resource_error(exc):
                 errors.append({"resource_id": resource_id, "error": str(exc)})
+                _progress(
+                    f"{resource_label}: FAILED fetching resource ({type(exc).__name__}) "
+                    f"after {time.monotonic() - resource_started:.1f}s; continuing"
+                )
                 continue
 
             preserved = (
@@ -1330,6 +1397,10 @@ def synchronize_hydroshare_resources(
                     "error_type": type(exc).__name__,
                     "action": action,
                 }
+            )
+            _progress(
+                f"{resource_label}: inaccessible; {action} "
+                f"({time.monotonic() - resource_started:.1f}s)"
             )
             continue
 
@@ -1383,8 +1454,17 @@ def synchronize_hydroshare_resources(
                 "chunk_count": len(resource_chunks),
                 "snapshot_directory": snapshot_directory,
             }
+            _progress(
+                f"{resource_label}: {'reused' if reusable else 'saved'} "
+                f"{len(resource_chunks)} chunks "
+                f"({time.monotonic() - resource_started:.1f}s)"
+            )
         except Exception as exc:
             errors.append({"resource_id": resource_id, "error": str(exc)})
+            _progress(
+                f"{resource_label}: FAILED generating chunks ({type(exc).__name__}) "
+                f"after {time.monotonic() - resource_started:.1f}s; continuing"
+            )
 
     removed_ids = sorted(set(previous_resources) - set(discovered))
     artifacts.sort(key=lambda item: str(item.get("resource_id") or ""))
@@ -1444,6 +1524,10 @@ def synchronize_hydroshare_resources(
     }
     _write_json_atomic(config.report_output, report)
     if errors:
+        _progress(
+            f"Failed for {len(errors)} resource(s); previous artifact, chunk and state "
+            f"outputs preserved. Report: {config.report_output}"
+        )
         raise RuntimeError(
             "HydroShare generation failed; artifact, chunk, and state outputs were "
             f"left unchanged. See {config.report_output}"
@@ -1462,6 +1546,10 @@ def synchronize_hydroshare_resources(
     _write_json_atomic(config.artifact_output, artifacts)
     _write_json_atomic(config.chunk_output, chunks)
     _write_json_atomic(config.state_path, state)
+    _progress(
+        f"Complete: {len(artifacts)} artifacts, {len(chunks)} chunks, "
+        f"{len(reused_ids)} reused resources. Database update: skipped by design."
+    )
     return report
 
 

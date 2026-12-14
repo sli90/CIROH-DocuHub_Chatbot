@@ -358,6 +358,30 @@ python run_hydroshare_sync.py
 ```
 
 It uses anonymous access unless both optional HydroShare credentials are set.
+HydroShare requests use a 10-second connection timeout and a 60-second idle
+read timeout. GET requests retry timeouts and connection failures up to three
+attempts, with one- and two-second pauses; HTTP status errors are not retried.
+The read timeout limits waiting for data, not the total time for a resource.
+Discovery messages and `[current/total] resource_id` messages print immediately,
+followed by saved/reused chunk counts, elapsed time, or a failure. Persistent
+resource failures are recorded in `hydroshare_generation_report.json` and do
+not replace the previous complete artifact, chunk, or state files.
+
+After stopping a stalled run with **Ctrl+C**, restart the preparation with:
+
+```bash
+source .venv/bin/activate
+python -u run_full_docuhub_refresh.py \
+  --include-github-repositories \
+  --include-hydroshare-resources \
+  --use-github-token
+```
+
+Keep the generated files: completed, unchanged GitHub outputs can be reused.
+HydroShare fetches its resources again; partial raw snapshots from an
+interrupted run are not resumable checkpoints. This command prepares a bundle
+without updating PostgreSQL. The separate reviewed apply step is unchanged.
+
 Empty discovery is always rejected. After a baseline exists, the generator
 also stops when a non-empty result would remove at least five resources and at
 least 25% of the prior snapshot; this protects the database from a silently
