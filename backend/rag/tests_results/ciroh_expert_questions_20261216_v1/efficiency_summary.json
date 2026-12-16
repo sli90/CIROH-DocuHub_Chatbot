@@ -1,0 +1,191 @@
+{
+  "paired_question_repetitions": [
+    [
+      "L001",
+      1
+    ],
+    [
+      "L002",
+      1
+    ],
+    [
+      "L003",
+      1
+    ],
+    [
+      "L004",
+      1
+    ],
+    [
+      "L005",
+      1
+    ],
+    [
+      "L006",
+      1
+    ],
+    [
+      "L007",
+      1
+    ],
+    [
+      "L008",
+      1
+    ],
+    [
+      "L009",
+      1
+    ],
+    [
+      "L010",
+      1
+    ],
+    [
+      "L011",
+      1
+    ],
+    [
+      "L012",
+      1
+    ],
+    [
+      "L014",
+      1
+    ],
+    [
+      "L015",
+      1
+    ],
+    [
+      "L016",
+      1
+    ],
+    [
+      "L017",
+      1
+    ],
+    [
+      "L018",
+      1
+    ],
+    [
+      "L019",
+      1
+    ],
+    [
+      "L020",
+      1
+    ],
+    [
+      "L021",
+      1
+    ],
+    [
+      "L022",
+      1
+    ],
+    [
+      "L023",
+      1
+    ]
+  ],
+  "corpus_inventory_unchanged": true,
+  "summary": [
+    {
+      "approach": "top_down",
+      "n_scheduled": 23,
+      "n_attempted": 23,
+      "n_answered": 22,
+      "n_failed": 1,
+      "n_no_evidence": 0,
+      "n_paired": 22,
+      "mean_latency_s": 25.33859645445244,
+      "median_latency_s": 28.93790241649549,
+      "mean_total_tokens": 7460.863636363636,
+      "median_total_tokens": 6440.5,
+      "mean_llm_tokens": 7441.545454545455,
+      "mean_embedding_tokens": 19.318181818181817,
+      "mean_input_tokens": 6986.818181818182,
+      "mean_output_tokens": 474.04545454545456,
+      "mean_reasoning_tokens": 9.409090909090908,
+      "mean_cached_input_tokens": 2709.909090909091,
+      "mean_api_calls": 3,
+      "mean_web_tool_calls": 0,
+      "mean_estimated_token_cost_usd": null,
+      "percent_lower_latency_vs_web": -25.433644856964186,
+      "percent_lower_tokens_vs_web": 69.51389843352415
+    },
+    {
+      "approach": "bottom_up",
+      "n_scheduled": 23,
+      "n_attempted": 23,
+      "n_answered": 23,
+      "n_failed": 0,
+      "n_no_evidence": 0,
+      "n_paired": 22,
+      "mean_latency_s": 24.82527868199858,
+      "median_latency_s": 24.888554667006247,
+      "mean_total_tokens": 7011.363636363636,
+      "median_total_tokens": 6493.0,
+      "mean_llm_tokens": 6992.045454545455,
+      "mean_embedding_tokens": 19.318181818181817,
+      "mean_input_tokens": 6551.5,
+      "mean_output_tokens": 459.8636363636364,
+      "mean_reasoning_tokens": 7.681818181818182,
+      "mean_cached_input_tokens": 1120.5454545454545,
+      "mean_api_calls": 3,
+      "mean_web_tool_calls": 0,
+      "mean_estimated_token_cost_usd": null,
+      "percent_lower_latency_vs_web": -22.892568073785398,
+      "percent_lower_tokens_vs_web": 71.35061644929664
+    },
+    {
+      "approach": "hybrid_adaptive",
+      "n_scheduled": 23,
+      "n_attempted": 23,
+      "n_answered": 23,
+      "n_failed": 0,
+      "n_no_evidence": 0,
+      "n_paired": 22,
+      "mean_latency_s": 27.781465187500793,
+      "median_latency_s": 28.33690937499341,
+      "mean_total_tokens": 7944.227272727273,
+      "median_total_tokens": 7260.5,
+      "mean_llm_tokens": 7924.909090909091,
+      "mean_embedding_tokens": 19.318181818181817,
+      "mean_input_tokens": 7469.454545454545,
+      "mean_output_tokens": 474.77272727272725,
+      "mean_reasoning_tokens": 15.590909090909092,
+      "mean_cached_input_tokens": 2421.0454545454545,
+      "mean_api_calls": 3,
+      "mean_web_tool_calls": 0,
+      "mean_estimated_token_cost_usd": null,
+      "percent_lower_latency_vs_web": -37.526577061957184,
+      "percent_lower_tokens_vs_web": 67.53880900287143
+    },
+    {
+      "approach": "web_search",
+      "n_scheduled": 23,
+      "n_attempted": 23,
+      "n_answered": 23,
+      "n_failed": 0,
+      "n_no_evidence": 0,
+      "n_paired": 22,
+      "mean_latency_s": 20.200797388409477,
+      "median_latency_s": 17.290787354002532,
+      "mean_total_tokens": 24473,
+      "median_total_tokens": 22427.5,
+      "mean_llm_tokens": 24473,
+      "mean_embedding_tokens": 0,
+      "mean_input_tokens": 23708.363636363636,
+      "mean_output_tokens": 764.6363636363636,
+      "mean_reasoning_tokens": 216.63636363636363,
+      "mean_cached_input_tokens": 4190.454545454545,
+      "mean_api_calls": 1,
+      "mean_web_tool_calls": 2.909090909090909,
+      "mean_estimated_token_cost_usd": null,
+      "percent_lower_latency_vs_web": 0.0,
+      "percent_lower_tokens_vs_web": 0.0
+    }
+  ]
+}
