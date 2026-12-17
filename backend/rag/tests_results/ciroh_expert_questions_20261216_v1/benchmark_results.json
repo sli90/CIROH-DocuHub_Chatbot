@@ -10238,90 +10238,6 @@
     "topic": "CIROH Expert V1",
     "question": "How sensitive is snowpack in the northeastern US to a warming climate?",
     "design": "legacy",
-    "approach": "top_down",
-    "repetition": 1,
-    "model": "gpt-6.1-sol",
-    "preserve_context": false,
-    "started_utc": "2026-12-16T22:40:43.228413+00:00",
-    "answer": null,
-    "sources": [],
-    "status": "failed",
-    "error": "InterfaceError: connection already closed",
-    "elapsed_seconds": 7.108151250009541,
-    "timings": {
-      "embedding": 0.22734083299292251,
-      "classification": 2.769604500004789,
-      "retrieval": 4.1110348329966655
-    },
-    "api_calls": [
-      {
-        "stage": "embedding",
-        "kind": "embedding",
-        "requested_model": "text-embedding-3-large",
-        "response_model": "text-embedding-3-large",
-        "response_id": null,
-        "status": "completed",
-        "error_type": null,
-        "usage": {
-          "input_tokens": 14,
-          "output_tokens": 0,
-          "total_tokens": 14,
-          "cached_input_tokens": 0,
-          "reasoning_tokens": 0
-        },
-        "web_tool_calls": 0,
-        "web_actions": [],
-        "estimated_token_cost_usd": null,
-        "elapsed_seconds": 0.2273294159967918
-      },
-      {
-        "stage": "classification",
-        "kind": "response",
-        "requested_model": "gpt-6.1-sol",
-        "response_model": "gpt-6.1-sol",
-        "response_id": "resp_09733d1a638ac4ad006b23136bb0b487d2952c274d88bce5a3",
-        "status": "completed",
-        "error_type": null,
-        "usage": {
-          "input_tokens": 454,
-          "output_tokens": 75,
-          "total_tokens": 529,
-          "cached_input_tokens": 0,
-          "reasoning_tokens": 0
-        },
-        "web_tool_calls": 0,
-        "web_actions": [],
-        "estimated_token_cost_usd": null,
-        "elapsed_seconds": 2.769516582993674
-      }
-    ],
-    "usage": {
-      "input_tokens": 468,
-      "output_tokens": 75,
-      "total_tokens": 543,
-      "cached_input_tokens": 0,
-      "reasoning_tokens": 0,
-      "llm_total_tokens": 529,
-      "embedding_tokens": 14,
-      "llm_input_tokens": 454,
-      "llm_output_tokens": 75,
-      "api_calls": 2,
-      "llm_calls": 1,
-      "embedding_calls": 1,
-      "web_search_calls": 0,
-      "api_seconds": 2.996845998990466,
-      "complete_token_usage": true,
-      "failed_api_calls": 0,
-      "estimated_token_cost_usd": null
-    },
-    "web_search_calls": 0,
-    "completed_utc": "2026-12-16T22:40:50.350708+00:00"
-  },
-  {
-    "question_id": "L013",
-    "topic": "CIROH Expert V1",
-    "question": "How sensitive is snowpack in the northeastern US to a warming climate?",
-    "design": "legacy",
     "approach": "bottom_up",
     "repetition": 1,
     "model": "gpt-6.1-sol",
@@ -18784,5 +18700,225 @@
     },
     "web_search_calls": 0,
     "completed_utc": "2026-12-16T22:56:25.594520+00:00"
+  },
+  {
+    "question_id": "L013",
+    "topic": "CIROH Expert V1",
+    "question": "How sensitive is snowpack in the northeastern US to a warming climate?",
+    "design": "legacy",
+    "approach": "top_down",
+    "repetition": 1,
+    "model": "gpt-6.1-sol",
+    "preserve_context": false,
+    "started_utc": "2026-12-17T15:58:39.017678+00:00",
+    "answer": "The provided evidence suggests that **snow cover in the northeastern U.S. tends to decline as the climate warms, but it does not quantify a statistically robust snowpack response**.\n\nA regional study covering 1985–2023 found:\n- **Significant autumn and early-winter warming:** average temperatures increased by about **0.05°C per year** during September–November and October–December across most sites.\n- **Declining snow cover:** reported trends were approximately **−0.06 percentage points per year** in September–November and **−0.10 percentage points per year** in October–December. However, **neither snow-cover decline was statistically significant**.\n\nThese findings are consistent with reduced seasonal snow cover under warming, but they do **not** establish how much northeastern snowpack depth, snow water equivalent (SWE), or melt timing changes per degree of warming. The study primarily examined **river ice**, rather than snowpack sensitivity, so its snow-cover results should be interpreted as supporting hydroclimatic context—not a definitive regional snowpack assessment.\n\nSource: [*Investigating river ice phenology and climatology in the northeast United States and the link with climate oscillations* (2024)](https://doi.org/10.1007/s00382-024-07550-2).",
+    "sources": [
+      "Community Resource Documentation > Snow Sensing and Modeling Tools",
+      "Investigating river ice phenology and climatology in the northeast United States and the link with climate oscillations",
+      "Higher Frozen Soil Permeability Represented in a Hydrological Model Improves Spring Streamflow Prediction From River Basin to Continental Scales",
+      "Quantifying regional variability of machine-learning-based snow water equivalent estimates across the Western United States",
+      "Snow Inspector",
+      "The Role of Forcing and Parameterization in Improving Snow Simulation in the Upper Colorado River Basin Using the National Water Model"
+    ],
+    "status": "answered",
+    "error": null,
+    "retrieval": {
+      "context_blocks": [
+        "Artifact title: Snow Sensing and Modeling Tools\n\nBreadcrumb: Community Resource Documentation > Snow Sensing and Modeling Tools\n\nURL: https://hub.ciroh.org/docs/products/snow-tools/\n\nArtifact summary:\nSnow Sensing is a CIROH-supported repository providing open hardware designs and operating software for building low-cost, low-power snow sensing stations for montane catchments. The goal is to expand physiographically representative, near real-time observations to improve spatial coverage beyond existing networks (e.g., NRCS SNOTEL) and support modeling of snow accumulation, distribution, and melt. The documentation includes a getting-started build/programming guide (component purchasing, hardware setup and wiring, and station programming for data logging and communications) plus a repository layout describing hardware specifications (sensors, dataloggers, communications peripherals) and station control code (data collection, storage, communication, libraries, and XBee module programming). Target measurements emphasize snow energy and water balance processes such as snow depth, shortwave/longwave radiation (incoming/outgoing), multi-depth soil moisture, and air temperature, with site selection spanning aspect, slope, vegetation, and elevation. Funding and collaboration are attributed to USGS via CIROH under a NOAA cooperative agreement with The University of Alabama (NA22NWS4320003), with collaborators at Utah State University, University of Utah, and University of Vermont and additional support from Utah Water Research Laboratory (UWRL).\n\nKeywords: snow monitoring, snow sensing stations, low-cost instrumentation, low-power sensor networks, near real-time observations, montane catchments, physiographic representativeness, snow water and energy balance, snow accumulation, snow distribution, snowmelt modeling, snow depth, shortwave radiation, longwave radiation, soil moisture profiling, air temperature, datalogging, data storage, wireless communication, station programming, site selection (aspect slope vegetation elevation)\n\nDetailed chunk evidence:\n\nContiguous segment 1 (chunk orders 1-6):\n\n---\n\nChunk order: 1\nChunk type: Section\nSection hint: Snow Sensing and Modeling Tools\nChunk text:\n---\n\nThis repository contains hardware and software designs for low(er) cost snow sensing stations. These next-generation snow monitoring stations enable collection of near real-time, physiographically representative water and energy balance observations in montane catchments. The hardware is designed for implementing robust, low-cost, low-power snow monitoring networks to enhance the spatial representation of data required for modeling snow accumulation, distribution, and melt. Stations are meant to complement existing snow monitoring infrastructure (e.g., NRCS SNOTEL stations) and enable establishment of sensing locations that represent different combinations of aspect, slope, vegetation, and elevation. Sensors are intended to capture key snow-energy-balance processes, including: snow depth, incoming and outgoing short- and long-wave radiation, soil moisture at multiple depths, and air temperature.\n\n---\n\nChunk order: 2\nChunk type: Subsection\nSection hint: Getting Started\nChunk text:\nFollow our [guide for getting started](docs/getting_started.md) to construct and program a snow sensing station. This guide will lead you through:\n* Purchasing components necessary for constructing a station\n* Setting up and wiring the hardware for a station\n* Programming your station for data collection and communication\n\n---\n\nChunk order: 3\nChunk type: Subsection\nSection hint: Repository Structure\nChunk text:\n\n\n---\n\nChunk order: 4\nChunk type: Subsection\nSection hint: hardware\nChunk text:\nThis folder contains designs and specifications for sensors, dataloggers, communication peripherals, and components required for building a snow sensing station.\n\n---\n\nChunk order: 5\nChunk type: Subsection\nSection hint: code\nChunk text:\nThis folder contains the code used to operate the snow sensing stations, including data collection, data storage, and data communication. It also includes necessary libraries, guidance on programming XBee modules, helpful sketches, and more.\n\n---\n\nChunk order: 6\nChunk type: Subsection\nSection hint: Funding and Acknowledgments\nChunk text:\nFunding for this project was provided by the United States Geological Survey (USGS) awarded through the Cooperative Institute for Research to Operations in Hydrology (CIROH) via the NOAA Cooperative Agreement with The University of Alabama (NA22NWS4320003). Collaborators include Utah State University, University of Utah, and University of Vermont. Additional funding and support have been provided by the Utah Water Research Laboratory (UWRL) at Utah State University.\n\n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;",
+        "Artifact title: Investigating river ice phenology and climatology in the northeast United States and the link with climate oscillations\n\nBreadcrumb: Investigating river ice phenology and climatology in the northeast United States and the link with climate oscillations\n\nURL: https://doi.org/10.1007/s00382-024-07550-2\n\nArtifact summary:\nThe goal of this study is to conduct a comprehensive assessment of river ice phenology and climatology in Northeast United States, utilizing a combination of in situ observations and satellite imagery. Spatial and temporal patterns of ice formation, ice breakup, ice concentration, and breakup ice jams were analyzed. Investigation into how river ice phenology varied during the period 1985–2023 was performed using conventional trend analysis methods, alongside an examination of the teleconnections between ice phenology series and global climate oscillations. Complex spatiotemporal evolution of river ice across the Northeast United States was detailed, with notable influences of latitude on ice cover dynamics due to temperature variations from north to south highlighted. Leveraging 12 years of daily satellite observations, the necessity of integrating satellite imagery with in situ observations to develop a comprehensive river ice climatology was emphasized. Trend analysis indicated delays in ice formation by an average of 0.45 days per year and a tendency for earlier breakup by 0.24 days per year. However, these changes were not statistically significant. Trends in hydroclimatic variables, such as air temperature, snow cover, and rainfall, were discussed. Additionally, a considerable increase in mid-winter breakup ice jams frequency was revealed, with a significant change noted post-1992. The findings of this study pave the way for the development of regional river management strategies and adaptation to river ice-induced hazards.\n\nKeywords: River ice, Ice phenology, Ice climatology, Remote sensing, Climate oscillations\n\nArtifact type: Publication\nDocument type: Publication\nJournal: Climate Dynamics\nYear: 2024\nDOI: 10.1007/s00382-024-07550-2\nAuthors: Mohamed Abdelkader; Marouane Temimi; Jorge Humberto Bravo Mendez; Paula Miano; Alison Macneil\nAffiliations: Department of Civil, Environmental and Ocean Engineering (CEOE), Stevens Institute of Technology, 1 Castle Point Terrace Hoboken, Hoboken, NJ 07030, USA; National Oceanic and Atmospheric Administration, National Weather Service, Northeast River Forecast Center Norton, Norton, MA 02766, USA\n\nSelected thematic evidence:\n\nChunk type: Background\nSection hint: Introduction\nChunk text:\nThe Northeast United States is a densely populated region that is experiencing rising temperatures and changing precipitation patterns, and it is annually prone to ice jams and ice-induced flooding. The study area is framed by the NOAA National Weather Service Northeast River Forecast Center (NERFC) domain, where river ice hazards and human interventions (e.g., dams, hydropower, thermoelectric cooling) coexist with diverse river systems and variable climate conditions.\n\n---\n\nChunk type: Problem\nSection hint: Introduction\nChunk text:\nThe paper addresses a regional knowledge gap in freshwater ice climatology for Northeastern U.S. rivers, in contrast to the heavier focus on sea ice and ice sheets in broader assessments. Prior work often targeted continental or watershed scales, and the region lacks comprehensive, multi-source, recent regional analyses needed to infer region-specific variability and improve hazard management and forecasting.\n\n---\n\nChunk type: Result\nSection hint: Results\nChunk text:\nFreeze-up trend analysis across 1985–2023 found no statistically significant trends at any site using the Modified Mann-Kendall test. Trend magnitudes nonetheless indicated a regional tendency toward later freeze-up, averaging about 0.47 days per year. About 85% of sites showed delayed ice cover formation according to Theil–Sen slopes, with the largest delays reported for the Housatonic River (1.42 days/year) and Schoharie Creek (0.8 days/year).\n\n---\n\nChunk type: Result\nSection hint: Results\nChunk text:\nHydroclimatic context for freeze-up shows statistically significant warming in autumn and early winter, while snow cover tended to decrease without significant trends. The study reports significant increases in average temperature of about 0.05 °C/year in SON across most sites and similarly significant warming during OND averaging 0.05 °C/year. Snow cover declines were reported (e.g., -0.06%/year in SON and -0.10%/year in OND), but these changes were not statistically significant.",
+        "Artifact title: Higher Frozen Soil Permeability Represented in a Hydrological Model Improves Spring Streamflow Prediction From River Basin to Continental Scales\n\nBreadcrumb: Higher Frozen Soil Permeability Represented in a Hydrological Model Improves Spring Streamflow Prediction From River Basin to Continental Scales\n\nURL: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022WR033075\n\nArtifact summary:\nDespite plentiful evidence of frozen ground effects on snowmelt infiltration from lab experiments at pedon scales, streamflow observations show a weaker or no effect in terms of timing and magnitude at larger scales. We aim to understand this conflicting phenomenon through modeling using the Noah land surface model with multi-physics (MP; Noah-MP) options and the Routing Application for Parallel computatIon of Discharge (RAPID) over the Mississippi River Basin. We conduct 16 experiments with combinations of two supercooled liquid water (SLW) parameterization schemes and four soil hydraulic property schemes in Noah-MP driven by two gridded precipitation products of the North American Land Data Assimilation System (NLDAS) and the Integrated Multi-satellitE Retrievals for GPM (IMERG) Final. We then use RAPID to route Noah-MP modeled surface runoff and groundwater discharge to predict daily streamflow at 52 United States Geological Survey gauges from 2015 to 2019. A model with the highest permeability performs better than other schemes on daily streamflow predictions by 20%–57% throughout a water year and 29%–113% for the spring as measured by the mean Kling-Gupta Efficiency of the 52 gauges. Different SLW schemes demonstrate negligible effects on streamflow predictions. Models forced by IMERG show a better prediction skill compared with those forced by NLDAS at most of the gauges. Both precipitation products confirm that a scheme of higher permeability yields more accurate streamflow predictions over frozen ground. Future models should represent preferential flows through macropore networks to improve the understanding of frozen soil effects on infiltration and discharge across scales.\n\nKeywords: frozen soil, soil hydraulic properties, Noah-MP, RAPID river routing, streamflow prediction, Mississippi River Basin, IMERG and NLDAS precipitation\n\nArtifact type: Publication\nDocument type: Publication\nJournal: Water Resources Research\nYear: 2023\nDOI: 10.1029/2022wr033075\nAuthors: Jetal Agnihotri; Ali Behrangi; Ahmad Tavakoly; Matthew Geheran; Mohammad A. Farmani; Guo-Yue Niu\nAffiliations: Department of Hydrology and Atmospheric Sciences, University of Arizona, Tucson, AZ, USA; Department of Geosciences, University of Arizona, Tucson, AZ, USA; Coastal and Hydraulics Laboratory, US Army Engineer Research and Development Center, Vicksburg, MS, USA; Earth System Science Interdisciplinary Center, University of Maryland, College Park, MD, USA; Coastal and Hydraulics Laboratory, US Army Engineer Research and Development Center, Vicksburg, MS, USA; Department of Hydrology and Atmospheric Sciences, University of Arizona, Tucson, AZ, USA\n\nSelected thematic evidence:\n\nChunk type: Data\nSection hint: Methods\nChunk text:\nSnow and freeze-thaw products are used to validate Noah-MP states relevant to frozen-soil processes. The study uses a 4-km University of Arizona gridded SWE and snow depth product for 2015–2019 basin-mean SWE evaluation. It also uses NASA SMAP Level-3 freeze-thaw retrievals (36 km) downscaled to the 0.125° grid to compare annual frozen days in the top 10 cm soil layer.\n\n---\n\nChunk type: Result\nSection hint: Results\nChunk text:\nAcross the 52 gauges, streamflow predictions are much more sensitive to frozen-soil hydraulic property (SHP) schemes than to supercooled liquid water (SLW) schemes. The study reports that SLW1 vs SLW2 produces negligible differences in KGE, while changing SHP leads to material changes in performance. The best-performing scenario is S5 (SLW2+SHP1), and the worst is often S7 (SLW2+SHP3).\n\n---\n\nChunk type: Result\nSection hint: Results\nChunk text:\nA higher-permeability frozen-soil scheme yields higher streamflow prediction skill irrespective of precipitation product. The model with the highest permeability improves mean daily KGE by 20%–57% over a water year and by 29%–113% for spring, averaged across gauges. These improvements support the claim that weaker ice-imposed permeability reduction better matches basin-scale streamflow observations.\n\n---\n\nChunk type: Result\nSection hint: Results\nChunk text:\nModel validation indicates acceptable snowpack simulation for studying frozen-soil effects on discharge. Basin-averaged SWE from Noah-MP reproduces observed UA SWE with NSE above 0.76 for five of six HUC-2 basins, with some overestimation in Missouri and Arkansas-White-Red and underprediction in Lower Mississippi. The authors conclude SWE realism is sufficient to proceed with frozen-soil scheme comparisons.",
+        "Artifact title: Quantifying regional variability of machine-learning-based snow water equivalent estimates across the Western United States\n\nBreadcrumb: Quantifying regional variability of machine-learning-based snow water equivalent estimates across the Western United States\n\nURL: https://www.sciencedirect.com/science/article/pii/S1364815224001142\n\nArtifact summary:\nSeasonal snow-derived water is a critical component of the water supply in the mountains and downstream regions, and the accurate characterization of available water in the form of snow-water-equivalent (SWE), peak SWE, and snowmelt onset are essential inputs for water management efforts. Arising from recent advancements in artificial intelligence (AI) and machine learning (ML), we introduce a large-scale ML SWE model leveraging publicly available data sources and open-source software. The model demonstrates the application of a limited feature space in a relatively simple ML architecture without the need for process-based formulations to effectively estimate spatially continuous SWE at a daily temporal resolution. Beginning with in situ SWE measurements (i.e., SNOTEL), lidar-derived terrain features, and temporal variables, we employ localized feature engineering and optimization via gradient-boosting decision trees to identify regionally unique drivers of snowpack dynamics and use the optimal features to train regionally independent artificial neural networks to estimate regional SWE at a 1 km spatial resolution. The model results yield respectable skill in reconstructed 1 km gridded SWE magnitudes in a hindcast simulation of the 2019 water year that is independent of the training and testing data. Comparing model estimates to over 6200 observations, the model demonstrates a weighted RMSE of 15.4 cm, Kling-Gupta Efficiency metric of 0.86, and a percent bias of 0.71% across 23 snow-influenced regions in the western U.S. The model simulation produces peak SWE estimates within 10 cm for twenty of the twenty-three regions, demonstrating capability in effectively capturing regional snow accumulation processes. The demonstration of low-error ML workflows capable of providing near-real-time, spatially continuous SWE estimates at a high spatial resolution provides proof-of-concept and a foundation to effectively update snow state variables that drive water supply forecasts in snow-dominated regions.\n\nKeywords: Snow water equivalent, Machine learning, Recursive feature engineering, Artificial neural network, Gradient boosting decision trees\n\nArtifact type: Publication\nDocument type: Publication\nJournal: Environmental Modelling & Software\nYear: 2024\nDOI: 10.1016/j.envsoft.2024.106053\nAuthors: Dane Liljestrand; Ryan Johnson; S. McKenzie Skiles; Steven Burian; Josh Christensen\nAffiliations: Department of Civil and Construction Engineering, University of Alabama, 3043 H.M. Comer 245 7th Avenue, Tuscaloosa, 35487, AL, USA; Department of Civil and Environmental Engineering, University of Utah, Salt Lake City, 84112, UT, USA; Department of Geography, University of Utah, Salt Lake City, 84112, UT, USA; Computer Science Department, Brigham Young University, Provo, 84602, UT, USA; Alabama Water Institute, University of Alabama, Cyber Hall 1046, Tuscaloosa, 35487, AL, USA\n\nSelected thematic evidence:\n\nChunk type: Background\nSection hint: Introduction\nChunk text:\nSnow water equivalent (SWE) is a key measure of mountain water storage and is central to predicting snowmelt runoff and water supply forecasting. Seasonal SWE dynamics also influence ecological processes and downstream hydrology, making timely characterization of peak SWE and melt timing valuable. Broad-scale SWE estimation remains difficult due to complex terrain and heterogeneous snow processes across scales.\n\n---\n\nChunk type: Problem\nSection hint: Introduction\nChunk text:\nAccurate, broad-scale SWE estimation is challenging because complex terrain drives highly variable snow accumulation and ablation processes. Scaling from point observations to catchment-to-region estimates is difficult when microclimates and topographic complexity dominate. These issues contribute to SWE remaining a longstanding challenge in snow hydrology.\n\n---\n\nChunk type: Discussion-Limitation\nSection hint: Results\nChunk text:\nHigh-elevation maritime and alpine conditions, especially near peak SWE in the Sierra Nevada, produce the largest errors. The Southern Sierra Nevada (High) region shows high RMSE near peak SWE, and the authors suggest atmospheric rivers, rain-on-snow events, and strong orographic gradients as plausible contributors. These processes are not directly represented in the limited feature set, which may limit performance during deep snow season extremes.\n\n---\n\nChunk type: Discussion-Limitation\nSection hint: Results\nChunk text:\nRegions with small sample sizes and ephemeral snowpacks show reduced reliability, exemplified by the Oregon Coast Range. The paper notes only 11 of 40 weeks there had measurable SWE, and dense vegetation plus low-elevation maritime conditions may drive underestimation and timing issues. These limitations are exacerbated when previous-step predictions are recycled to inform current steps.",
+        "Artifact title: Snow Inspector\n\nBreadcrumb: Snow Inspector\n\nURL: https://www.hydroshare.org/resource/e4f23a9302784884b7c34414c9b45f5d/\n\nArtifact summary:\nSnow Inspector. This application is designed to deliver global, interactive visualizations of critical snowpack parameters—including spatial snow cover extent, snow mass (snowpack density), and snow water equivalent (SWE)—to enhance hydrological forecasting and climate resilience. By aggregating and processing geospatial snow data from satellites, ground sensors, and model outputs, the app enables users to analyze temporal and spatial trends in snow dynamics, such as melt rates, accumulation patterns, and seasonal variability. These insights directly support flood risk mitigation, drought preparedness, and water supply planning by reducing uncertainties in predicting snowmelt-driven streamflow. The platform integrates near-real-time imagery from NASA’s Global Imagery Browse Service (GIBS), a publicly accessible repository managed by the Earth Science Data and Information System (ESDIS) with funding from NASA Headquarters. GIBS provides high-resolution snow cover maps via services like MODIS and VIIRS, which are rendered as interactive, time-lapse layers within the app.\r\n\r\nCiting the foundational work of Kadlec et al. (2016), the app employs methodologies for extracting snow cover time series from web mapping tile services, ensuring compatibility with open-access standards. Their research demonstrates how tile-based protocols can efficiently disseminate large-scale snow datasets while minimizing server load, a principle embedded in this tool’s architecture. Users, from hydrologists to emergency managers, can overlay snow metrics with terrain or watershed boundaries, export data for hydrological models (e.g., SWAT), and correlate snowpack trends with historical flood events. Acknowledgment guidelines mandate proper attribution to NASA/ESDIS and original data providers to uphold licensing and intellectual property requirements.\n\nKeywords: nwm_portal_app\n\nDetailed chunk evidence:\n\nContiguous segment 1 (chunk orders 1-2):\n\n---\n\nChunk order: 1\nChunk type: Abstract\nSection hint: HydroShare abstract\nChunk text:\nThis application is designed to deliver global, interactive visualizations of critical snowpack parameters—including spatial snow cover extent, snow mass (snowpack density), and snow water equivalent (SWE)—to enhance hydrological forecasting and climate resilience. By aggregating and processing geospatial snow data from satellites, ground sensors, and model outputs, the app enables users to analyze temporal and spatial trends in snow dynamics, such as melt rates, accumulation patterns, and seasonal variability. These insights directly support flood risk mitigation, drought preparedness, and water supply planning by reducing uncertainties in predicting snowmelt-driven streamflow. The platform integrates near-real-time imagery from NASA’s Global Imagery Browse Service (GIBS), a publicly accessible repository managed by the Earth Science Data and Information System (ESDIS) with funding from NASA Headquarters. GIBS provides high-resolution snow cover maps via services like MODIS and VIIRS, which are rendered as interactive, time-lapse layers within the app.\r\n\r\nCiting the foundational work of Kadlec et al. (2016), the app employs methodologies for extracting snow cover time series from web mapping tile services, ensuring compatibility with open-access standards. Their research demonstrates how tile-based protocols can efficiently disseminate large-scale snow datasets while minimizing server load, a principle embedded in this tool’s architecture. Users, from hydrologists to emergency managers, can overlay snow metrics with terrain or watershed boundaries, export data for hydrological models (e.g., SWAT), and correlate snowpack trends with historical flood events. Acknowledgment guidelines mandate proper attribution to NASA/ESDIS and original data providers to uphold licensing and intellectual property requirements.\n\n---\n\nChunk order: 2\nChunk type: Temporal Coverage\nSection hint: Temporal coverage\nChunk text:\nThe temporal coverage of this resource spans from 2025-05-19 00:00:00 to 2025-05-19 00:00:00.\n\n[Gap in document content]\n\nContiguous segment 2 (chunk orders 5-5):\n\n---\n\nChunk order: 5\nChunk type: Citation\nSection hint: Citation\nChunk text:\nRecommended citation: Maluenda, F. (2026). Snow Inspector, HydroShare, http://www.hydroshare.org/resource/e4f23a9302784884b7c34414c9b45f5d.\n\n[Gap in document content]\n\nContiguous segment 3 (chunk orders 8-8):\n\n---\n\nChunk order: 8\nChunk type: Additional Metadata\nSection hint: page_url\nChunk text:\npage_url: https://tethys.ciroh.org/apps/snow-inspector/.",
+        "Artifact title: The Role of Forcing and Parameterization in Improving Snow Simulation in the Upper Colorado River Basin Using the National Water Model\n\nBreadcrumb: The Role of Forcing and Parameterization in Improving Snow Simulation in the Upper Colorado River Basin Using the National Water Model\n\nURL: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023WR035303\n\nArtifact summary:\nThis study assesses snow water equivalent (SWE) simulation uncertainty in the National Water Model (NWM) due to forcing and model parameterization, using data from 46 Snow Telemetry (SNOTEL)sites in the Upper Colorado River Basin (UCRB). We evaluated the newly developed Analysis of Record for Calibration (AORC) forcing data for SWE simulation and examined the impact of bias correction applied to AORC precipitation and temperature. Additionally, we investigated the sensitivity of SWE simulations to choices of physical parameterization schemes through 72 ensemble experiments. Results showed that NWM driven by AORC forcings captured the overall temporal variation of SWE but underestimated its amount. Adjusting AORC precipitation with SNOTEL observations reduced SWE root‐mean‐square error (RMSE) by 66%, adjusting temperature trimmed it by 10%, and adjusting both decreased it by 69%. Among the physical processes, the snow/soil temperature time scheme (STC) demonstrated the highest sensitivity, followed by the surface exchange coefficient for heat (SFC), snow surface albedo (ALB), and rainfall and snowfall partitioning (SNF), while the lower boundary of soil temperature (TBOT) proved to be insensitive. Further optimization of the parameterization combination resulted in a 12% SWE RMSE reduction. When combined with the bias‐ corrected AORC precipitation and temperature, this optimization led to a remarkable 78% SWE RMSE reduction. Despite these enhancements, a persistent slow and late spring ablation suggests model deficiencies in snow ablation physics. The study emphasizes the critical need to enhance the accuracy of forcing data in mountainous regions and address model parameterization uncertainty through optimization efforts.\n\nKeywords: National Water Model, snow water equivalent, Upper Colorado River Basin, AORC forcing, bias correction, Noah-MP, parameterization sensitivity\n\nArtifact type: Publication\nDocument type: Publication\nJournal: Water Resources Research\nYear: 2024\nDOI: 10.1029/2023wr035303\nAuthors: Yanjun Gan; Yu Zhang; Cezar Kongoli; Ming Pan\nAffiliations: Department of Civil Engineering, University of Texas at Arlington, Arlington, TX, USA; Earth System Science Interdisciplinary Center, University of Maryland, College Park, College Park, MD, USA; Center for Western Weather and Water Extremes, Scripps Institution of Oceanography, University of California, San Diego, La Jolla, CA, USA\n\nSelected thematic evidence:\n\nChunk type: Background\nSection hint: Introduction\nChunk text:\nSnowmelt is a dominant contributor to runoff in the western United States, so accurately simulating snowpack evolution is essential for water resources management. This need is especially acute in the Upper Colorado River Basin (UCRB), where snowmelt runoff supports tens of millions of people and major economic activity. Prior model intercomparisons show that both model physics/parameterization choices and errors in meteorological forcing can strongly influence simulated snowpack and melt timing.\n\n---\n\nChunk type: Background\nSection hint: Introduction\nChunk text:\nDifferences in snow model structure and parameterization have been repeatedly shown to cause large spreads in simulated SWE and snowmelt, and snow simulations are also highly sensitive to forcing errors. Mountain regions amplify these issues because terrain modulates meteorology and observation networks are sparse. As a result, both forcing uncertainty and parameterization uncertainty must be considered when diagnosing SWE biases.\n\n---\n\nChunk type: Problem\nSection hint: Results\nChunk text:\nModel-simulated snowpack in the UCRB often deviates from in situ observations, including lower SWE amounts and timing errors in ablation. NWM simulations can show an overall SWE temporal pattern but still exhibit systematic negative bias in SWE magnitude. The study treats this as a combined forcing-and-physics problem that requires quantifying contributions from precipitation/temperature biases and parameterization choices.\n\n---\n\nChunk type: Result\nSection hint: Results\nChunk text:\nSensitivity analysis across 72 ensemble parameterization experiments (driven by adjusted precipitation and temperature) identifies the snow/soil temperature time scheme (STC) as the most influential process for SWE RMSE. Surface exchange coefficient for heat (SFC), snow surface albedo (ALB), and precipitation phase partitioning (SNF) have lower but non-negligible sensitivity. The lower boundary soil temperature scheme (TBOT) is reported as the least sensitive among the five processes."
+      ],
+      "artifact_ids": [
+        1966,
+        2,
+        6,
+        111,
+        2318,
+        61
+      ],
+      "chunk_ids": [
+        24253,
+        24254,
+        24255,
+        24256,
+        24257,
+        24258,
+        34,
+        39,
+        55,
+        57,
+        195,
+        197,
+        198,
+        200,
+        3587,
+        3592,
+        3616,
+        3617,
+        32025,
+        32026,
+        32029,
+        32032,
+        1980,
+        1981,
+        1985,
+        2001
+      ],
+      "context_characters": 29201,
+      "source_records": [
+        {
+          "idartifact": 1966,
+          "artifact_type": "CIROH Hub Page",
+          "title": "Snow Sensing and Modeling Tools",
+          "url": "https://hub.ciroh.org/docs/products/snow-tools/"
+        },
+        {
+          "idartifact": 2,
+          "artifact_type": "Publication",
+          "title": "Investigating river ice phenology and climatology in the northeast United States and the link with climate oscillations",
+          "url": "https://doi.org/10.1007/s00382-024-07550-2"
+        },
+        {
+          "idartifact": 6,
+          "artifact_type": "Publication",
+          "title": "Higher Frozen Soil Permeability Represented in a Hydrological Model Improves Spring Streamflow Prediction From River Basin to Continental Scales",
+          "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022WR033075"
+        },
+        {
+          "idartifact": 111,
+          "artifact_type": "Publication",
+          "title": "Quantifying regional variability of machine-learning-based snow water equivalent estimates across the Western United States",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1364815224001142"
+        },
+        {
+          "idartifact": 2318,
+          "artifact_type": "Dataset",
+          "title": "Snow Inspector",
+          "url": "https://www.hydroshare.org/resource/e4f23a9302784884b7c34414c9b45f5d/"
+        },
+        {
+          "idartifact": 61,
+          "artifact_type": "Publication",
+          "title": "The Role of Forcing and Parameterization in Improving Snow Simulation in the Upper Colorado River Basin Using the National Water Model",
+          "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023WR035303"
+        }
+      ]
+    },
+    "routing": {
+      "label": "technical_or_conceptual_synthesis",
+      "recommended_mode": "synthesis",
+      "ambiguity": "low",
+      "confidence": 0.88,
+      "reason": "Assessing regional snowpack sensitivity to warming likely requires combining related studies on temperature responses, snowfall changes, and snowpack duration and accumulation.",
+      "route": "top_down",
+      "raw_route": "top_down",
+      "retrieval_mode": "synthesis"
+    },
+    "route": "top_down",
+    "used_routes": [
+      "top_down"
+    ],
+    "route_artifact_counts": {
+      "top_down": 6
+    },
+    "source_families": [
+      "CIROH Hub Page",
+      "Dataset",
+      "Publication"
+    ],
+    "elapsed_seconds": 18.4560769169766,
+    "timings": {
+      "embedding": 0.8004596660030074,
+      "classification": 3.2725790420081466,
+      "retrieval": 5.756051582982764,
+      "answer_generation": 6.579539166006725,
+      "source_resolution": 2.0470815409789793
+    },
+    "api_calls": [
+      {
+        "stage": "embedding",
+        "kind": "embedding",
+        "requested_model": "text-embedding-3-large",
+        "response_model": "text-embedding-3-large",
+        "response_id": null,
+        "status": "completed",
+        "error_type": null,
+        "usage": {
+          "input_tokens": 14,
+          "output_tokens": 0,
+          "total_tokens": 14,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 0
+        },
+        "web_tool_calls": 0,
+        "web_actions": [],
+        "estimated_token_cost_usd": null,
+        "elapsed_seconds": 0.8004452919994947
+      },
+      {
+        "stage": "classification",
+        "kind": "response",
+        "requested_model": "gpt-6.1-sol",
+        "response_model": "gpt-6.1-sol",
+        "response_id": "resp_0f686a0ffee55d0c006b2406b00ec887d2bbed410e7f2b4d63",
+        "status": "completed",
+        "error_type": null,
+        "usage": {
+          "input_tokens": 454,
+          "output_tokens": 66,
+          "total_tokens": 520,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 0
+        },
+        "web_tool_calls": 0,
+        "web_actions": [],
+        "estimated_token_cost_usd": null,
+        "elapsed_seconds": 3.272513333999086
+      },
+      {
+        "stage": "answer_generation",
+        "kind": "response",
+        "requested_model": "gpt-6.1-sol",
+        "response_model": "gpt-6.1-sol",
+        "response_id": "resp_0b3089e3f65f3871006b2406b8fa0487d28feec10308e4c71c",
+        "status": "completed",
+        "error_type": null,
+        "usage": {
+          "input_tokens": 5971,
+          "output_tokens": 271,
+          "total_tokens": 6242,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 0
+        },
+        "web_tool_calls": 0,
+        "web_actions": [],
+        "estimated_token_cost_usd": null,
+        "elapsed_seconds": 6.579353499982972
+      }
+    ],
+    "usage": {
+      "input_tokens": 6439,
+      "output_tokens": 337,
+      "total_tokens": 6776,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "llm_total_tokens": 6762,
+      "embedding_tokens": 14,
+      "llm_input_tokens": 6425,
+      "llm_output_tokens": 337,
+      "api_calls": 3,
+      "llm_calls": 2,
+      "embedding_calls": 1,
+      "web_search_calls": 0,
+      "api_seconds": 10.652312125981553,
+      "complete_token_usage": true,
+      "failed_api_calls": 0,
+      "estimated_token_cost_usd": null
+    },
+    "web_search_calls": 0,
+    "completed_utc": "2026-12-17T15:58:57.474032+00:00"
   }
 ]
