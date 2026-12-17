@@ -1,0 +1,328 @@
+{
+  "created_utc": "2026-12-17T16:42:14.592737+00:00",
+  "config_sha256": "e7d1c3705cc92c4295829dbe2ade5d682bb3a805594f44f1fb1638589a698097",
+  "config": {
+    "revision": "agu26_mcp_replay_v3_github_http_bridge",
+    "baseline_hashes": {
+      "manifest.json": "8ee2e46baa801549209db1b57d4fc523272252838ea4db85b56ff885ec1e27a3",
+      "question_bank.json": "7f1d8bd687dd80b440757bf06c0e869ddb89ae5123bc85480d372373d54f19fb",
+      "benchmark_results.json": "16ece856f3ccd9570995f10afcb58bf421bedb27bb6bdb2e5e7699403d3649ef"
+    },
+    "baseline_config_sha256": "1e8f35f90a75978a38dbcb2123c598b75b9386264aea997ca90c182145c8567a",
+    "selected_ids": [
+      "L001",
+      "L002",
+      "L003",
+      "L004",
+      "L005",
+      "L006",
+      "L007",
+      "L008",
+      "L009",
+      "L010",
+      "L011",
+      "L012",
+      "L013",
+      "L014",
+      "L015",
+      "L016",
+      "L017",
+      "L018",
+      "L019",
+      "L020",
+      "L021",
+      "L022",
+      "L023"
+    ],
+    "approaches": [
+      "top_down",
+      "bottom_up",
+      "hybrid_adaptive"
+    ],
+    "model": "gpt-6.1-sol",
+    "mode": "github+context7+zotero_local",
+    "retrieval": "exact_context_replay",
+    "max_github_repositories": 5,
+    "github_url": "https://api.githubcopilot.com/mcp/x/all/readonly",
+    "github_tools": [
+      "search_code",
+      "get_file_contents",
+      "get_repository_tree",
+      "get_commit"
+    ],
+    "github_transport": "notebook_sdk_streamable_http_dynamic_param_headers",
+    "max_github_calls": 8,
+    "context7_url": "https://mcp.context7.com/mcp",
+    "context7_tools": [
+      "resolve-library-id",
+      "query-docs"
+    ],
+    "zotero_group": "5261687",
+    "zotero_catalog_sha256": "b6fdeaf3f1cd4ca86daa793c84d1bb7552dd353e795a62ca9518af720985a7bb",
+    "require_all_local_markdown": true,
+    "zotero_server_sha256": "64e4bff3d1bc79ddcc71ba7fef2e4a1d47624805823c3b544efa6e55f09cfd90",
+    "max_native_calls_requested": 8,
+    "max_local_calls": 4,
+    "max_local_rounds": 12,
+    "timeout_seconds": 240,
+    "answer_reasoning_effort": "medium",
+    "verbosity": "medium",
+    "no_cross_question_context": true
+  },
+  "preflight": {
+    "passed": true,
+    "utc": "2026-12-17T16:42:27.114387+00:00",
+    "tests": [
+      {
+        "server": "github",
+        "passed": true,
+        "protocol_version": "2025-11-25",
+        "tools": [
+          "get_commit",
+          "get_file_contents",
+          "get_repository_tree",
+          "search_code"
+        ],
+        "transport": "notebook_sdk_streamable_http",
+        "read_probe": "CIROH-UA/NGIAB-CloudInfra/README.md"
+      },
+      {
+        "server": "context7",
+        "passed": true,
+        "usage": {
+          "input_tokens": 1110,
+          "output_tokens": 44,
+          "total_tokens": 1154,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 0
+        },
+        "events": [
+          {
+            "type": "mcp_list_tools",
+            "tool": null,
+            "status": null,
+            "error": "None",
+            "tools": [
+              "resolve-library-id"
+            ]
+          },
+          {
+            "type": "mcp_call",
+            "tool": "resolve-library-id",
+            "status": "completed",
+            "error": "None",
+            "tools": []
+          }
+        ]
+      },
+      {
+        "server": "zotero_local",
+        "passed": true,
+        "result": {
+          "accessible": true,
+          "catalog_size": 228,
+          "mapped_markdown": 228
+        }
+      },
+      {
+        "server": "local_markdown",
+        "passed": true,
+        "artifact_id": 1,
+        "paper_id": "1",
+        "status": "ok"
+      }
+    ],
+    "github_discovery": {
+      "schemas": {
+        "get_commit": {
+          "type": "object",
+          "properties": {
+            "detail": {
+              "type": "string",
+              "description": "Level of detail to include for changed files. \"none\" omits stats and files entirely. \"stats\" (default) includes per-file metadata: filename, status, and lines-of-code counts (additions, deletions, changes), with no patch content. \"full_patch\" additionally includes the unified diff content for each file and can be very large.",
+              "default": "stats",
+              "enum": [
+                "none",
+                "stats",
+                "full_patch"
+              ]
+            },
+            "owner": {
+              "type": "string",
+              "description": "Repository owner",
+              "x-mcp-header": "owner"
+            },
+            "page": {
+              "type": "number",
+              "description": "Page number for pagination (min 1)",
+              "minimum": 1
+            },
+            "perPage": {
+              "type": "number",
+              "description": "Results per page for pagination (min 1, max 100)",
+              "minimum": 1,
+              "maximum": 100
+            },
+            "repo": {
+              "type": "string",
+              "description": "Repository name",
+              "x-mcp-header": "repo"
+            },
+            "sha": {
+              "type": "string",
+              "description": "Commit SHA, branch name, or tag name"
+            }
+          },
+          "required": [
+            "owner",
+            "repo",
+            "sha"
+          ]
+        },
+        "get_file_contents": {
+          "type": "object",
+          "properties": {
+            "fields": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "type",
+                  "name",
+                  "path",
+                  "size",
+                  "sha",
+                  "url",
+                  "git_url",
+                  "html_url",
+                  "download_url"
+                ]
+              },
+              "description": "Subset of fields to return for each entry when the path is a directory. If omitted, all fields are returned. Ignored when the path is a single file. Use this to reduce response size when listing directories and you only need specific fields, e.g. just 'name' and 'type'."
+            },
+            "owner": {
+              "type": "string",
+              "description": "Repository owner (username or organization)",
+              "x-mcp-header": "owner"
+            },
+            "path": {
+              "type": "string",
+              "description": "Path to file/directory",
+              "default": "/"
+            },
+            "ref": {
+              "type": "string",
+              "description": "Accepts optional git refs such as `refs/tags/{tag}`, `refs/heads/{branch}` or `refs/pull/{pr_number}/head`"
+            },
+            "repo": {
+              "type": "string",
+              "description": "Repository name",
+              "x-mcp-header": "repo"
+            },
+            "sha": {
+              "type": "string",
+              "description": "Accepts optional commit SHA. If specified, it will be used instead of ref"
+            }
+          },
+          "required": [
+            "owner",
+            "repo"
+          ]
+        },
+        "get_repository_tree": {
+          "type": "object",
+          "properties": {
+            "owner": {
+              "type": "string",
+              "description": "Repository owner (username or organization)",
+              "x-mcp-header": "owner"
+            },
+            "path_filter": {
+              "type": "string",
+              "description": "Optional path prefix to filter the tree results (e.g., 'src/' to only show files in the src directory)"
+            },
+            "recursive": {
+              "type": "boolean",
+              "description": "Setting this parameter to true returns the objects or subtrees referenced by the tree. Default is false",
+              "default": false
+            },
+            "repo": {
+              "type": "string",
+              "description": "Repository name",
+              "x-mcp-header": "repo"
+            },
+            "tree_sha": {
+              "type": "string",
+              "description": "The SHA1 value or ref (branch or tag) name of the tree. Defaults to the repository's default branch"
+            }
+          },
+          "required": [
+            "owner",
+            "repo"
+          ]
+        },
+        "search_code": {
+          "type": "object",
+          "properties": {
+            "fields": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "name",
+                  "path",
+                  "sha",
+                  "repository",
+                  "text_matches"
+                ]
+              },
+              "description": "Subset of fields to return for each code search result. If omitted, all fields are returned. Use this to reduce response size when you only need specific fields; omitting 'repository' and 'text_matches' in particular drops the largest per-result data."
+            },
+            "order": {
+              "type": "string",
+              "description": "Sort order for results",
+              "enum": [
+                "asc",
+                "desc"
+              ]
+            },
+            "page": {
+              "type": "number",
+              "description": "Page number for pagination (min 1)",
+              "minimum": 1
+            },
+            "perPage": {
+              "type": "number",
+              "description": "Results per page for pagination (min 1, max 100)",
+              "minimum": 1,
+              "maximum": 100
+            },
+            "query": {
+              "type": "string",
+              "description": "Search query (GitHub code search REST). Implicit AND between terms; supports `OR`, `NOT`, and `\"quoted phrase\"` for exact match. Qualifiers: `repo:owner/repo`, `org:`, `user:`, `language:`, `path:dir` (prefix match), `filename:exact.ext`, `extension:`, `in:file`, `in:path`, `size:`, `is:archived`, `is:fork`. Max 256 chars. Examples: `WithContext language:go org:github`; `\"package main\" repo:o/r`; `func extension:go path:cmd repo:o/r`; `NOT TODO language:go repo:o/r`."
+            },
+            "sort": {
+              "type": "string",
+              "description": "Sort field ('indexed' only)"
+            }
+          },
+          "required": [
+            "query"
+          ]
+        }
+      },
+      "descriptions": {
+        "get_commit": "Get details for a commit from a GitHub repository",
+        "get_file_contents": "Get the contents of a file or directory from a GitHub repository",
+        "get_repository_tree": "Get the tree structure (files and directories) of a GitHub repository at a specific ref or SHA",
+        "search_code": "Fast and precise code search across ALL GitHub repositories using GitHub's native search engine. Best for finding exact symbols, functions, classes, or specific code patterns."
+      },
+      "protocol_version": "2025-11-25"
+    }
+  },
+  "recorded_conditions": 69,
+  "attempt_count": 69,
+  "updated_utc": "2026-12-17T16:55:03.997347+00:00",
+  "all_conditions_recorded": true,
+  "baseline_files_unchanged": true
+}

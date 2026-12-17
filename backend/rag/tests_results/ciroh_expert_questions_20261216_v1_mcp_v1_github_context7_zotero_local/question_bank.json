@@ -1,0 +1,232 @@
+[
+  {
+    "id": "L001",
+    "topic": "CIROH Expert V1",
+    "question": "I'm new to CIROH and keep hearing about NGIAB. What is it, and how do I get it running on my computer for the first time?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L002",
+    "topic": "CIROH Expert V1",
+    "question": "Has anyone in CIROH tested machine learning models like LSTM inside NextGen for streamflow prediction? What did they find?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L003",
+    "topic": "CIROH Expert V1",
+    "question": "Is there a complete worked example of NGIAB I can download and run, ideally one that includes calibration and evaluation?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L004",
+    "topic": "CIROH Expert V1",
+    "question": "I ran NGIAB for my basin, but the simulated streamflow doesn't match the gage very well. How can I calibrate the model?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L005",
+    "topic": "CIROH Expert V1",
+    "question": "My university HPC cluster doesn't allow Docker. Can I still run NGIAB there?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L006",
+    "topic": "CIROH Expert V1",
+    "question": "Is there a place where NextGen is already being run every day, so I can download the outputs instead of running the model myself?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L007",
+    "topic": "CIROH Expert V1",
+    "question": "How can I convert National Water Model forcing files into the catchment-averaged forcing format NextGen needs?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L008",
+    "topic": "CIROH Expert V1",
+    "question": "After running NGIAB, how can I view my results on a map and compare them with observations?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L009",
+    "topic": "CIROH Expert V1",
+    "question": "Is there a data assimilation module for NextGen? Which methods were tested, and which worked better?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L010",
+    "topic": "CIROH Expert V1",
+    "question": "What has CIROH published on improving HAND-based flood inundation mapping?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L011",
+    "topic": "CIROH Expert V1",
+    "question": "Which snow water equivalent datasets match observations best in the western US?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L012",
+    "topic": "CIROH Expert V1",
+    "question": "Has CIROH research looked at monitoring groundwater drought across the US?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L013",
+    "topic": "CIROH Expert V1",
+    "question": "How sensitive is snowpack in the northeastern US to a warming climate?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L014",
+    "topic": "CIROH Expert V1",
+    "question": "Is there a NextGen-ready hydrofabric and forcing dataset for the CAMELS basins?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L015",
+    "topic": "CIROH Expert V1",
+    "question": "Can I open a HydroShare resource straight into a cloud computing environment instead of downloading it?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L016",
+    "topic": "CIROH Expert V1",
+    "question": "Is there a structured course I can follow to learn NGIAB from start to finish?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L017",
+    "topic": "CIROH Expert V1",
+    "question": "Were there any workshop materials on evaluating NGIAB results with TEEHR?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L018",
+    "topic": "CIROH Expert V1",
+    "question": "Is there a set of Jupyter notebooks that walks through a full NextGen workflow, from data preparation to calibration?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L019",
+    "topic": "CIROH Expert V1",
+    "question": "How do I request AWS or Google Cloud access through CIROH?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L020",
+    "topic": "CIROH Expert V1",
+    "question": "How do I request access to the Pantarhei or Wukong HPC clusters?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L021",
+    "topic": "CIROH Expert V1",
+    "question": "How do I request access to the NWM BigQuery API?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L022",
+    "topic": "CIROH Expert V1",
+    "question": "How do I add my project documentation to CIROH Hub?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  },
+  {
+    "id": "L023",
+    "topic": "CIROH Expert V1",
+    "question": "How much compute am I allocated?",
+    "design": "legacy",
+    "anchors": [],
+    "target_families": [],
+    "must_include": [],
+    "reference_urls": []
+  }
+]
